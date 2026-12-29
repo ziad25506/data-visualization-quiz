@@ -270,742 +270,183 @@ h1 .star{color:#67c9fd}
 <script>
 const QUIZ_DATA = [
 {
-"id": "q1-001",
+"id": "s1-001",
 "type": "mcq",
 "difficulty": "medium",
 "lecture": "L1",
 "q": "Which sequence describes the course's mental model of what a visualization is for?",
 "options": [
-"Table, then dashboard, then database, then decision",
+"Data, then information, then insight, then decision",
 "Data, then prediction, then model, then report",
-"Question, then chart type, then colour, then story",
-"Data, then information, then insight, then decision"
+"Table, then dashboard, then database, then decision",
+"Question, then chart type, then colour, then story"
 ],
-"answer": 3,
-"explain": "المحاضرة الأولى بتبدأ من إن الرسم مش هدف في حد ذاته: بيحوّل data لـ information، والمعلومات بتتحول لـ insight، والـ insight هو اللي بيوصل لـ decision."
+"answer": 0,
+"explain": "المحاضرة الأولى بتبدأ من إن الرسم مش هدف في حد ذاته: بيحوّل data لـ information، والمعلومات بتتحول لـ insight، والـ insight هو اللي بيوصل لـ decision.",
+"source": "existing bank"
 },
 {
-"id": "q1-002",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L1",
-"q": "A report must give exact monthly totals and also let the reader see the trend quickly. What is the most defensible design?",
-"options": [
-"Use only a chart, because charts are always more engaging",
-"Use only a table, because tables are always more accurate",
-"Give a table for exact values and a chart for the pattern",
-"Give a table and put the trend in a footnote sentence"
-],
-"answer": 2,
-"explain": "الجدول أدق في الأرقام، والـ chart أسرع في إظهار الـ pattern. المحاضرة بتقول إنهم أدوات مختلفة مش بدائل، فالحل هو الاتنين مع بعض."
-},
-{
-"id": "q1-003",
+"id": "s1-002",
 "type": "mcq",
 "difficulty": "medium",
 "lecture": "L1",
 "q": "In a scatter plot where every mark has the same shape and size, which difference is noticed fastest?",
 "options": [
 "A mark with a slightly thicker outline than the rest",
+"A single distinctive hue among the marks",
 "A mark that differs from its neighbours in both hue and shape",
-"A mark whose position is one gridline off the axis label",
-"A single distinctive hue among the marks"
+"A mark whose position is one gridline off the axis label"
 ],
-"answer": 3,
-"explain": "الـ preattentive processing بيلتقط اختلاف في feature واحدة بسرعة. أما الاختلاف في تركيبة من features (hue + shape) فيحتاج بحث أبطأ (conjunction search)."
+"answer": 1,
+"explain": "الـ preattentive processing بيلتقط اختلاف في feature واحدة بسرعة. أما الاختلاف في تركيبة من features (hue + shape) فيحتاج بحث أبطأ (conjunction search).",
+"source": "existing bank"
 },
 {
-"id": "q1-004",
+"id": "s1-003",
 "type": "mcq",
 "difficulty": "medium",
-"lecture": "L2",
-"q": "A table has Order_ID, Revenue_EGP, Quantity and Discount_Pct. Which column must never be summed or averaged as if it were a measure?",
+"lecture": "L1",
+"q": "Which of the following is NOT one of the four purposes of visualization presented in the course?",
 "options": [
-"Revenue_EGP",
-"Discount_Pct",
-"Quantity",
-"Order_ID"
-],
-"answer": 3,
-"explain": "الـ identifier رقمه بيعرّف الصف ومش بيمثل مقدار، فجمعه أو متوسطه مالوش معنى. المحاضرة الثانية بتسميه common trap."
-},
-{
-"id": "q1-005",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L2",
-"q": "Loyalty_Level runs Bronze, Silver, Gold, Platinum. Which statement about this attribute is correct?",
-"options": [
-"It is nominal, so only equality comparisons are valid",
-"It is temporal, so it should be plotted on a time axis",
-"It is quantitative, so the gap Bronze to Silver equals Silver to Gold",
-"It is ordinal, so order is meaningful but distances between levels are not"
-],
-"answer": 3,
-"explain": "الـ ordinal عنده ترتيب لكن المسافة بين المستويات مش مقدارة، فمينفعش نقول إن الفرق بين Bronze وSilver زي الفرق بين Silver وGold."
-},
-{
-"id": "q1-006",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L2",
-"q": "A manager asks which region has the widest spread of order values. Which task abstraction matches the question?",
-"options": [
-"Composition",
-"Correlation",
-"Distribution",
-"Trend"
+"To support a decision",
+"To explain a finding to others",
+"To guarantee that a relationship is causal",
+"To explore the data"
 ],
 "answer": 2,
-"explain": "السؤال عن spread داخل كل مجموعة هو سؤال distribution. المحاضرة بتربط distribution بسؤال واحد quantitative variable وازاي قيمه متوزعة."
+"explain": "الرسم بيساعد على الاستكشاف والشرح ودعم القرار، لكنه لا يثبت السببية. السببية محتاجة تصميم وأدلة إضافية.",
+"source": "new (ChatGPT house style)"
 },
 {
-"id": "q1-007",
+"id": "s1-004",
 "type": "mcq",
 "difficulty": "medium",
-"lecture": "L3",
-"q": "For an exact quantitative comparison between values, which visual channel is read most accurately?",
+"lecture": "L1",
+"q": "In the grammar of a visualization, marks are best described as:",
 "options": [
-"Area of circles",
-"Angle of pie slices",
-"Position on a common scale",
-"Colour hue"
-],
-"answer": 2,
-"explain": "الـ position على common scale أدق channel للمقارنة الكمية، وبعده الـ length، وبعدهم area وangle وhue."
-},
-{
-"id": "q1-008",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L3",
-"q": "Marks placed close to each other are read as one group even without any border. Which Gestalt principle explains this?",
-"options": [
-"Similarity",
-"Enclosure",
-"Connectedness",
-"Proximity"
+"The statistical tests behind the values",
+"The labels and titles around the plot",
+"The legend entries that name each category",
+"The geometric primitives such as points, lines and areas"
 ],
 "answer": 3,
-"explain": "مبدأ proximity: القرب المكاني بيخلي العين تجمّع العناصر. الـ enclosure بيستخدم إطار، والـ similarity بيستخدم شكل أو لون مشابه."
+"explain": "الـ marks هي العناصر الهندسية الأساسية: نقط، خطوط، مساحات. الـ channels بعد كده بتشفّر القيم على خصائصها.",
+"source": "new (ChatGPT house style)"
 },
 {
-"id": "q1-009",
+"id": "s1-005",
 "type": "mcq",
-"difficulty": "medium",
-"lecture": "L3",
-"q": "A target mark is defined by a combination of two features, such as a particular hue and a particular shape. What happens to the search?",
+"difficulty": "hard",
+"lecture": "L1",
+"q": "What changes when a dataset grows from thousands to billions of rows?",
 "options": [
-"It becomes faster than a single-feature search",
-"It stays the same because hue is preattentive",
-"It becomes slower because the viewer must search serially",
-"It becomes impossible without a legend"
-],
-"answer": 2,
-"explain": "لما الهدف بيتحدد بتركيبة features، الـ pop-out بيختفي والبحث بيبقى serial وأبطأ. ده الفرق بين pop-out وconjunction search."
-},
-{
-"id": "q1-010",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L4",
-"q": "When is a pie chart defensible?",
-"options": [
-"When parts form a real whole, there are few slices, and differences are large",
-"When ten categories must be ranked precisely",
-"When the parts come from different populations and overlap",
-"When the values are close and exact comparison matters"
+"Both computational limits and perceptual limits: marks collide and rendering slows",
+"Only the storage cost",
+"Nothing, because charts summarise automatically",
+"Only the colour palette"
 ],
 "answer": 0,
-"explain": "الـ pie مقبول لما الأجزاء بتجمع whole حقيقي، وعدد الشرائح قليل، والفروق كبيرة، والترتيب الدقيق مش مطلوب."
+"explain": "الـ scale بتضرب على ناحيتين: الحساب (الرسم والتفاعل بيبطأ) والإدراك (العلامات بتتراكب والكثافة بتختفي).",
+"source": "existing bank"
 },
 {
-"id": "q1-011",
+"id": "s1-006",
 "type": "mcq",
-"difficulty": "medium",
-"lecture": "L4",
-"q": "What is the main weakness of a stacked bar chart?",
+"difficulty": "hard",
+"lecture": "L1",
+"q": "Which of the following statements about visualization is NOT correct?",
 "options": [
-"It cannot show a total",
-"It cannot show composition",
-"Interior segments float, so comparing them across bars is imprecise",
-"It always requires a dual axis"
+"It supports both exploration and explanation",
+"It can establish causation when a pattern is strong",
+"It can reveal structure that a table hides",
+"It depends on how the human visual system decodes encodings"
+],
+"answer": 1,
+"explain": "الرسم بيثبت ارتباط أو نمط، لكنه لا يثبت سببية. السببية محتاجة تصميم وأدلة إضافية مهما كان النمط قوي.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-007",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L1",
+"q": "A team has a clean table of 12 monthly totals and is deciding whether to add a chart. Which reasoning is most defensible?",
+"options": [
+"The chart should replace the table to reduce ink",
+"The table should be dropped because numbers are hard to read",
+"The table keeps exact values; the chart speeds up reading the pattern, so the choice follows the task",
+"The chart is always better because it is visual"
 ],
 "answer": 2,
-"explain": "الإجمالي سهل المقارنة، لكن الـ interior segments مش على baseline مشترك، فبتطفو ومقارنتها بين الأعمدة أقل دقة."
+"explain": "الجدول للدقة والرسم للـ pattern. القرار بيتبع المهمة، مش تفضيل عام للرسم أو للجدول.",
+"source": "new (ChatGPT house style)"
 },
 {
-"id": "q1-012",
+"id": "s1-008",
 "type": "mcq",
-"difficulty": "medium",
-"lecture": "L4",
-"q": "Why should a line chart not be used to connect unordered categories such as product names?",
+"difficulty": "very_hard",
+"lecture": "L1",
+"q": "A manager needs to decide next quarter's target from five years of daily sales. Which first view is most defensible?",
 "options": [
-"Because the line becomes too thin to read",
-"Because a line chart cannot carry a legend",
-"Because unordered categories cannot be plotted at all",
-"Because connecting them invents a path or order that the data does not have"
+"A scatter of day number against sales",
+"All daily values on one line with markers on every point",
+"A pie chart of the five yearly totals",
+"Monthly totals as a line, with the daily series kept for detail"
 ],
 "answer": 3,
-"explain": "الخط معناه ترتيب واستمرارية. ربط فئات غير مرتبة بيوهم بمسار مش موجود، والأفضل bars أو dots."
+"explain": "المستوى الشهري بيدي الاتجاه اللي القرار محتاجه، والتفاصيل اليومية تفضل متاحة للفحص. الشكل الأدق مش الأشمل.",
+"source": "new (ChatGPT house style)"
 },
 {
-"id": "q1-013",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L5",
-"q": "A distribution is strongly right-skewed. How do the mean and median usually compare?",
-"options": [
-"The mean is smaller than the median",
-"There is no relationship between them",
-"They are always equal",
-"The mean is larger than the median"
-],
-"answer": 3,
-"explain": "الذيل الطويل ناحية القيم الكبيرة بيسحب المتوسط لفوق، فالـ mean بيبقى أكبر من الـ median في right skew."
-},
-{
-"id": "q1-014",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L5",
-"q": "What is the purpose of the 1.5 times IQR fences?",
-"options": [
-"To delete every observation outside them",
-"To prove that outside values are data-entry errors",
-"To flag unusual observations for investigation",
-"To replace Q1 and Q3 in the summary"
-],
-"answer": 2,
-"explain": "القاعدة screening rule: بتعلّم القيم غير العادية للتحقق منها، مش بتشيلها. الحذف قرار تحليلي مش قاعدة آلية."
-},
-{
-"id": "q1-015",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L5",
-"q": "What does an ECDF tell you at a given x value?",
-"options": [
-"The most frequent value in the data",
-"The correlation between x and the next variable",
-"The width of the bin that contains x",
-"The fraction of observations less than or equal to x"
-],
-"answer": 3,
-"explain": "الـ ECDF بيجاوب على سؤال: كام في المية من المشاهدات أقل من أو تساوي القيمة دي، من غير ما نختار bin width."
-},
-{
-"id": "q1-016",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L6",
-"q": "A variable measures the deviation of each region from a stated company target. Which palette family fits the variable's meaning?",
-"options": [
-"A qualitative palette of distinct hues",
-"A sequential ramp from light to dark",
-"A diverging palette centred on the target",
-"A rainbow palette with many hues"
-],
-"answer": 2,
-"explain": "الانحراف حوالين midpoint ذي معنى (الهدف) بيتشفّر بـ diverging scale متمركزة على الهدف، عشان فوق وتحت يبانوا في اتجاهين مختلفين."
-},
-{
-"id": "q1-017",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L6",
-"q": "What does an accessible colour choice require?",
-"options": [
-"Using the most saturated hues available",
-"Avoiding colour entirely in dashboards",
-"Restricting every chart to two colours",
-"Making sure critical meaning survives when colour is lost"
-],
-"answer": 3,
-"explain": "الـ accessibility معناها إن المعنى يعيش بدون اللون: labels، shapes، line styles أو قيم مكتوبة كـ redundant cues."
-},
-{
-"id": "q1-018",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L7",
-"q": "What is the main strength of a pair plot in a multivariate workflow?",
-"options": [
-"It proves which variables cause which",
-"It works only for categorical variables",
-"It replaces the correlation matrix with exact numbers",
-"It screens many pairwise relationships quickly"
-],
-"answer": 3,
-"explain": "الـ pair plot أداة screening سريعة لعلاقات ثنائية كتير في نظرة واحدة، لكنه مش بيثبت سببية ولا بيدي أرقام دقيقة."
-},
-{
-"id": "q1-019",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L7",
-"q": "Why is every diagonal cell of a correlation matrix equal to 1?",
-"options": [
-"Because the scale runs from 0 to 1",
-"Because the mean of each variable is 1",
-"Because each variable correlates perfectly with itself",
-"Because the matrix is symmetric"
-],
-"answer": 2,
-"explain": "الخلية القطرية بتقارن المتغير بنفسه، والارتباط الكامل = 1. والـ symmetry معناها إن النص التاني من المصفوفة مكرر."
-},
-{
-"id": "q1-020",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L8",
-"q": "A daily series has a date with no record at all. How should it be handled?",
-"options": [
-"Fill it with zero so the line stays continuous",
-"Delete the whole month that contains it",
-"Investigate why it is missing before any imputation",
-"Interpolate and present the result as observed data"
-],
-"answer": 2,
-"explain": "غياب التسجيل مش صفر: صفر معناه اتقاس وكان صفر، والناقص معناه مش معروف. لازم نتحقق من السبب الأول."
-},
-{
-"id": "q1-021",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L8",
-"q": "Why index two time series to 100 at a common baseline date?",
-"options": [
-"To remove missing values from both series",
-"To make the two series share one axis scale",
-"To convert both series into cumulative totals",
-"To compare growth rather than absolute level"
-],
-"answer": 3,
-"explain": "لما المستويات مختلفة جدًا، الـ index بيحوّل المقارنة من الحجم المطلق للنمو النسبي، وكل سلسلة بتبدأ من 100."
-},
-{
-"id": "q1-022",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L9",
-"q": "Why is hover a poor place for information the reader needs in order to understand the chart?",
-"options": [
-"Because hover slows down the page",
-"Because hover removes the axis labels",
-"Because hover values are always rounded",
-"Because touch and keyboard users may never reach it"
-],
-"answer": 3,
-"explain": "الـ hover مش متاح لكل المستخدمين (touch، keyboard)، فالمعلومة الأساسية لازم تكون ظاهرة أو متاحة في مكان تاني."
-},
-{
-"id": "q1-023",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L9",
-"q": "In a Plotly figure, what does clicking a legend entry usually do?",
-"options": [
-"It recomputes every summary in the figure",
-"It filters the underlying data permanently",
-"It hides or shows that trace without recomputing summaries",
-"It exports the figure to HTML"
-],
-"answer": 2,
-"explain": "الـ legend toggle بيغيّر visibility بس؛ البيانات والـ summaries ما بتتغيرش. ده مش analytical filter."
-},
-{
-"id": "q1-024",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L10",
-"q": "A choropleth map is strongest when which condition holds?",
-"options": [
-"Each polygon has one comparable statistic, such as a rate or index",
-"Each polygon carries several different metrics at once",
-"The values are raw totals that grow with region size",
-"The regions have very different physical areas"
-],
-"answer": 0,
-"explain": "الـ choropleth بيملا المنطقة بلون واحد، فهو قوي لما كل منطقة عندها إحصائية واحدة قابلة للمقارنة (rate، نسبة، كثافة)."
-},
-{
-"id": "q1-025",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L11",
-"q": "What separates a dashboard from a collage of charts?",
-"options": [
-"The number of charts on the page",
-"The use of a dark background",
-"Coordinated views that serve one stated purpose for a known audience",
-"The presence of at least one map"
-],
-"answer": 2,
-"explain": "الـ dashboard مش تجميع رسومات: هو interface منسّق، كل view فيه له دور، والتفاعل بيخدم مهمة واحدة معروفة لجمهور معروف."
-},
-{
-"id": "q1-026",
+"id": "s1-009",
 "type": "mcq",
 "difficulty": "medium",
 "lecture": "L2",
 "q": "Which table layout follows the tidy convention the course recommends?",
 "options": [
-"One row per variable and one column per observation",
-"One column that stores several measures separated by commas",
+"One row per observation and one variable per column",
 "One sheet per region, with mixed units in the same column",
-"One row per observation and one variable per column"
+"One column that stores several measures separated by commas",
+"One row per variable and one column per observation"
 ],
-"answer": 3,
-"explain": "الـ tidy table: كل صف observation واحدة، وكل عمود variable واحدة. الشكل ده بيسهّل الـ groupby والرسم بعد كده."
+"answer": 0,
+"explain": "الـ tidy table: كل صف observation واحدة، وكل عمود variable واحدة. الشكل ده بيسهّل الـ groupby والرسم بعد كده.",
+"source": "existing bank"
 },
 {
-"id": "q1-027",
+"id": "s1-010",
 "type": "mcq",
 "difficulty": "medium",
 "lecture": "L2",
-"q": "A date column arrives as text such as '03/04/2026'. Why must it be parsed before plotting?",
+"q": "An attribute is best described as:",
 "options": [
-"Because text columns cannot be coloured",
-"Because parsing reduces the file size",
-"Because text dates sort alphabetically and lose the real time order",
-"Because plotting requires a numeric identifier"
+"A chart that summarises one variable",
+"A property measured, observed or assigned to an item",
+"A file that stores the dataset",
+"A row in a table"
+],
+"answer": 1,
+"explain": "الـ item هو الصف/الكائن، والـ attribute هي الخاصية المقاسة له، زي المنطقة أو الإيراد.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-011",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L2",
+"q": "A dataset whose records are nodes connected by links is best described as:",
+"options": [
+"A table",
+"A temporal dataset",
+"A network",
+"A spatial dataset"
 ],
 "answer": 2,
-"explain": "التاريخ كنص بيترتب أبجديًا أو رقميًا بشكل غلط، والـ axis بيبقى nominal. التحويل لـ datetime بيرجّع الترتيب والمسافات الزمنية."
+"explain": "الـ network نوع dataset مستقل: nodes + links. الجدول ممكن يخزن العلاقات، لكن الـ abstraction الحقيقية شبكة.",
+"source": "new (ChatGPT house style)"
 },
 {
-"id": "q1-028",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L3",
-"q": "Why are bar lengths easier to compare than circle areas?",
-"options": [
-"Because bars use more ink",
-"Because circles always overlap",
-"Because area cannot encode quantitative values",
-"Because lengths start from a shared baseline and can be compared directly"
-],
-"answer": 3,
-"explain": "الـ length من baseline مشترك بيتقارن مباشرة، أما الـ area فالعين بتقراه تقريبيًا ومش خطيًا."
-},
-{
-"id": "q1-029",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L3",
-"q": "Which change most directly reduces cognitive load in a cluttered chart?",
-"options": [
-"Adding a second y-axis for more context",
-"Adding a 3D effect to separate the series",
-"Removing elements that do not carry analytical meaning",
-"Adding more colours so each category is distinct"
-],
-"answer": 2,
-"explain": "الـ clutter بيستهلك الـ attention budget. شيل العناصر اللي مش حاملة معنى (gridlines تقيلة، borders، زخرفة) بيرجّع التركيز للبيانات."
-},
-{
-"id": "q1-030",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L4",
-"q": "A histogram looks bimodal with one bin width and unimodal with another. What is the defensible response?",
-"options": [
-"Report the bin width that supports the story",
-"Choose the default bin width and ignore the difference",
-"Replot with several reasonable bin widths and trust only patterns that persist",
-"Switch to a pie chart of the same values"
-],
-"answer": 2,
-"explain": "الـ bin width قرار تحليلي. لازم نجرّب كام عرض معقول ونثق في الشكل اللي بيفضل موجود، ونشك في اللي بيظهر تحت إعداد واحد."
-},
-{
-"id": "q1-031",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L4",
-"q": "What can a box plot hide that a histogram or strip plot would reveal?",
-"options": [
-"The median",
-"The quartiles",
-"Multiple modes and the shape of the distribution",
-"The presence of outliers"
-],
-"answer": 2,
-"explain": "الـ box plot ملخص مضغوط: قوي في المقارنة بين مجموعات، لكنه بيخفي الـ multimodality وشكل التوزيع."
-},
-{
-"id": "q1-032",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L5",
-"q": "What should come before any decision to drop or impute missing values?",
-"options": [
-"Quantifying how much is missing and where",
-"Choosing a fill value from the mean",
-"Removing every row with a blank cell",
-"Plotting the correlation matrix"
-],
-"answer": 0,
-"explain": "قبل أي imputation لازم نعرف حجم المشكلة وتوزيعها على الأعمدة، لأن طريقة الغياب نفسها ممكن تكون معلومة."
-},
-{
-"id": "q1-033",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L6",
-"q": "Which choice creates the clearest visual hierarchy on a slide?",
-"options": [
-"Giving every element the same weight so nothing dominates",
-"Adding a border around every element",
-"Using as many accent colours as there are categories",
-"Giving the primary message the largest area and strongest contrast"
-],
-"answer": 3,
-"explain": "الـ hierarchy معناها إن العين تعرف تبدأ منين: المساحة الأكبر والتباين الأقوى للحاجة المهمة، والباقي أهدى."
-},
-{
-"id": "q1-034",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L7",
-"q": "In a bubble plot with visits on x, spend on y, segment as hue and average basket as size, what is the main cost of the size channel?",
-"options": [
-"Area is compared only approximately, so exact ranking by bubble is unreliable",
-"Size cannot encode a quantitative variable",
-"Size forces the chart to become a map",
-"Size removes the ability to use a legend"
-],
-"answer": 0,
-"explain": "الـ size/area channel تقريبي في القراءة. مناسب للمقدار التقريبي، مش للترتيب الدقيق، وكمان ممكن يعمل overlap."
-},
-{
-"id": "q1-035",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L8",
-"q": "How does granularity trade off in a time series?",
-"options": [
-"Fine granularity removes noise and coarse granularity amplifies it",
-"Granularity changes only the colour of the line",
-"Fine granularity preserves detail but can amplify noise; coarse simplifies but can hide short events",
-"Granularity has no effect on interpretation"
-],
-"answer": 2,
-"explain": "كل ما ننزل لمستوى أدق (يومي مثلًا) بنشوف تفاصيل أكتر وضوضاء أكتر، وكل ما نطلع (شهري) بنبسّط لكن ممكن نضيّع أحداث قصيرة."
-},
-{
-"id": "q1-036",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L9",
-"q": "An interactive chart lets the user filter, but shows no sign of which filter is active. What is the problem?",
-"options": [
-"The chart will render slowly",
-"The legend will disappear",
-"The filter will corrupt the data",
-"The state is hidden, so the reader cannot interpret what they see"
-],
-"answer": 3,
-"explain": "من غير visible state، المستخدم مش عارف هو شايف subset إيه، وده بيكسر حلقة observe-act-feedback."
-},
-{
-"id": "q1-037",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L10",
-"q": "When is a point or symbol map preferable to a choropleth?",
-"options": [
-"When the locations are discrete and the totals matter",
-"When every region carries a comparable rate",
-"When the polygons are large and irregular",
-"When the task is to compare regional percentages"
-],
-"answer": 0,
-"explain": "المواقع المتفرقة (فروع، مستشفيات) والإجماليات بتتشاف أحسن بـ symbols على الخريطة، مش بملء مساحات مش متناسبة مع القيمة."
-},
-{
-"id": "q1-038",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L10",
-"q": "In a treemap, what do nesting and rectangle area each encode?",
-"options": [
-"Nesting encodes time and area encodes count of categories",
-"Nesting encodes magnitude and area encodes hierarchy",
-"Nesting encodes the hierarchy and area encodes magnitude",
-"Both encode the same measure redundantly"
-],
-"answer": 2,
-"explain": "الـ treemap: التداخل بيمثل parent-child، والمساحة بتمثل مقدار (revenue مثلًا)، واللون ممكن يمثل مقياس تاني."
-},
-{
-"id": "q1-039",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L11",
-"q": "Why does a single large KPI number without comparison fail as a dashboard summary?",
-"options": [
-"Because numbers are harder to read than charts",
-"Because a KPI card cannot be filtered",
-"Because KPIs must always be percentages",
-"Because the reader cannot tell whether it is good, bad, improving or normal"
-],
-"answer": 3,
-"explain": "الرقم لوحده من غير target أو فترة سابقة أو rate مش بيقول حاجة عن الأداء. المحاضرة بتقول الـ KPI محتاج context."
-},
-{
-"id": "q1-040",
-"type": "mcq",
-"difficulty": "medium",
-"lecture": "L11",
-"q": "What is the difference between a filter card and a filter action on a dashboard?",
-"options": [
-"A filter card is visible and consumes space; a filter action is triggered by selecting a mark",
-"A filter card changes data and a filter action only changes colours",
-"A filter card works only on maps",
-"A filter action cannot be cleared"
-],
-"answer": 0,
-"explain": "الـ filter card عنصر ظاهر في الصفحة، أما الـ filter action فبيشتغل من اختيار mark في view تانية، وده بيوفر مساحة لكن محتاج feedback واضح."
-},
-{
-"id": "q1-041",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L3",
-"q": "Why do 3D bars usually mislead even when every number is correct?",
-"options": [
-"Because perspective and occlusion distort the length that encodes magnitude",
-"Because 3D charts cannot carry labels",
-"Because the third dimension always encodes time",
-"Because readers cannot see depth at all"
-],
-"answer": 0,
-"explain": "الـ 3D بيضيف perspective وocclusion على الـ length اللي المفروض تشفّر المقدار، فالمقارنة البصرية تبقى غلط."
-},
-{
-"id": "q1-042",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L4",
-"q": "What is the core danger of a dual-axis chart?",
-"options": [
-"It doubles the number of data points",
-"It forces both series to use the same units",
-"Independent scales can be tuned so unrelated series appear to move together",
-"It cannot be annotated"
-],
-"answer": 2,
-"explain": "كل y-axis ليه scale مستقل، فتقدر تظبطهم إن خطين مالهمش علاقة يبانوا متزامنين. لازم سبب تحليلي واضح ولlabels صريحة."
-},
-{
-"id": "q1-043",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L5",
-"q": "Ice-cream sales and sunburn cases rise together across the year. What does the course say this pattern shows?",
-"options": [
-"Ice cream causes sunburn",
-"The two variables are independent",
-"The correlation coefficient must be above 0.9",
-"A confounding variable such as temperature can generate an apparent relationship"
-],
-"answer": 3,
-"explain": "الحرارة بتأثر في الاتنين، فهي confounder بيخلق ارتباط ظاهري. الرسم بيقترح فرضية، مش بيثبت آلية."
-},
-{
-"id": "q1-044",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L6",
-"q": "Two bars show 92 and 96. Which statement about a truncated baseline is correct?",
-"options": [
-"The numerical difference changes, so the chart is factually wrong",
-"Truncating affects line charts only",
-"The numerical difference stays the same, but the apparent length ratio is inflated",
-"Truncating improves accuracy because the bars fill the space"
-],
-"answer": 2,
-"explain": "القيم نفسها ما بتتغيرش، لكن الطول من baseline 90 بدل صفر بيضخّم النسبة الظاهرة. ده distortion في الإدراك مش في الأرقام."
-},
-{
-"id": "q1-045",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L7",
-"q": "A PCA output separates two clusters in component space. What is still missing before you can explain the separation?",
-"options": [
-"The loadings, which show how the original variables build each component",
-"A larger number of components",
-"A correlation heatmap of the raw data",
-"The row count of the dataset"
-],
-"answer": 0,
-"explain": "الـ scores بتقول المشاهدات فين، والـ loadings بتقول المتغيرات الأصلية بتساهم إزاي. من غير الـ loadings مفيش تفسير للمعنى."
-},
-{
-"id": "q1-046",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L8",
-"q": "Two series with very different levels must be compared over time. Which fix is preferable to a dual axis, and why?",
-"options": [
-"Index both to 100 at a common baseline, so the comparison is about growth",
-"Plot both on one axis and let the smaller series flatten",
-"Use a pie chart of the totals",
-"Cut the series at the point where they cross"
-],
-"answer": 0,
-"explain": "الـ index بيخلي المقارنة على النمو، وبيتجنب الـ arbitrary scaling بتاع المحورين. الـ dual axes آخر حل وبيحتاج تبرير."
-},
-{
-"id": "q1-047",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L9",
-"q": "Why is brushing and linking often better than adding a fifth channel to one scatter plot?",
-"options": [
-"Because it removes the need for colour",
-"Because it makes the chart static",
-"Because it reduces the dataset size",
-"Because it lets each view keep a precise encoding while a shared selection carries the subset"
-],
-"answer": 3,
-"explain": "بدل ما نحمّل رسمة واحدة channels أكتر من قدرتها، بنفصل الـ views ونربطهم بـ shared selection، فكل view بيفضل دقيق."
-},
-{
-"id": "q1-048",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L10",
-"q": "A global choropleth compares revenue per person. Which projection property matters most for that task?",
-"options": [
-"Preserving direction",
-"Preserving local shape",
-"Preserving area",
-"Preserving distance along routes"
-],
-"answer": 2,
-"explain": "لما اللون بيمثل كثافة أو نسبة لكل شخص، فمساحة كل بلد لازم تبقى عادلة، وإلا الحكم البصري على «حجم» المنطقة يبقى مضلل: equal-area أنسب."
-},
-{
-"id": "q1-049",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L11",
-"q": "A dashboard must let the reader compare two regions while keeping both visible. Which interaction fits, and why?",
-"options": [
-"Filter to one region, because it is simpler",
-"Add a second dashboard for the other region",
-"Remove the other region from the data source",
-"Highlight or select, because it preserves the comparison set"
-],
-"answer": 3,
-"explain": "الـ highlight بيغير التأكيد مش البيانات، فالمجموعة الكاملة تفضل موجودة للمقارنة. الفلتر بيشيل الطرف التاني فبيضيع السياق."
-},
-{
-"id": "q1-050",
+"id": "s1-012",
 "type": "mcq",
 "difficulty": "hard",
 "lecture": "L2",
@@ -1013,404 +454,31 @@ const QUIZ_DATA = [
 "options": [
 "Visits cannot be plotted on a quantitative axis",
 "Continuous values must be binned into categories",
-"Discrete values may need jitter or aggregation because they stack on the same coordinates",
-"Both must be plotted on a time axis"
-],
-"answer": 2,
-"explain": "القيم المنفصلة بتتكرر على نفس الإحداثيات فبتتراكم فوق بعض؛ الـ jitter أو الـ aggregation بيكشف الكثافة الحقيقية."
-},
-{
-"id": "q1-051",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L1",
-"q": "When is a static chart the better choice over an interactive one?",
-"options": [
-"When the message is known and the audience needs a printable, reproducible artifact",
-"When the dataset contains more than a thousand rows",
-"When several subsets must be compared in turn",
-"When the reader needs record-level detail on demand"
-],
-"answer": 0,
-"explain": "الـ static أقوى لما الرسالة معروفة وثابتة ومحتاجة artifact للطباعة أو للأرشفة. الـ interactive بيكسب لما المستخدم محتاج يستكشف subsets أو تفاصيل."
-},
-{
-"id": "q1-052",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L1",
-"q": "A table of regional revenue already answers the question. Why can a map still be the worse choice?",
-"options": [
-"Because maps cannot show revenue",
-"Because regional names cannot be joined to polygons",
-"Because maps always need a projection",
-"Because geography adds no analytical meaning when the task is a ranking"
+"Both must be plotted on a time axis",
+"Discrete values may need jitter or aggregation because they stack on the same coordinates"
 ],
 "answer": 3,
-"explain": "الخريطة أداة لسؤال مكاني. لو السؤال ترتيب أو مقارنة أرقام، فالأعمدة المرتبة أسرع وأدق من خريطة بتضيف شكل مش بيخدم السؤال."
+"explain": "القيم المنفصلة بتتكرر على نفس الإحداثيات فبتتراكم فوق بعض؛ الـ jitter أو الـ aggregation بيكشف الكثافة الحقيقية.",
+"source": "existing bank"
 },
 {
-"id": "q1-053",
+"id": "s1-013",
 "type": "mcq",
 "difficulty": "hard",
 "lecture": "L2",
 "q": "A categorical column holds 400 distinct city names. What does that cardinality imply?",
 "options": [
-"The column is quantitative because it has many values",
-"The column must be dropped from the dataset",
 "Encoding every value as a colour or bar is unreadable, so aggregate or filter first",
-"The column should become the chart's y-axis"
-],
-"answer": 2,
-"explain": "الـ cardinality العالية بتخلي التشفير المباشر مستحيل عمليًا: 400 لون أو 400 عمود مش مقروءين، فالحل تجميع أو فلترة."
-},
-{
-"id": "q1-054",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L2",
-"q": "How do consume tasks differ from produce tasks in the task taxonomy?",
-"options": [
-"Consume tasks inspect existing information; produce tasks create or record new information",
-"Consume tasks need no data; produce tasks need data",
-"Consume tasks are always charts; produce tasks are always tables",
-"Consume tasks are quantitative; produce tasks are categorical"
+"The column must be dropped from the dataset",
+"The column should become the chart's y-axis",
+"The column is quantitative because it has many values"
 ],
 "answer": 0,
-"explain": "الـ consume بيفحص معلومة موجودة (discover، compare، summarise)، والـ produce بيولّد أو يسجل معلومة جديدة (annotate، record، derive)."
+"explain": "الـ cardinality العالية بتخلي التشفير المباشر مستحيل عمليًا: 400 لون أو 400 عمود مش مقروءين، فالحل تجميع أو فلترة.",
+"source": "existing bank"
 },
 {
-"id": "q1-055",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L3",
-"q": "When is a redundant encoding, such as colour plus marker shape, genuinely useful?",
-"options": [
-"When the chart needs more visual variety",
-"When the reader already knows the legend",
-"When there are more than twelve categories",
-"When the same classification must survive colour-vision differences or poor viewing conditions"
-],
-"answer": 3,
-"explain": "الـ redundancy بيخلي التصنيف يفضل مفهوم لو اللون ضاع أو اتغيّر، بشرط إن عدد الفئات صغير عشان الأشكال تفضل قابلة للتمييز."
-},
-{
-"id": "q1-056",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L3",
-"q": "What does the figure-ground principle require from a chart?",
-"options": [
-"That gridlines and frames are as strong as the data marks",
-"That every element sits on its own layer",
-"That the data marks dominate and the supporting structure stays subordinate",
-"That the background carries part of the encoding"
-],
-"answer": 2,
-"explain": "figure-ground معناها إن القارئ يفرّق بين foreground (البيانات) وbackground (الشبكة، الإطار، العناوين). لو الشبكة أقوى من البيانات، الإدراك بيتلخبط."
-},
-{
-"id": "q1-057",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L4",
-"q": "A team must show how the mix of channels changed across quarters, ignoring absolute size. Which form answers that question?",
-"options": [
-"Grouped bars by channel",
-"A scatter plot of quarter against revenue",
-"A line chart of totals",
-"A 100% stacked bar per quarter"
-],
-"answer": 3,
-"explain": "لما السؤال عن composition مش عن الحجم، الـ 100% stacked بتساوي كل عمود عند 100% فيبقى التركيز على النسب."
-},
-{
-"id": "q1-058",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L4",
-"q": "Why does sorting bars by value help when the task is ranking?",
-"options": [
-"It changes the values into ranks",
-"It removes the need for a baseline",
-"It externalizes the comparison, so the reader does not have to search and compare mentally",
-"It makes the chart more decorative"
-],
-"answer": 2,
-"explain": "الترتيب بيحوّل مهمة المقارنة من بحث ذهني بين أعمدة متفرقة لحاجة العين بتمشي عليها بالترتيب."
-},
-{
-"id": "q1-059",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L5",
-"q": "A revenue column has a few very large contracts. Which summary should be reported alongside the mean, and why?",
-"options": [
-"The median, because it is not pulled by the extreme values",
-"The mode, because it is the most frequent value",
-"The range only, because it shows the extremes",
-"No summary, because the mean is invalid"
-],
-"answer": 0,
-"explain": "القيم الكبيرة بتسحب الـ mean. الـ median مقاوم للـ outliers، فبيوصف «القيمة النموذجية» أحسن لما التوزيع مش متماثل."
-},
-{
-"id": "q1-060",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L5",
-"q": "A positive relationship between two variables disappears inside every category. What does that tell you?",
-"options": [
-"The relationship is caused by the categories",
-"The variables are independent in all cases",
-"The correlation coefficient was computed incorrectly",
-"The pooled pattern was produced by mixing groups, so the relationship must be checked within strata"
-],
-"answer": 3,
-"explain": "ممكن تجميع المجموعات يخلق ارتباط ظاهري (أو يعكسه). لازم نفحص العلاقة داخل كل stratum قبل أي استنتاج."
-},
-{
-"id": "q1-061",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L6",
-"q": "When does direct labelling beat a legend?",
-"options": [
-"When there are many series and little space",
-"When a small number of series can be labelled at the marks, removing the lookup step",
-"When the series are distinguished by colour only",
-"When the chart is exported to a static image"
-],
-"answer": 1,
-"explain": "لو عدد السلاسل قليل، الـ direct label بيشيل خطوة الرجوع للـ legend وبيقلل زمن فك التشفير."
-},
-{
-"id": "q1-062",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L6",
-"q": "When do gridlines earn their place?",
-"options": [
-"When the task requires estimating values from the chart",
-"Always, because they make the chart look technical",
-"Never, because they are chart junk",
-"Only on maps"
-],
-"answer": 0,
-"explain": "الـ gridlines بتساعد في تقدير القيم. لو المهمة مقارنة شكل عام مش قراءة أرقام، بتتحول لضجيج لازم يتخفف أو يتشال."
-},
-{
-"id": "q1-063",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L7",
-"q": "A dataset has eight subgroups. Why are small multiples often better than eight hues on one chart?",
-"options": [
-"Because small multiples need no axes",
-"Because separate panels remove overlap and keep a common scale for comparison",
-"Because colour cannot encode categories",
-"Because eight panels are always more compact"
-],
-"answer": 1,
-"explain": "تمانية ألوان صعب تمييزها وممكن تتراكب. الـ small multiples بتفصل المجموعات مع نفس الـ scale، فالمقارنة تبقى أسهل."
-},
-{
-"id": "q1-064",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L7",
-"q": "What does changing the axis order in a parallel coordinates plot change?",
-"options": [
-"The underlying values",
-"The visible crossing pattern, because only adjacent axes are compared directly",
-"The number of dimensions",
-"The normalisation method"
-],
-"answer": 1,
-"explain": "الترتيب بيغيّر التقاطعات اللي بتشوفها، لأن المقارنة المباشرة بتحصل بين الـ axes المتجاورة. مفيش ترتيب أمثل دايمًا، الترتيب بيتبع المهمة."
-},
-{
-"id": "q1-065",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L8",
-"q": "What is a calendar heatmap good at, and where does it fail?",
-"options": [
-"It reveals repeated daily or weekly structure, but it is weak for precise numeric comparison",
-"It shows exact values, but it hides weekday patterns",
-"It replaces a line chart for trend estimation",
-"It works only for monthly data"
-],
-"answer": 0,
-"explain": "الـ calendar heatmap بيكشف الأنماط المتكررة (يوم الأسبوع، أسابيع الشهر) بالموقع واللون، لكنه مش أداة مقارنة رقمية دقيقة."
-},
-{
-"id": "q1-066",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L8",
-"q": "A seasonal profile shows average sales by weekday. What must be stated with it?",
-"options": [
-"The colour palette used",
-"Whether the values are sums, means, medians or rates",
-"The number of chart panels",
-"The name of the source file"
-],
-"answer": 1,
-"explain": "نفس الشكل ممكن يمثل مجموع أو متوسط أو وسيط، وكل واحد بيعني حاجة مختلفة. لازم نصرّح بقاعدة التجميع."
-},
-{
-"id": "q1-067",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L9",
-"q": "Zooming into a long time series loses orientation. Which design element restores it?",
-"options": [
-"A range slider or mini overview that keeps the full span visible",
-"A second y-axis",
-"A larger legend",
-"A darker background"
-],
-"answer": 0,
-"explain": "الـ overview-plus-focus: الـ range slider بيحافظ على المدى الكامل تحت الرسم، فالمستخدم مش بيضيع مكانه بعد الزوم."
-},
-{
-"id": "q1-068",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L9",
-"q": "What is the main risk of animating a time series?",
-"options": [
-"It uses too much memory",
-"Viewers must remember previous frames, so exact comparison across states is hard",
-"It prevents hovering",
-"It always changes the values"
-],
-"answer": 1,
-"explain": "المقارنة بين frames منفصلة بتعتمد على الذاكرة. لما المقارنة الدقيقة مطلوبة، الـ small multiples أو الـ side-by-side أأمن."
-},
-{
-"id": "q1-069",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L10",
-"q": "What must a reader not assume about a dot-density map?",
-"options": [
-"That each dot sits at the exact location of one event",
-"That the dots encode counts",
-"That colour carries meaning",
-"That the map has a projection"
-],
-"answer": 0,
-"explain": "النقط عادة بتتوزع عشوائيًا داخل المنطقة لتمثيل عدد ثابت من الأحداث، فمكان النقطة مش عنوان حقيقي."
-},
-{
-"id": "q1-070",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L10",
-"q": "When does a flow map stop being readable?",
-"options": [
-"When it shows a single route",
-"When many origin-destination pairs are drawn at once and the lines become a tangle",
-"When widths encode magnitude",
-"When it uses a projection"
-],
-"answer": 1,
-"explain": "الـ flows الكتير بتبقى spaghetti: التقاطعات بتخفي المسارات. الحل فلترة أو تجميع أو bundling لأهم المسارات فقط."
-},
-{
-"id": "q1-071",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L10",
-"q": "Why is an ISO country code a safer join key than a country name?",
-"options": [
-"Because names are stored as numbers",
-"Because names vary in spelling and language, so a join on them silently drops or duplicates rows",
-"Because ISO codes are shorter",
-"Because names cannot be indexed"
-],
-"answer": 1,
-"explain": "أسماء البلاد بتختلف في الهجاء واللغة (Egypt/Misr/مصر)، فالجوين بيتوه. الكود الثابت زي ISO3 بيضمن ربط صحيح."
-},
-{
-"id": "q1-072",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L11",
-"q": "A dashboard mixes a region-level totals table with a row-level table in one view. What is the risk?",
-"options": [
-"The colours will clash",
-"Totals repeat across rows, so sums double count and rates become wrong",
-"The filters will stop working",
-"The view will lose its legend"
-],
-"answer": 1,
-"explain": "خلط الـ grains بيخلي إجمالي المنطقة يتكرر مع كل صف، فالـ sum بيتضاعف والـ rates بتطلع غلط."
-},
-{
-"id": "q1-073",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L11",
-"q": "Why must a category keep the same colour across every view of one dashboard?",
-"options": [
-"Because the software requires it",
-"Because changing the mapping forces the reader to relearn the legend in each view",
-"Because colour is the only channel available",
-"Because it reduces the file size"
-],
-"answer": 1,
-"explain": "اللون في الـ dashboard نظام: لو Electronics أخضر في view وأحمر في تانية، القارئ لازم يتعلم الترميز من جديد وده حمل إدراكي زائد."
-},
-{
-"id": "q1-074",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L11",
-"q": "Which title is defensible on a chart whose evidence is a modest, noisy rise?",
-"options": [
-"Revenue collapsed in the last quarter",
-"Monthly revenue, January to December, with a slight upward drift",
-"Revenue will double next year",
-"Revenue is driven by marketing spend"
-],
-"answer": 1,
-"explain": "العنوان لازم يوصف اللي البيانات بتقوله. الادعاء الأقوى من الدليل (انهيار، توقع، سببية) بيبقى overclaiming."
-},
-{
-"id": "q1-075",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L11",
-"q": "A dashboard takes many seconds to respond after every filter. What is the right design response?",
-"options": [
-"Add more views so the wait feels shorter",
-"Aggregate earlier, remove unused fields and views, and test the actual interaction speed",
-"Increase the number of KPI cards",
-"Move the filters into a separate page"
-],
-"answer": 1,
-"explain": "الأداء جزء من الـ usability: لو الحلقة بطيئة، التحليل بيتوقف. الحل تجميع أبكر وتقليل الحجم والـ views وقياس السرعة الحقيقية."
-},
-{
-"id": "q1-076",
-"type": "mcq",
-"difficulty": "hard",
-"lecture": "L1",
-"q": "What changes when a dataset grows from thousands to billions of rows?",
-"options": [
-"Only the storage cost",
-"Both computational limits and perceptual limits: marks collide and rendering slows",
-"Only the colour palette",
-"Nothing, because charts summarise automatically"
-],
-"answer": 1,
-"explain": "الـ scale بتضرب على ناحيتين: الحساب (الرسم والتفاعل بيبطأ) والإدراك (العلامات بتتراكب والكثافة بتختفي)."
-},
-{
-"id": "q1-077",
+"id": "s1-014",
 "type": "mcq",
 "difficulty": "hard",
 "lecture": "L2",
@@ -1418,356 +486,1388 @@ const QUIZ_DATA = [
 "options": [
 "The algorithm level",
 "The data and task abstraction level",
-"The colour level",
-"The font level"
+"The font level",
+"The colour level"
 ],
 "answer": 1,
-"explain": "المشكلة مش في الرسم نفسه: نوع البيانات (identifiers) والمهمة اتحددوا غلط. تجميد abstraction غلط بيدي chart غلط مهما كان شكله جميل."
+"explain": "المشكلة مش في الرسم نفسه: نوع البيانات (identifiers) والمهمة اتحددوا غلط. تجميد abstraction غلط بيدي chart غلط مهما كان شكله جميل.",
+"source": "existing bank"
 },
 {
-"id": "q1-078",
+"id": "s1-015",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L2",
+"q": "A column of postal codes is stored as numbers. Which classification is defensible?",
+"options": [
+"Temporal, because they change over time",
+"Ordinal, because the codes increase",
+"Categorical identifier, so arithmetic on it is meaningless",
+"Quantitative continuous"
+],
+"answer": 2,
+"explain": "الرقم هنا بيعرّف منطقة مش بيقيس مقدار. جمعه أو متوسطه مالوش معنى، وترتيبه الرقمي مش ترتيب حقيقي.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-016",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L2",
+"q": "A user asks 'which region had the highest revenue last quarter'. Which task description fits best?",
+"options": [
+"Composition of a whole",
+"Correlation between two quantitative attributes",
+"Detection of outliers in a distribution",
+"Comparison and ranking over a categorical attribute with a quantitative measure"
+],
+"answer": 3,
+"explain": "السؤال مقارنة وترتيب: فئة (region) ومقياس كمي (revenue)، وده بيوجّه الاختيار لأعمدة مرتبة.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-017",
+"type": "mcq",
+"difficulty": "very_hard",
+"lecture": "L2",
+"q": "A satisfaction column holds 1 to 5 with 12% missing and is stored as float. Which set of decisions is most defensible?",
+"options": [
+"Treat it as ordinal, quantify the missing values before deciding, and avoid treating it as a free continuous measure",
+"Average it with revenue to summarise satisfaction",
+"Convert it to text so the missing values disappear",
+"Treat it as quantitative continuous, drop the missing rows, and plot a line"
+],
+"answer": 0,
+"explain": "1–5 مقياس ordinal مش continuous، والغياب لازم يتحسب ويتفهم قبل أي تعويض أو حذف، ومينفعش نخلطه بمقياس تاني.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-018",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L3",
+"q": "For an exact quantitative comparison between values, which visual channel is read most accurately?",
+"options": [
+"Angle of pie slices",
+"Position on a common scale",
+"Colour hue",
+"Area of circles"
+],
+"answer": 1,
+"explain": "الـ position على common scale أدق channel للمقارنة الكمية، وبعده الـ length، وبعدهم area وangle وhue.",
+"source": "existing bank"
+},
+{
+"id": "s1-019",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L3",
+"q": "Marks placed close to each other are read as one group even without any border. Which Gestalt principle explains this?",
+"options": [
+"Enclosure",
+"Similarity",
+"Proximity",
+"Connectedness"
+],
+"answer": 2,
+"explain": "مبدأ proximity: القرب المكاني بيخلي العين تجمّع العناصر. الـ enclosure بيستخدم إطار، والـ similarity بيستخدم شكل أو لون مشابه.",
+"source": "existing bank"
+},
+{
+"id": "s1-020",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L3",
+"q": "Graphical encoding is best described as:",
+"options": [
+"Choosing the colours that look most professional",
+"Writing the chart title so it states the finding",
+"Sorting the rows before plotting",
+"Mapping data values onto visual properties of marks"
+],
+"answer": 3,
+"explain": "الـ encoding هو دالة بتربط القيمة بخاصية بصرية (position، length، hue...)، وده قلب المحاضرة الثالثة.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-021",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L3",
+"q": "A bubble's area is doubled. According to the course, how do viewers read that change?",
+"options": [
+"As less than twice as large, because area is compared non-linearly and is weak for precise magnitude",
+"As roughly twice as large, because area is a proportional channel",
+"As unrelated to the value, because size cannot encode magnitude at all",
+"As exactly twice as large, but only when the bubble is drawn in 3D"
+],
+"answer": 0,
+"explain": "المحاضرة بتقول إن الناس بتقارن المساحة بشكل مش خطي: مضاعفة المساحة مش بتحسّ بضعف القيمة. عشان كده الحجم مناسب للمقارنة التقريبية، والـ position/length هما الأدق.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-022",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L3",
+"q": "The Gestalt principle of similarity states that:",
+"options": [
+"Elements connected by a line are perceived as unrelated",
+"Elements that look alike are perceived as a group",
+"Elements placed close together are perceived as a group",
+"Elements inside a border are ignored"
+],
+"answer": 1,
+"explain": "similarity = الشكل أو اللون المشابه بيجمّع. proximity = القرب، وconnectedness = الوصل الصريح.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-023",
 "type": "mcq",
 "difficulty": "hard",
 "lecture": "L3",
-"q": "Why can a rainbow palette invent boundaries in a continuous measure?",
+"q": "Why do 3D bars usually mislead even when every number is correct?",
 "options": [
-"Because it has too few colours",
-"Because its hue steps are not perceptually uniform, so a hue jump looks like a real break",
-"Because it cannot be used on maps",
-"Because it always fails a contrast test"
+"Because the third dimension always encodes time",
+"Because readers cannot see depth at all",
+"Because perspective and occlusion distort the length that encodes magnitude",
+"Because 3D charts cannot carry labels"
 ],
-"answer": 1,
-"explain": "الـ rainbow مش perceptually uniform: التغيير في الـ hue ممكن يبان كأنه قطع في البيانات، فبيخلق حدود مش موجودة."
+"answer": 2,
+"explain": "الـ 3D بيضيف perspective وocclusion على الـ length اللي المفروض تشفّر المقدار، فالمقارنة البصرية تبقى غلط.",
+"source": "existing bank"
 },
 {
-"id": "q1-079",
+"id": "s1-024",
 "type": "mcq",
 "difficulty": "hard",
-"lecture": "L4",
-"q": "Which pairing of task and default chart is correct?",
+"lecture": "L3",
+"q": "When is a redundant encoding, such as colour plus marker shape, genuinely useful?",
 "options": [
-"Two quantitative variables and a relationship question, scatter plot",
-"One quantitative variable and a distribution question, pie chart",
-"A temporal variable and a composition question, histogram",
-"A categorical variable and a ranking question, line chart"
+"When the chart needs more visual variety",
+"When there are more than twelve categories",
+"When the reader already knows the legend",
+"When the same classification must survive colour-vision differences or poor viewing conditions"
 ],
-"answer": 0,
-"explain": "العلاقة بين متغيرين كميين = scatter. التوزيع = histogram أو box، والتركيب = stacked أو pie بشروط، والترتيب = bars مرتبة."
+"answer": 3,
+"explain": "الـ redundancy بيخلي التصنيف يفضل مفهوم لو اللون ضاع أو اتغيّر، بشرط إن عدد الفئات صغير عشان الأشكال تفضل قابلة للتمييز.",
+"source": "existing bank"
 },
 {
-"id": "q1-080",
+"id": "s1-025",
 "type": "mcq",
 "difficulty": "hard",
-"lecture": "L9",
-"q": "When does graph_objects become the better choice than Plotly Express?",
+"lecture": "L3",
+"q": "Which statement about colour hue is correct?",
 "options": [
-"When the data are tidy and a standard chart type is enough",
-"When fine control over traces, mixed trace types or custom controls is required",
-"When the figure must be exported to HTML",
-"When the chart needs a legend"
-],
-"answer": 1,
-"explain": "الـ Express كافي وسريع للحالات الشائعة. الـ graph_objects بيكسب لما نحتاج تحكم على مستوى الـ traces أو subplots أو update menus مخصصة."
-},
-{
-"id": "q1-081",
-"type": "mcq",
-"difficulty": "very_hard",
-"lecture": "L11",
-"q": "Region A has revenue 30.0M and profit 4.80M; Region B has revenue 10.0M and profit 3.00M. Which statement about the company margin is correct?",
-"options": [
-"19.5%, and the simple average of the two margins overstates it by 3.5 points",
-"23.0%, and the ratio of sums overstates it by 3.5 points",
-"19.5%, and the simple average overstates it by 7.0 points",
-"21.25%, and the two methods agree"
+"Hue is strong for identity and weak for ordered magnitude",
+"Hue is the most precise channel for magnitude",
+"Hue should encode every quantitative variable",
+"Hue is equivalent to position for exact comparison"
 ],
 "answer": 0,
-"explain": "Margins: A 16%، B 30%. الشركة = (4.80+3.00)/(30+10) = 7.8/40 = 19.5%. المتوسط البسيط = 23%، فبيضخّم 3.5 نقطة، لأن B الصغيرة واخدة نفس وزن A الكبيرة."
+"explain": "الـ hue ممتاز للتمييز بين فئات، لكنه مابيشفّرش مقدار مرتب، فمينفعش نستخدمه للمقارنة الكمية.",
+"source": "new (ChatGPT house style)"
 },
 {
-"id": "q1-082",
+"id": "s1-026",
 "type": "mcq",
-"difficulty": "very_hard",
-"lecture": "L8",
-"q": "A segment's revenue rises from 200,000 to 900,000. A slide says 'revenue grew by 350%'. What is the precise reading?",
+"difficulty": "hard",
+"lecture": "L3",
+"q": "A chart whose gridlines are darker than the data marks violates which principle?",
 "options": [
-"Correct: the change is +700,000, which is 350% of the original level",
-"Wrong: the growth is 4.5%, because the ratio is 900,000 to 200,000",
-"Wrong: the growth is 250%, because percentages must stay below 100",
-"Correct only if the base were the new level, 900,000"
-],
-"answer": 0,
-"explain": "percent change = (900,000/200,000 − 1) × 100 = 350%، والزيادة 700,000 وهي فعلًا 350% من الـ base القديم. المشكلة مش في الحساب، بل إن الـ base صغير فلازم نعرض المستوى جنب النسبة."
-},
-{
-"id": "q1-083",
-"type": "mcq",
-"difficulty": "very_hard",
-"lecture": "L10",
-"q": "Two bubbles encode 4M and 16M. If the software maps the value straight to the radius instead of the area, how much too large is the larger bubble's area?",
-"options": [
-"2 times",
-"4 times",
-"8 times",
-"16 times"
+"Similarity",
+"Figure-ground",
+"Connectedness",
+"Common region"
 ],
 "answer": 1,
-"explain": "لو الـ radius ∝ القيمة، فنسبة نصف القطر 4، ومساحة أكبر = 4² = 16 ضعف، بينما الصح 4 أضعاف. يعني المساحة بقت 4 أضعاف الحجم المطلوب."
+"explain": "figure-ground: البيانات لازم تكون foreground والشبكة background. لو الشبكة أقوى، العين بتتشتت.",
+"source": "new (ChatGPT house style)"
 },
 {
-"id": "q1-084",
-"type": "mcq",
-"difficulty": "very_hard",
-"lecture": "L6",
-"q": "Two bars show 92 and 96. On a zero baseline the longer bar is 4.3% longer; on a baseline of 90 it is three times longer. How many times does the truncated chart inflate the visible difference?",
-"options": [
-"About 1.4 times",
-"About 2.9 times",
-"About 4.3 times",
-"About 7 times"
-],
-"answer": 1,
-"explain": "النسبة الظاهرة على الـ truncated = 3.0، والحقيقية = 1.043، فالتضخيم = 3.0 ÷ 1.043 ≈ 2.9 مرة."
-},
-{
-"id": "q1-085",
-"type": "mcq",
-"difficulty": "very_hard",
-"lecture": "L7",
-"q": "Segment means are: spend 850, 1,200 and 2,400 EGP; visits 12, 18 and 30; return rate 4.5, 6.0 and 9.0 percent. Before normalization, which variable decides the shape of every parallel-coordinates profile?",
-"options": [
-"Visits, because it has the most observations",
-"Spend, because its range of 1,550 dwarfs the ranges of 18 and 4.5",
-"Return rate, because it is a percentage",
-"All three equally, because each has three values"
-],
-"answer": 1,
-"explain": "الخطوط بتترسم على محاور بوحداتها الخام، فالمتغير صاحب أكبر مدى (Spend بمدى 1,550) هو اللي بيحدد شكل البروفايل، والفرق في Visits وReturn بيختفي."
-},
-{
-"id": "q1-086",
-"type": "mcq",
-"difficulty": "very_hard",
-"lecture": "L7",
-"q": "A PCA on standardized variables returns component variances 4.2, 1.6, 0.9 and 0.3. What share do the first two components explain?",
-"options": [
-"About 60%",
-"About 83%",
-"About 96%",
-"About 70%"
-],
-"answer": 1,
-"explain": "المجموع 7.0، فأول مكوّنين = (4.2+1.6)/7.0 = 82.9%. التلاتة = 95.7%، والأول لوحده = 60%."
-},
-{
-"id": "q1-087",
-"type": "mcq",
-"difficulty": "very_hard",
-"lecture": "L11",
-"q": "A table should hold 12 months x 4 regions x 5 categories x 2 channels, but the file has 500 rows. What is the most defensible first diagnosis?",
-"options": [
-"The file has 20 rows too many, so some combinations are duplicated or extra rows were appended",
-"The file is correct because row counts never match a full grid",
-"The file has 20 rows missing, so 20 combinations were never recorded",
-"The grain must be month only, because categories are not part of it"
-],
-"answer": 0,
-"explain": "الـ grid الكامل = 480 صف. 500 معناها 20 صف زيادة: تكرار في تركيبة أو صفوف مضافة. لازم نتحقق بـ duplicated على الأعمدة الأربعة قبل أي KPI."
-},
-{
-"id": "q1-088",
-"type": "mcq",
-"difficulty": "very_hard",
-"lecture": "L8",
-"q": "Ten days of sales include two days with no record. The eight recorded days sum to 36,300. What does zero-filling do to the daily average?",
-"options": [
-"It raises it from 3,630 to 4,537.5",
-"It lowers it from 4,537.5 to 3,630, about 20% too low",
-"It leaves it unchanged because the sum is the same",
-"It makes it undefined, because division by zero"
-],
-"answer": 1,
-"explain": "الصح 36,300/8 = 4,537.5. لو حطينا صفر لليومين: 36,300/10 = 3,630، أي أقل بحوالي 20%، وده انهيار وهمي."
-},
-{
-"id": "q1-089",
-"type": "mcq",
-"difficulty": "very_hard",
-"lecture": "L9",
-"q": "A figure shows Web (revenue 4.5M, profit 1.17M) and Store (3.0M, 0.54M). A KPI card reports the overall margin. What happens when the reader toggles Store off the legend, then instead filters to Store?",
-"options": [
-"Toggle: KPI stays 22.8%; filter: KPI becomes 18.0%",
-"Toggle: KPI becomes 26.0%; filter: KPI stays 22.8%",
-"Both leave the KPI at 22.8%",
-"Both change the KPI to 26.0%"
-],
-"answer": 0,
-"explain": "الـ toggle بيخفي marks بتاعة Store بس، فالـ KPI بيفضل 22.8%. أما الفلتر على Store فبيشيل صفوف Web من الـ view، فالمتبقي هو Store بهامش 0.54/3.0 = 18.0%."
-},
-{
-"id": "q1-090",
-"type": "mcq",
-"difficulty": "very_hard",
-"lecture": "L10",
-"q": "Country A: revenue 9M, 300k orders. B: 6M, 50k orders. C: 3M, 120k orders. How do the rankings differ between raw revenue and revenue per order?",
-"options": [
-"Raw: A, B, C; per order: B, A, C",
-"Raw: A, B, C; per order: A, B, C",
-"Raw: B, A, C; per order: A, B, C",
-"Raw: A, C, B; per order: B, C, A"
-],
-"answer": 0,
-"explain": "الإجمالي: 9 > 6 > 3 يعني A ثم B ثم C. لكل order: B 120، A 30، C 25، فالترتيب بيتقلب بين B وA."
-},
-{
-"id": "q1-091",
-"type": "mcq",
-"difficulty": "very_hard",
-"lecture": "L7",
-"q": "Visits, spend and orders correlate at 0.79 to 0.91. A composite index averages four standardized measures. What happens to the weight of that cluster when one of the three is dropped?",
-"options": [
-"It falls from 75% to 66.7%",
-"It rises from 66.7% to 75%",
-"It stays at 75% because the measures are correlated",
-"It falls to 25%"
-],
-"answer": 0,
-"explain": "بأربع مقاييس: 3 من 4 = 75% للـ cluster. لو شيلنا واحد: 2 من 3 = 66.7%. يعني التكرار كان بيضاعف وزن نفس البُعد."
-},
-{
-"id": "q1-092",
+"id": "s1-027",
 "type": "mcq",
 "difficulty": "very_hard",
 "lecture": "L3",
 "q": "Three values are very close: 4.20, 4.35 and 4.50. Which encoding gives the most defensible precise comparison?",
 "options": [
+"Bubbles whose areas match the values",
 "Three pie slices",
 "Aligned dots or bars on a common quantitative scale",
-"Bubbles whose areas match the values",
 "A 3D bar chart"
 ],
-"answer": 1,
-"explain": "المقارنة الدقيقة محتاجة position أو length على scale مشترك. الـ area وangle و3D بتقلل الدقة، والفروق الصغيرة بتضيع."
+"answer": 2,
+"explain": "المقارنة الدقيقة محتاجة position أو length على scale مشترك. الـ area وangle و3D بتقلل الدقة، والفروق الصغيرة بتضيع.",
+"source": "existing bank"
 },
 {
-"id": "q1-093",
+"id": "s1-028",
+"type": "mcq",
+"difficulty": "very_hard",
+"lecture": "L3",
+"q": "A team must compare six values precisely and also show how they make up a total. Which design is most defensible?",
+"options": [
+"A 3D stacked bar",
+"One pie chart with six slices",
+"A bubble chart with area by value",
+"Sorted bars for the comparison plus a separate composition view"
+],
+"answer": 3,
+"explain": "مهمتين مختلفتين: المقارنة الدقيقة محتاجة position/length، والتركيب محتاج view تانية. تحميل رسمة واحدة المهمتين بيضعف الاتنين.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-029",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L4",
+"q": "When is a pie chart defensible?",
+"options": [
+"When parts form a real whole, there are few slices, and differences are large",
+"When ten categories must be ranked precisely",
+"When the values are close and exact comparison matters",
+"When the parts come from different populations and overlap"
+],
+"answer": 0,
+"explain": "الـ pie مقبول لما الأجزاء بتجمع whole حقيقي، وعدد الشرائح قليل، والفروق كبيرة، والترتيب الدقيق مش مطلوب.",
+"source": "existing bank"
+},
+{
+"id": "s1-030",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L4",
+"q": "A histogram looks bimodal with one bin width and unimodal with another. What is the defensible response?",
+"options": [
+"Report the bin width that supports the story",
+"Replot with several reasonable bin widths and trust only patterns that persist",
+"Choose the default bin width and ignore the difference",
+"Switch to a pie chart of the same values"
+],
+"answer": 1,
+"explain": "الـ bin width قرار تحليلي. لازم نجرّب كام عرض معقول ونثق في الشكل اللي بيفضل موجود، ونشك في اللي بيظهر تحت إعداد واحد.",
+"source": "existing bank"
+},
+{
+"id": "s1-031",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L4",
+"q": "The chart-selection chain taught in the course begins with:",
+"options": [
+"The chart type the team used last time",
+"The size of the dataset",
+"The question and the task it implies",
+"The number of colours available"
+],
+"answer": 2,
+"explain": "السؤال → المهمة → نوع البيانات → الـ encoding → الرسم. الرسم آخر خطوة، مش أولها.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-032",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L4",
+"q": "Horizontal bars are used mainly because:",
+"options": [
+"They allow a truncated baseline",
+"They encode magnitude more accurately than vertical bars",
+"They show a trend over time",
+"They keep long category labels readable"
+],
+"answer": 3,
+"explain": "الـ horizontal bars مش نوع جديد؛ هي قرار layout بيخلي الأسماء الطويلة مقروءة مع الحفاظ على baseline مشترك.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-033",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L4",
+"q": "What is the core danger of a dual-axis chart?",
+"options": [
+"Independent scales can be tuned so unrelated series appear to move together",
+"It doubles the number of data points",
+"It forces both series to use the same units",
+"It cannot be annotated"
+],
+"answer": 0,
+"explain": "كل y-axis ليه scale مستقل، فتقدر تظبطهم إن خطين مالهمش علاقة يبانوا متزامنين. لازم سبب تحليلي واضح ولlabels صريحة.",
+"source": "existing bank"
+},
+{
+"id": "s1-034",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L4",
+"q": "Which pairing of task and default chart is correct?",
+"options": [
+"A temporal variable and a composition question, histogram",
+"Two quantitative variables and a relationship question, scatter plot",
+"One quantitative variable and a distribution question, pie chart",
+"A categorical variable and a ranking question, line chart"
+],
+"answer": 1,
+"explain": "العلاقة بين متغيرين كميين = scatter. التوزيع = histogram أو box، والتركيب = stacked أو pie بشروط، والترتيب = bars مرتبة.",
+"source": "existing bank"
+},
+{
+"id": "s1-035",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L4",
+"q": "Which of the following is NOT a valid use of a stacked bar chart?",
+"options": [
+"Comparing totals between bars",
+"Showing the composition of each total",
+"Comparing interior segments precisely across bars",
+"Showing a total across categories"
+],
+"answer": 2,
+"explain": "الأجزاء الداخلية بتطفو ومش على baseline مشترك، فمقارنتها بين الأعمدة غير دقيقة. الـ stacked بيوضح التركيب والإجمالي.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-036",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L4",
+"q": "A pie chart has nine slices of almost equal size. The most defensible replacement is:",
+"options": [
+"A 3D pie chart",
+"A stacked area chart with nine bands",
+"A line chart",
+"A sorted horizontal bar chart"
+],
+"answer": 3,
+"explain": "تسع شرائح متقاربة بتحتاج مقارنة زوايا صعبة. الأعمدة المرتبة بتخلي الترتيب ظاهر ومقروء.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-037",
+"type": "mcq",
+"difficulty": "very_hard",
+"lecture": "L4",
+"q": "A stacked bar and a grouped bar of the same data give different impressions of which channel grew. Which explanation is correct?",
+"options": [
+"The stacked version shows totals while interior segments float, so segment growth is harder to read",
+"The grouped version hides the totals by design",
+"The stacked version recomputes the values",
+"The two charts cannot use the same data"
+],
+"answer": 0,
+"explain": "الـ stacked بيقارن الإجمالي بسهولة، لكن الأجزاء الداخلية مش على baseline مشترك. الـ grouped بيقارن الأجزاء على حساب سهولة مقارنة الإجمالي.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-038",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L5",
+"q": "What is the purpose of the 1.5 times IQR fences?",
+"options": [
+"To prove that outside values are data-entry errors",
+"To flag unusual observations for investigation",
+"To replace Q1 and Q3 in the summary",
+"To delete every observation outside them"
+],
+"answer": 1,
+"explain": "القاعدة screening rule: بتعلّم القيم غير العادية للتحقق منها، مش بتشيلها. الحذف قرار تحليلي مش قاعدة آلية.",
+"source": "existing bank"
+},
+{
+"id": "s1-039",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L5",
+"q": "What does an ECDF tell you at a given x value?",
+"options": [
+"The width of the bin that contains x",
+"The correlation between x and the next variable",
+"The fraction of observations less than or equal to x",
+"The most frequent value in the data"
+],
+"answer": 2,
+"explain": "الـ ECDF بيجاوب على سؤال: كام في المية من المشاهدات أقل من أو تساوي القيمة دي، من غير ما نختار bin width.",
+"source": "existing bank"
+},
+{
+"id": "s1-040",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L5",
+"q": "Exploratory data analysis is best described as:",
+"options": [
+"A method for making data look cleaner",
+"A replacement for confirmatory testing",
+"A single chart that proves a hypothesis",
+"A structured investigation of structure and quality before strong claims are made"
+],
+"answer": 3,
+"explain": "الـ EDA تحقق منظم في البنية والجودة قبل أي ادعاء قوي، وبتولّد أسئلة وأدلة مش استنتاجات نهائية.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-041",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L5",
+"q": "A bimodal distribution most likely suggests:",
+"options": [
+"Two populations or processes mixed in one variable",
+"A perfectly symmetric variable",
+"A data-entry error",
+"A missing axis label"
+],
+"answer": 0,
+"explain": "قمتين غالبًا معناهم مجموعتين مختلفتين متخلطين. المحاضرة بتقول إن ده مؤشر على بنية مخفية تستحق الفحص.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-042",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L5",
+"q": "Ice-cream sales and sunburn cases rise together across the year. What does the course say this pattern shows?",
+"options": [
+"The correlation coefficient must be above 0.9",
+"A confounding variable such as temperature can generate an apparent relationship",
+"The two variables are independent",
+"Ice cream causes sunburn"
+],
+"answer": 1,
+"explain": "الحرارة بتأثر في الاتنين، فهي confounder بيخلق ارتباط ظاهري. الرسم بيقترح فرضية، مش بيثبت آلية.",
+"source": "existing bank"
+},
+{
+"id": "s1-043",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L5",
+"q": "Two groups have the same mean but very different spread. Which pair of summaries is most defensible?",
+"options": [
+"The two ranges only",
+"The two means only",
+"Each mean with a spread measure, plus a view of the distributions",
+"The two medians only"
+],
+"answer": 2,
+"explain": "المتوسط لوحده بيخفي التشتت. لازم مقاس تشتت مع نظرة على التوزيع، لأن نفس المتوسط ممكن يخفي سلوك مختلف تمامًا.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-044",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L5",
+"q": "A log transform is most appropriate when:",
+"options": [
+"A variable is categorical",
+"A variable is normally distributed",
+"A variable has no outliers",
+"A variable is right-skewed with a wide multiplicative range"
+],
+"answer": 3,
+"explain": "الـ log بيضغط المدى الكبير ويخفف الالتواء الأيمن، فبيخلي العلاقات الضربية تبان أوضح.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-045",
 "type": "mcq",
 "difficulty": "very_hard",
 "lecture": "L5",
 "q": "Q1 = 40 and Q3 = 60. Values are 5, 45, 88 and 95. How many fall outside the 1.5 x IQR fences?",
 "options": [
-"One",
 "Two",
 "Three",
+"One",
 "Four"
 ],
-"answer": 1,
-"explain": "IQR = 20، فالأسوار 40 − 30 = 10 و60 + 30 = 90. اللي بره: 5 (تحت 10) و95 (فوق 90) = قيمتين، وبيتحققوا مش بيتحذفوا."
+"answer": 0,
+"explain": "IQR = 20، فالأسوار 40 − 30 = 10 و60 + 30 = 90. اللي بره: 5 (تحت 10) و95 (فوق 90) = قيمتين، وبيتحققوا مش بيتحذفوا.",
+"source": "existing bank"
 },
 {
-"id": "q1-094",
+"id": "s1-046",
 "type": "mcq",
 "difficulty": "very_hard",
-"lecture": "L4",
-"q": "A question needs both the total per quarter and the mix of channels inside each quarter. What is the most defensible design?",
+"lecture": "L5",
+"q": "A variable has mean 120 and median 80. A colleague writes 'the typical value is 120'. Which correction is most defensible?",
 "options": [
-"One stacked bar chart, because it shows both",
-"One grouped bar chart, because groups show totals",
-"Two views: stacked for the mix, and a separate chart or table for totals",
-"A line chart with four points"
+"Nothing is wrong; the mean is always the typical value",
+"The median (80) describes the typical case better here, and the mean is pulled up by the right tail",
+"The mean should be replaced by the maximum",
+"The variable should be deleted because it is skewed"
 ],
-"answer": 2,
-"explain": "الـ stacked بيوضح التركيب لكن مقارنة الإجماليات ضعيفة، والـ grouped بيوضح المقارنة لكن التركيب مش ظاهر. لو الاتنين مطلوبين، نفصلهم في view أو table بدل ما نحمّل رسمة واحدة المهمتين."
+"answer": 1,
+"explain": "mean أكبر من median بكتير = right skew. القيمة النموذجية يوصفها الـ median، والـ mean بيتذكر مع توضيح إن الذيل ساحبه.",
+"source": "new (ChatGPT house style)"
 },
 {
-"id": "q1-095",
+"id": "s1-047",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L6",
+"q": "A variable measures the deviation of each region from a stated company target. Which palette family fits the variable's meaning?",
+"options": [
+"A sequential ramp from light to dark",
+"A rainbow palette with many hues",
+"A diverging palette centred on the target",
+"A qualitative palette of distinct hues"
+],
+"answer": 2,
+"explain": "الانحراف حوالين midpoint ذي معنى (الهدف) بيتشفّر بـ diverging scale متمركزة على الهدف، عشان فوق وتحت يبانوا في اتجاهين مختلفين.",
+"source": "existing bank"
+},
+{
+"id": "s1-048",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L6",
+"q": "What does an accessible colour choice require?",
+"options": [
+"Avoiding colour entirely in dashboards",
+"Using the most saturated hues available",
+"Restricting every chart to two colours",
+"Making sure critical meaning survives when colour is lost"
+],
+"answer": 3,
+"explain": "الـ accessibility معناها إن المعنى يعيش بدون اللون: labels، shapes، line styles أو قيم مكتوبة كـ redundant cues.",
+"source": "existing bank"
+},
+{
+"id": "s1-049",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L6",
+"q": "In the signal-versus-noise model, noise is best described as:",
+"options": [
+"Decoration or emphasis unrelated to the analytical task",
+"The uncertainty around a fitted line",
+"The gap in a time series",
+"Any label the reader needs in order to interpret the chart"
+],
+"answer": 0,
+"explain": "noise = زخرفة أو تأكيد مالوش علاقة بالمهمة. الـ context (زي وحدة القياس) مش noise، لأنه لازم للفهم.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-050",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L6",
+"q": "Whitespace in a layout is best described as:",
+"options": [
+"A printing error",
+"An encoding resource that clarifies grouping and emphasis",
+"Wasted space that should be filled with more data",
+"A replacement for a legend"
+],
+"answer": 1,
+"explain": "الفراغ بيفصل المجموعات ويبرز العناصر، فهو مورد تشفير مش فراغ ضايع.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-051",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L6",
+"q": "When does direct labelling beat a legend?",
+"options": [
+"When there are many series and little space",
+"When the chart is exported to a static image",
+"When a small number of series can be labelled at the marks, removing the lookup step",
+"When the series are distinguished by colour only"
+],
+"answer": 2,
+"explain": "لو عدد السلاسل قليل، الـ direct label بيشيل خطوة الرجوع للـ legend وبيقلل زمن فك التشفير.",
+"source": "existing bank"
+},
+{
+"id": "s1-052",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L6",
+"q": "Which of the following is NOT a way to create visual hierarchy?",
+"options": [
+"Using contrast to separate primary from supporting elements",
+"Giving the primary message the largest area",
+"Reserving strong colour for one accent",
+"Giving every element the same weight and contrast"
+],
+"answer": 3,
+"explain": "التساوي الكامل بيلغي الـ hierarchy. العين مش هتعرف تبدأ منين، وده عكس المطلوب.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-053",
 "type": "mcq",
 "difficulty": "very_hard",
 "lecture": "L6",
-"q": "Five margins are all between 12% and 31%, with a target of 22%. What goes wrong if the diverging scale is centred on 0 instead of 22?",
+"q": "Two bars show 92 and 96. On a zero baseline the longer bar is 4.3% longer; on a baseline of 90 it is three times longer. How many times does the truncated chart inflate the visible difference?",
 "options": [
-"Nothing, because all values are positive",
-"Every value falls on one side, so the above/below-target structure disappears",
-"The scale becomes qualitative",
-"The values change sign"
-],
-"answer": 1,
-"explain": "الـ diverging محتاج midpoint ذي معنى. لو مركزه صفر وكل القيم موجبة، هنستخدم نص واحد من الـ scale، ويختفي الفرق بين فوق الهدف وتحته."
-},
-{
-"id": "q1-096",
-"type": "mcq",
-"difficulty": "very_hard",
-"lecture": "L8",
-"q": "Monthly revenue is 1.00, 1.10, 1.20 then 1.15 million. What does the cumulative curve show at the fourth month?",
-"options": [
-"A fall of 4.2%, matching the monthly change",
-"A rise of about 35% over March, hiding the April decline",
-"A flat line, because cumulative totals freeze",
-"A fall of 35%, because April is below March"
-],
-"answer": 1,
-"explain": "التراكمي بيطلع من 3.30 لـ 4.45، أي +34.8%، رغم إن إبريل نزل 4.2%. المنحنى التراكمي مبيقلّش، فالتوقف مش بيبان."
-},
-{
-"id": "q1-097",
-"type": "mcq",
-"difficulty": "very_hard",
-"lecture": "L11",
-"q": "Two rows: revenue 100,000 with 200 orders, and revenue 400,000 with 300 orders. What is the correct average order value for the two rows together, and how does the mean of the two row values compare?",
-"options": [
-"1,000, and the mean of row values (916.7) understates it",
-"916.7, and the ratio of sums overstates it",
-"1,000, and the mean of row values overstates it by 83.3",
-"500, because the first row has fewer orders"
+"About 2.9 times",
+"About 7 times",
+"About 4.3 times",
+"About 1.4 times"
 ],
 "answer": 0,
-"explain": "AOV الصح = (100,000+400,000)/(200+300) = 1,000. متوسط قيم الصفوف = (500 + 1,333.3)/2 = 916.7، فبيقلل الرقم لأن الصف الأكبر وزن حقيقي أعلى."
+"explain": "النسبة الظاهرة على الـ truncated = 3.0، والحقيقية = 1.043، فالتضخيم = 3.0 ÷ 1.043 ≈ 2.9 مرة.",
+"source": "existing bank"
 },
 {
-"id": "q1-098",
+"id": "s1-054",
 "type": "mcq",
 "difficulty": "very_hard",
-"lecture": "L10",
-"q": "Values 25, 30, 40, 65, 120 are mapped with breaks at 30/60/90 and then with breaks at 50/100. How many regions change class?",
+"lecture": "L6",
+"q": "A diverging palette is centred on the average of the displayed values rather than on a meaningful reference. What is the problem?",
 "options": [
-"One",
-"Two",
-"Three",
-"Four"
-],
-"answer": 3,
-"explain": "بالأول: 1،2،2،3،4. بالثاني: 1،1،1،2،3. اللي بيتغير: 30، 40، 65، 120 = أربع مناطق من خمسة."
-},
-{
-"id": "q1-099",
-"type": "mcq",
-"difficulty": "very_hard",
-"lecture": "L9",
-"q": "A reader needs three actions (filter the discount range, switch the metric, reset) before comparing regions. Which change reduces interaction cost most?",
-"options": [
-"Add hover tooltips to the marks",
-"Expose one preconfigured control with a visible active state",
-"Add an animation between states",
-"Add a second y-axis"
+"It makes the palette qualitative",
+"The midpoint implies a meaningful reference, and a data-dependent centre shifts what reads as above or below",
+"Nothing; the average is always the right midpoint",
+"It changes the underlying values"
 ],
 "answer": 1,
-"explain": "تكلفة التفاعل بتقل لما نقلل عدد الخطوات ونوضح الحالة. كنترول واحد معد مسبقًا بيحوّل ثلاث خطوات لخطوة، والـ hover أو animation مش بيقللوا الخطوات."
+"explain": "الـ diverging بيقول للقارئ: ده فوق المرجع وده تحته. لو الـ midpoint هو متوسط البيانات، فالمرجع نفسه بيتحرك مع البيانات ويضلل.",
+"source": "new (ChatGPT house style)"
 },
 {
-"id": "q1-100",
+"id": "s1-055",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L7",
+"q": "What is the main strength of a pair plot in a multivariate workflow?",
+"options": [
+"It replaces the correlation matrix with exact numbers",
+"It proves which variables cause which",
+"It screens many pairwise relationships quickly",
+"It works only for categorical variables"
+],
+"answer": 2,
+"explain": "الـ pair plot أداة screening سريعة لعلاقات ثنائية كتير في نظرة واحدة، لكنه مش بيثبت سببية ولا بيدي أرقام دقيقة.",
+"source": "existing bank"
+},
+{
+"id": "s1-056",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L7",
+"q": "Why is every diagonal cell of a correlation matrix equal to 1?",
+"options": [
+"Because the mean of each variable is 1",
+"Because the scale runs from 0 to 1",
+"Because the matrix is symmetric",
+"Because each variable correlates perfectly with itself"
+],
+"answer": 3,
+"explain": "الخلية القطرية بتقارن المتغير بنفسه، والارتباط الكامل = 1. والـ symmetry معناها إن النص التاني من المصفوفة مكرر.",
+"source": "existing bank"
+},
+{
+"id": "s1-057",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L7",
+"q": "Multivariate visualization is best described as:",
+"options": [
+"Simultaneous reasoning across three or more attributes in one view or a coordinated set of views",
+"Any chart that uses more than one colour",
+"A table with more than three columns",
+"A chart with more than one axis"
+],
+"answer": 0,
+"explain": "الـ multivariate بيتكلم عن الاستدلال على أكتر من سمة مع بعض، حتى لو في كذا panel منسق، مش عن عدد الألوان.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-058",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L7",
+"q": "Dimensionality reduction is best described as:",
+"options": [
+"A method that removes outliers",
+"Creating derived axes that summarise multivariate variation, with some information discarded",
+"A way to make every variable comparable",
+"A lossless compression of the dataset"
+],
+"answer": 1,
+"explain": "الـ reduction بتعمل محاور مشتقة بتلخص التباين، وبترمي جزء من المعلومة دايمًا، فبتُستخدم للاستكشاف مش للتفسير الكامل.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-059",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L7",
+"q": "What does changing the axis order in a parallel coordinates plot change?",
+"options": [
+"The normalisation method",
+"The number of dimensions",
+"The visible crossing pattern, because only adjacent axes are compared directly",
+"The underlying values"
+],
+"answer": 2,
+"explain": "الترتيب بيغيّر التقاطعات اللي بتشوفها، لأن المقارنة المباشرة بتحصل بين الـ axes المتجاورة. مفيش ترتيب أمثل دايمًا، الترتيب بيتبع المهمة.",
+"source": "existing bank"
+},
+{
+"id": "s1-060",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L7",
+"q": "Which of the following is NOT an appropriate use of marker size?",
+"options": [
+"Approximate magnitude",
+"Drawing attention to large cases",
+"A secondary quantitative variable",
+"Exact ranking of values"
+],
+"answer": 3,
+"explain": "الـ area بتتقري تقريبيًا، فمينفعش نعتمد عليها في ترتيب دقيق. للترتيب الدقيق: position أو length.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-061",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L7",
+"q": "A scatter plot must distinguish eight categories by hue. The better approach is:",
+"options": [
+"Facet into small multiples or highlight a few categories at a time",
+"Use eight saturated hues and rely on the legend",
+"Encode category by marker size",
+"Remove the category variable"
+],
+"answer": 0,
+"explain": "تمانية ألوان صعب تمييزها وممكن تتراكب. الـ small multiples أو الـ highlighting بيحافظوا على الدقة والسياق.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-062",
 "type": "mcq",
 "difficulty": "very_hard",
 "lecture": "L7",
-"q": "One task asks which single customers are unusual; another asks where the mass of points sits. Which technique answers each?",
+"q": "Segment means are: spend 850, 1,200 and 2,400 EGP; visits 12, 18 and 30; return rate 4.5, 6.0 and 9.0 percent. Before normalization, which variable decides the shape of every parallel-coordinates profile?",
 "options": [
-"Sampling for the case-level question, aggregation for the density question",
-"Aggregation for the case-level question, sampling for the density question",
-"Both need aggregation, because individual marks cannot be read",
-"Both need PCA, because it preserves every observation"
+"All three equally, because each has three values",
+"Spend, because its range of 1,550 dwarfs the ranges of 18 and 4.5",
+"Visits, because it has the most observations",
+"Return rate, because it is a percentage"
+],
+"answer": 1,
+"explain": "الخطوط بتترسم على محاور بوحداتها الخام، فالمتغير صاحب أكبر مدى (Spend بمدى 1,550) هو اللي بيحدد شكل البروفايل، والفرق في Visits وReturn بيختفي.",
+"source": "existing bank"
+},
+{
+"id": "s1-063",
+"type": "mcq",
+"difficulty": "very_hard",
+"lecture": "L7",
+"q": "Visits, spend and orders correlate at 0.79 to 0.91. A composite index averages four standardized measures. What happens to the weight of that cluster when one of the three is dropped?",
+"options": [
+"It rises from 66.7% to 75%",
+"It stays at 75% because the measures are correlated",
+"It falls from 75% to 66.7%",
+"It falls to 25%"
+],
+"answer": 2,
+"explain": "بأربع مقاييس: 3 من 4 = 75% للـ cluster. لو شيلنا واحد: 2 من 3 = 66.7%. يعني التكرار كان بيضاعف وزن نفس البُعد.",
+"source": "existing bank"
+},
+{
+"id": "s1-064",
+"type": "mcq",
+"difficulty": "very_hard",
+"lecture": "L7",
+"q": "Two components explain 83% of variance, but the loadings show component 1 is dominated by spend and orders, which correlate at 0.91. What is the defensible reading?",
+"options": [
+"The correlation of 0.91 can be ignored once PCA is applied",
+"The two components are independent dimensions of behaviour",
+"A general 'customer value' factor that explains everything",
+"Component 1 is essentially the spend/orders dimension, so report it as that rather than as a broad factor"
+],
+"answer": 3,
+"explain": "الـ loadings هي اللي بتسمّي المكوّن. لو مسيطر عليه spend وorders المترابطين، فهو بُعد واحد مش عامل عام، والتسمية العامة overclaiming.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-065",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L8",
+"q": "A daily series has a date with no record at all. How should it be handled?",
+"options": [
+"Investigate why it is missing before any imputation",
+"Fill it with zero so the line stays continuous",
+"Delete the whole month that contains it",
+"Interpolate and present the result as observed data"
 ],
 "answer": 0,
-"explain": "الـ sampling بيحافظ على المشاهدات الفردية فينفع لسؤال الحالة، والـ aggregation (hexbin مثلًا) بيحافظ على الكثافة فينفع لسؤال التوزيع، وكل واحد بيخسر حاجة."
+"explain": "غياب التسجيل مش صفر: صفر معناه اتقاس وكان صفر، والناقص معناه مش معروف. لازم نتحقق من السبب الأول.",
+"source": "existing bank"
+},
+{
+"id": "s1-066",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L8",
+"q": "Why index two time series to 100 at a common baseline date?",
+"options": [
+"To make the two series share one axis scale",
+"To compare growth rather than absolute level",
+"To convert both series into cumulative totals",
+"To remove missing values from both series"
+],
+"answer": 1,
+"explain": "لما المستويات مختلفة جدًا، الـ index بيحوّل المقارنة من الحجم المطلق للنمو النسبي، وكل سلسلة بتبدأ من 100.",
+"source": "existing bank"
+},
+{
+"id": "s1-067",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L8",
+"q": "A time series is best described as:",
+"options": [
+"Any table that contains a date column",
+"A set of categories measured once",
+"An ordered sequence of observations indexed by time",
+"A chart with a line on it"
+],
+"answer": 2,
+"explain": "الشرط مش وجود عمود تاريخ، بل إن المشاهدات مرتبة ومفهرسة بالزمن، فالترتيب والمسافات جزء من البيانات.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-068",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L8",
+"q": "Dates should not be sorted alphabetically because:",
+"options": [
+"Alphabetical order changes the values",
+"Dates cannot be stored as text",
+"Sorting removes missing dates",
+"The order and spacing of time are part of the data"
+],
+"answer": 3,
+"explain": "الترتيب الزمني معناه إن الفترة والمسافة بين التواريخ جزء من التحليل، والترتيب الأبجدي بيكسر ده.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-069",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L8",
+"q": "What is a calendar heatmap good at, and where does it fail?",
+"options": [
+"It reveals repeated daily or weekly structure, but it is weak for precise numeric comparison",
+"It works only for monthly data",
+"It shows exact values, but it hides weekday patterns",
+"It replaces a line chart for trend estimation"
+],
+"answer": 0,
+"explain": "الـ calendar heatmap بيكشف الأنماط المتكررة (يوم الأسبوع، أسابيع الشهر) بالموقع واللون، لكنه مش أداة مقارنة رقمية دقيقة.",
+"source": "existing bank"
+},
+{
+"id": "s1-070",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L8",
+"q": "A rate chart spikes sharply in months when the denominator is tiny. The most defensible response is:",
+"options": [
+"Delete the spiking months",
+"Show the level alongside the rate, or aggregate to a more stable base",
+"Switch to a pie chart",
+"Increase the line width"
+],
+"answer": 1,
+"explain": "النسبة على أساس صغير بتبقى غير مستقرة. عرض المستوى جنب النسبة أو التجميع بيحل المشكلة بدون حذف بيانات.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-071",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L8",
+"q": "Which of the following is NOT an honest temporal practice?",
+"options": [
+"Breaking the line at a genuine data gap",
+"Showing a longer, justified time window",
+"Choosing the start date that makes the trend look steepest",
+"Stating the smoothing window used"
+],
+"answer": 2,
+"explain": "اختيار نقطة البداية لتضخيم الاتجاه تحريف. الأمانة إننا نعرض نافذة مبررة ونعلن التجميع والتنعيم.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-072",
+"type": "mcq",
+"difficulty": "very_hard",
+"lecture": "L8",
+"q": "A segment's revenue rises from 200,000 to 900,000. A slide says 'revenue grew by 350%'. What is the precise reading?",
+"options": [
+"Correct only if the base were the new level, 900,000",
+"Wrong: the growth is 4.5%, because the ratio is 900,000 to 200,000",
+"Wrong: the growth is 250%, because percentages must stay below 100",
+"Correct: the change is +700,000, which is 350% of the original level"
+],
+"answer": 3,
+"explain": "percent change = (900,000/200,000 − 1) × 100 = 350%، والزيادة 700,000 وهي فعلًا 350% من الـ base القديم. المشكلة مش في الحساب، بل إن الـ base صغير فلازم نعرض المستوى جنب النسبة.",
+"source": "existing bank"
+},
+{
+"id": "s1-073",
+"type": "mcq",
+"difficulty": "very_hard",
+"lecture": "L8",
+"q": "Ten days of sales include two days with no record. The eight recorded days sum to 36,300. What does zero-filling do to the daily average?",
+"options": [
+"It lowers it from 4,537.5 to 3,630, about 20% too low",
+"It raises it from 3,630 to 4,537.5",
+"It makes it undefined, because division by zero",
+"It leaves it unchanged because the sum is the same"
+],
+"answer": 0,
+"explain": "الصح 36,300/8 = 4,537.5. لو حطينا صفر لليومين: 36,300/10 = 3,630، أي أقل بحوالي 20%، وده انهيار وهمي.",
+"source": "existing bank"
+},
+{
+"id": "s1-074",
+"type": "mcq",
+"difficulty": "very_hard",
+"lecture": "L8",
+"q": "Revenue rises from 480,000 to 552,000 while orders fall from 4,000 to 3,600. What happened to average order value?",
+"options": [
+"It stayed at 120 because revenue and orders moved in opposite directions",
+"It rose from 120 to about 153, roughly 28% higher",
+"It fell by 10%, following orders",
+"It rose by 15%, following revenue"
+],
+"answer": 1,
+"explain": "AOV = 480,000/4,000 = 120، وبعدين 552,000/3,600 = 153.3، أي +27.8%. الإيراد زاد 15% رغم نزول الأوردرز 10%، فالقيمة لكل أوردر هي اللي رفعت الرقم.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-075",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L9",
+"q": "In a Plotly figure, what does clicking a legend entry usually do?",
+"options": [
+"It filters the underlying data permanently",
+"It exports the figure to HTML",
+"It hides or shows that trace without recomputing summaries",
+"It recomputes every summary in the figure"
+],
+"answer": 2,
+"explain": "الـ legend toggle بيغيّر visibility بس؛ البيانات والـ summaries ما بتتغيرش. ده مش analytical filter.",
+"source": "existing bank"
+},
+{
+"id": "s1-076",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L9",
+"q": "Direct manipulation in an interface requires that:",
+"options": [
+"Every control is hidden behind a menu",
+"The user writes a query for each change",
+"The chart updates only after a full reload",
+"Objects and actions are visible, results are immediate, and actions feel reversible"
+],
+"answer": 3,
+"explain": "الـ direct manipulation بتقلل المسافة بين النية والنتيجة: العنصر ظاهر، الاستجابة فورية، والتراجع ممكن.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-077",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L9",
+"q": "A dropdown control earns its place when:",
+"options": [
+"It changes a meaningful dimension or metric and has a clear label",
+"It makes the chart animate",
+"It cycles through colours",
+"It hides the legend"
+],
+"answer": 0,
+"explain": "الكنترول لازم يجاوب سؤال مستخدم. dropdown بيغيّر مقياس أو بُعد ذي معنى، مش خيارات تقنية كتير مش مفهومة.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-078",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L9",
+"q": "Why is brushing and linking often better than adding a fifth channel to one scatter plot?",
+"options": [
+"Because it reduces the dataset size",
+"Because it lets each view keep a precise encoding while a shared selection carries the subset",
+"Because it removes the need for colour",
+"Because it makes the chart static"
+],
+"answer": 1,
+"explain": "بدل ما نحمّل رسمة واحدة channels أكتر من قدرتها، بنفصل الـ views ونربطهم بـ shared selection، فكل view بيفضل دقيق.",
+"source": "existing bank"
+},
+{
+"id": "s1-079",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L9",
+"q": "Zooming into a long time series loses orientation. Which design element restores it?",
+"options": [
+"A second y-axis",
+"A darker background",
+"A range slider or mini overview that keeps the full span visible",
+"A larger legend"
+],
+"answer": 2,
+"explain": "الـ overview-plus-focus: الـ range slider بيحافظ على المدى الكامل تحت الرسم، فالمستخدم مش بيضيع مكانه بعد الزوم.",
+"source": "existing bank"
+},
+{
+"id": "s1-080",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L9",
+"q": "What is the main risk of animating a time series?",
+"options": [
+"It prevents hovering",
+"It uses too much memory",
+"It always changes the values",
+"Viewers must remember previous frames, so exact comparison across states is hard"
+],
+"answer": 3,
+"explain": "المقارنة بين frames منفصلة بتعتمد على الذاكرة. لما المقارنة الدقيقة مطلوبة، الـ small multiples أو الـ side-by-side أأمن.",
+"source": "existing bank"
+},
+{
+"id": "s1-081",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L9",
+"q": "Overview, then focus, then filter, then details is best described as:",
+"options": [
+"A strategy that depends on the task and the dataset",
+"A rigid sequence every dashboard must follow",
+"A rule that forbids zooming",
+"A requirement for static charts"
+],
+"answer": 0,
+"explain": "ده heuristic للتصميم مش وصفة ثابتة. الترتيب بيتغير حسب السؤال والبيانات، لكن الفكرة إن السياق يفضل موجود.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-082",
+"type": "mcq",
+"difficulty": "very_hard",
+"lecture": "L9",
+"q": "A figure shows Web (revenue 4.5M, profit 1.17M) and Store (3.0M, 0.54M). A KPI card reports the overall margin. What happens when the reader toggles Store off the legend, then instead filters to Store?",
+"options": [
+"Toggle: KPI becomes 26.0%; filter: KPI stays 22.8%",
+"Toggle: KPI stays 22.8%; filter: KPI becomes 18.0%",
+"Both leave the KPI at 22.8%",
+"Both change the KPI to 26.0%"
+],
+"answer": 1,
+"explain": "الـ toggle بيخفي marks بتاعة Store بس، فالـ KPI بيفضل 22.8%. أما الفلتر على Store فبيشيل صفوف Web من الـ view، فالمتبقي هو Store بهامش 0.54/3.0 = 18.0%.",
+"source": "existing bank"
+},
+{
+"id": "s1-083",
+"type": "mcq",
+"difficulty": "very_hard",
+"lecture": "L9",
+"q": "A filter reduces a view from 500 rows to 120. Which statement is correct?",
+"options": [
+"The underlying data are permanently reduced to 120 rows",
+"Only the colours change, so the summaries stay the same",
+"Every summary recomputes on the 120 rows, while the underlying data are unchanged",
+"The filter behaves exactly like a legend toggle"
+],
+"answer": 2,
+"explain": "الفلتر بيغيّر الـ subset اللي الـ view بتحسب عليه، فالـ counts والمتوسطات بتتغير. البيانات نفسها ما اتغيرتش، وده الفرق عن الـ toggle.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-084",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L10",
+"q": "A choropleth map is strongest when which condition holds?",
+"options": [
+"The values are raw totals that grow with region size",
+"The regions have very different physical areas",
+"Each polygon carries several different metrics at once",
+"Each polygon has one comparable statistic, such as a rate or index"
+],
+"answer": 3,
+"explain": "الـ choropleth بيملا المنطقة بلون واحد، فهو قوي لما كل منطقة عندها إحصائية واحدة قابلة للمقارنة (rate، نسبة، كثافة).",
+"source": "existing bank"
+},
+{
+"id": "s1-085",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L10",
+"q": "When is a point or symbol map preferable to a choropleth?",
+"options": [
+"When the locations are discrete and the totals matter",
+"When the polygons are large and irregular",
+"When every region carries a comparable rate",
+"When the task is to compare regional percentages"
+],
+"answer": 0,
+"explain": "المواقع المتفرقة (فروع، مستشفيات) والإجماليات بتتشاف أحسن بـ symbols على الخريطة، مش بملء مساحات مش متناسبة مع القيمة.",
+"source": "existing bank"
+},
+{
+"id": "s1-086",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L10",
+"q": "The three common geometry families in geospatial data are:",
+"options": [
+"Nominal, ordinal and quantitative",
+"Point, line and polygon",
+"Static, interactive and animated",
+"Table, network and tree"
+],
+"answer": 1,
+"explain": "النوع الهندسي بيحدد السؤال والعلامة: نقط لمواقع، خطوط لمسارات، مضلعات لمناطق.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-087",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L10",
+"q": "A global choropleth compares revenue per person. Which projection property matters most for that task?",
+"options": [
+"Preserving local shape",
+"Preserving distance along routes",
+"Preserving area",
+"Preserving direction"
+],
+"answer": 2,
+"explain": "لما اللون بيمثل كثافة أو نسبة لكل شخص، فمساحة كل بلد لازم تبقى عادلة، وإلا الحكم البصري على «حجم» المنطقة يبقى مضلل: equal-area أنسب.",
+"source": "existing bank"
+},
+{
+"id": "s1-088",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L10",
+"q": "Why is an ISO country code a safer join key than a country name?",
+"options": [
+"Because names are stored as numbers",
+"Because ISO codes are shorter",
+"Because names cannot be indexed",
+"Because names vary in spelling and language, so a join on them silently drops or duplicates rows"
+],
+"answer": 3,
+"explain": "أسماء البلاد بتختلف في الهجاء واللغة (Egypt/Misr/مصر)، فالجوين بيتوه. الكود الثابت زي ISO3 بيضمن ربط صحيح.",
+"source": "existing bank"
+},
+{
+"id": "s1-089",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L10",
+"q": "Which statement about choropleth class breaks is correct?",
+"options": [
+"Unequal breaks can exaggerate or hide differences between regions",
+"Breaks only matter for raw totals",
+"More classes always improve the map",
+"Any set of breaks gives the same impression"
+],
+"answer": 0,
+"explain": "حدود الفئات قرار تصميمي بيغيّر الرسالة. نفس القيم ممكن تبان متقاربة أو متباعدة حسب الـ breaks.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-090",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L10",
+"q": "A detailed road basemap behind a choropleth harms the chart mainly because:",
+"options": [
+"It increases the file size",
+"It competes with the thematic layer and breaks the visual hierarchy",
+"It changes the projection",
+"It removes the legend"
+],
+"answer": 1,
+"explain": "الخريطة الأساسية لازم تفضل خلفية هادية. التفاصيل الكتير بتزاحم طبقة البيانات، والقراءة بتبطأ.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-091",
+"type": "mcq",
+"difficulty": "very_hard",
+"lecture": "L10",
+"q": "Country A: revenue 9M, 300k orders. B: 6M, 50k orders. C: 3M, 120k orders. How do the rankings differ between raw revenue and revenue per order?",
+"options": [
+"Raw: A, B, C; per order: A, B, C",
+"Raw: B, A, C; per order: A, B, C",
+"Raw: A, B, C; per order: B, A, C",
+"Raw: A, C, B; per order: B, C, A"
+],
+"answer": 2,
+"explain": "الإجمالي: 9 > 6 > 3 يعني A ثم B ثم C. لكل order: B 120، A 30، C 25، فالترتيب بيتقلب بين B وA.",
+"source": "existing bank"
+},
+{
+"id": "s1-092",
+"type": "mcq",
+"difficulty": "very_hard",
+"lecture": "L10",
+"q": "A dot-density map of customers and a choropleth of customer counts by region give different impressions of where customers concentrate. Why?",
+"options": [
+"Dot density cannot show counts",
+"One of the two must have a data error",
+"The choropleth uses a projection and the dot map does not",
+"They answer different questions: dots show concentration per area, the choropleth shows totals per polygon"
+],
+"answer": 3,
+"explain": "الـ dot density بتوضح التركيز داخل المساحة، والـ choropleth بتلوّن إجمالي كل منطقة. الاتنين صح لسؤالين مختلفين، والوحدة والـ denominator هما اللي بيغيّروا الانطباع.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-093",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L11",
+"q": "What separates a dashboard from a collage of charts?",
+"options": [
+"Coordinated views that serve one stated purpose for a known audience",
+"The presence of at least one map",
+"The number of charts on the page",
+"The use of a dark background"
+],
+"answer": 0,
+"explain": "الـ dashboard مش تجميع رسومات: هو interface منسّق، كل view فيه له دور، والتفاعل بيخدم مهمة واحدة معروفة لجمهور معروف.",
+"source": "existing bank"
+},
+{
+"id": "s1-094",
+"type": "mcq",
+"difficulty": "medium",
+"lecture": "L11",
+"q": "Why does a single large KPI number without comparison fail as a dashboard summary?",
+"options": [
+"Because a KPI card cannot be filtered",
+"Because the reader cannot tell whether it is good, bad, improving or normal",
+"Because numbers are harder to read than charts",
+"Because KPIs must always be percentages"
+],
+"answer": 1,
+"explain": "الرقم لوحده من غير target أو فترة سابقة أو rate مش بيقول حاجة عن الأداء. المحاضرة بتقول الـ KPI محتاج context.",
+"source": "existing bank"
+},
+{
+"id": "s1-095",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L11",
+"q": "A dashboard must let the reader compare two regions while keeping both visible. Which interaction fits, and why?",
+"options": [
+"Filter to one region, because it is simpler",
+"Remove the other region from the data source",
+"Highlight or select, because it preserves the comparison set",
+"Add a second dashboard for the other region"
+],
+"answer": 2,
+"explain": "الـ highlight بيغير التأكيد مش البيانات، فالمجموعة الكاملة تفضل موجودة للمقارنة. الفلتر بيشيل الطرف التاني فبيضيع السياق.",
+"source": "existing bank"
+},
+{
+"id": "s1-096",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L11",
+"q": "Why must a category keep the same colour across every view of one dashboard?",
+"options": [
+"Because the software requires it",
+"Because colour is the only channel available",
+"Because it reduces the file size",
+"Because changing the mapping forces the reader to relearn the legend in each view"
+],
+"answer": 3,
+"explain": "اللون في الـ dashboard نظام: لو Electronics أخضر في view وأحمر في تانية، القارئ لازم يتعلم الترميز من جديد وده حمل إدراكي زائد.",
+"source": "existing bank"
+},
+{
+"id": "s1-097",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L11",
+"q": "Which title is defensible on a chart whose evidence is a modest, noisy rise?",
+"options": [
+"Monthly revenue, January to December, with a slight upward drift",
+"Revenue collapsed in the last quarter",
+"Revenue will double next year",
+"Revenue is driven by marketing spend"
+],
+"answer": 0,
+"explain": "العنوان لازم يوصف اللي البيانات بتقوله. الادعاء الأقوى من الدليل (انهيار، توقع، سببية) بيبقى overclaiming.",
+"source": "existing bank"
+},
+{
+"id": "s1-098",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L11",
+"q": "Which of the following is NOT listed as a dashboard red flag in the course?",
+"options": [
+"Duplicate charts repeating the same question",
+"A single KPI card that shows a target and a trend",
+"Hidden filter state",
+"Too many KPIs with no prioritisation"
+],
+"answer": 1,
+"explain": "كارت واحد بيتابع هدف واتجاه هو تصميم سليم. الأعلام الحمراء هي التكرار، وغياب الأولوية، والحالة المخفية، والادعاء السببي.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-099",
+"type": "mcq",
+"difficulty": "hard",
+"lecture": "L11",
+"q": "A dashboard puts twelve filters above three charts. The main problem is:",
+"options": [
+"Filters must be placed at the bottom",
+"Filters cannot be used with KPIs",
+"Each control should answer a likely question, and twelve controls add cognitive load without a task",
+"Filters are always unnecessary"
+],
+"answer": 2,
+"explain": "الفلتر له معنى لو بيخدم سؤال محتمل. اثناشر كنترول بيعمل combinatorial states ويصعّب معرفة الحالة الحالية.",
+"source": "new (ChatGPT house style)"
+},
+{
+"id": "s1-100",
+"type": "mcq",
+"difficulty": "very_hard",
+"lecture": "L11",
+"q": "Region A has revenue 30.0M and profit 4.80M; Region B has revenue 10.0M and profit 3.00M. Which statement about the company margin is correct?",
+"options": [
+"23.0%, and the ratio of sums overstates it by 3.5 points",
+"19.5%, and the simple average overstates it by 7.0 points",
+"21.25%, and the two methods agree",
+"19.5%, and the simple average of the two margins overstates it by 3.5 points"
+],
+"answer": 3,
+"explain": "Margins: A 16%، B 30%. الشركة = (4.80+3.00)/(30+10) = 7.8/40 = 19.5%. المتوسط البسيط = 23%، فبيضخّم 3.5 نقطة، لأن B الصغيرة واخدة نفس وزن A الكبيرة.",
+"source": "existing bank"
 },
 {
 "id": "q3-001",
