@@ -12164,20 +12164,23 @@ const QUIZ_DATA = [
 "salience",
 "visual salience"
 ],
-"explain": "التصميم بيحدد salience: إيه اللي العين تشوفه الأول. chart صح حسابيًا ممكن يوصل رسالة غلط لو الترتيب البصري غلط."
+"explain": "التصميم بيحدد salience: إيه اللي العين تشوفه الأول. chart صح حسابيًا ممكن يوصل رسالة غلط لو الترتيب البصري غلط.",
+"source": "existing"
 },
 {
 "id": "s2-002",
 "type": "complete",
 "difficulty": "medium",
 "lecture": "L6",
-"q": "In the signal-versus-noise model, elements that look secondary but are necessary for correct interpretation are called ____.",
-"answer": "context",
+"q": "For a variable that runs from low to high, the palette family that makes magnitude feel ordered is ____.",
+"answer": "sequential",
 "accept": [
-"context",
-"contextual elements"
+"sequential",
+"sequential palette",
+"sequential scale"
 ],
-"explain": "signal هو اللي بيجاوب على السؤال، noise زخرفة، وcontext حاجات تبدو ثانوية لكن من غيرها القراءة تبقى غلط زي وحدة القياس أو الـ benchmark."
+"explain": "الـ sequential بيعتمد على تدرج في الـ lightness، وده اللي بيخلي المقدار يبان مرتب من أقل لأكتر.",
+"source": "existing"
 },
 {
 "id": "s2-003",
@@ -12191,249 +12194,60 @@ const QUIZ_DATA = [
 "qualitative palette",
 "categorical"
 ],
-"explain": "الفئات غير المرتبة بتاخد qualitative palette بهues مختلفة، من غير أي إيحاء بترتيب أو مقدار."
+"explain": "الفئات غير المرتبة بتاخد qualitative palette بهues مختلفة، من غير أي إيحاء بترتيب أو مقدار.",
+"source": "existing"
 },
 {
 "id": "s2-004",
 "type": "complete",
 "difficulty": "medium",
 "lecture": "L6",
-"q": "For a variable that runs from low to high, the palette family that makes magnitude feel ordered is ____.",
-"answer": "sequential",
+"q": "In the signal-versus-noise model, elements that look secondary but are necessary for correct interpretation are called ____.",
+"answer": "context",
 "accept": [
-"sequential",
-"sequential palette",
-"sequential scale"
+"context",
+"contextual elements"
 ],
-"explain": "الـ sequential بيعتمد على تدرج في الـ lightness، وده اللي بيخلي المقدار يبان مرتب من أقل لأكتر."
+"explain": "signal هو اللي بيجاوب على السؤال، noise زخرفة، وcontext حاجات تبدو ثانوية لكن من غيرها القراءة تبقى غلط زي وحدة القياس أو الـ benchmark.",
+"source": "existing"
 },
 {
 "id": "s2-005",
 "type": "complete",
 "difficulty": "medium",
-"lecture": "L7",
-"q": "A parallel coordinates plot compares profiles across metrics in different units only after ____.",
-"answer": "normalization",
+"lecture": "L6",
+"q": "Colour-only encoding is an accessibility risk because the meaning then rests on ____ alone.",
+"answer": "hue discrimination",
 "accept": [
-"normalization",
-"normalisation",
-"normalizing",
-"scaling",
-"standardization"
+"hue discrimination",
+"hue",
+"colour discrimination",
+"color discrimination",
+"hue perception",
+"colour perception"
 ],
-"explain": "من غير normalization، المتغير صاحب أكبر مدى هو اللي بيحدد شكل كل خط، والمقارنة تبقى بلا معنى."
+"explain": "الاعتماد على اللون لوحده خطر: قارئ عنده عمى ألوان أو شاشة بتحوّل الدرجات بيخسر المعنى. الحل إننا نضيف قناة تانية زي الشكل أو اللابل أو الترتيب.",
+"source": "new"
 },
 {
 "id": "s2-006",
 "type": "complete",
 "difficulty": "medium",
-"lecture": "L7",
-"q": "In PCA, the ____ show where each observation lies in component space, while the loadings show how the original variables build each component.",
-"answer": "scores",
+"lecture": "L6",
+"q": "Type size and weight on a chart should reflect ____, not decoration.",
+"answer": "information priority",
 "accept": [
-"scores",
-"component scores",
-"pc scores"
+"information priority",
+"the information hierarchy",
+"hierarchy of information",
+"priority of information",
+"information hierarchy"
 ],
-"explain": "الـ scores = مكان المشاهدة، والـ loadings = مساهمة المتغيرات الأصلية. من غير الـ loadings مفيش تفسير للمعنى."
+"explain": "حجم الخط ووزنه مش زينة: لازم يعكسوا أولوية المعلومة، فالعنوان أقوى من الـ subtitle والـ subtitle أقوى من المحاور.",
+"source": "new"
 },
 {
 "id": "s2-007",
-"type": "complete",
-"difficulty": "medium",
-"lecture": "L7",
-"q": "Humans compare lengths and aligned positions more accurately than they compare ____.",
-"answer": "areas",
-"accept": [
-"areas",
-"area",
-"sizes",
-"size"
-],
-"explain": "الـ area وangle أقل دقة من position وlength، فمينفعش نعتمد عليهم في ترتيب كمي دقيق."
-},
-{
-"id": "s2-008",
-"type": "complete",
-"difficulty": "medium",
-"lecture": "L8",
-"q": "A missing date in a series is a data-quality signal: absence of a record is not the same as a measured ____.",
-"answer": "zero",
-"accept": [
-"zero",
-"0"
-],
-"explain": "صفر معناه اتقاس وكان صفر، والناقص معناه مش معروف. ربط الخط فوق الفجوة بيوهم باستمرارية مش موجودة."
-},
-{
-"id": "s2-009",
-"type": "complete",
-"difficulty": "medium",
-"lecture": "L8",
-"q": "To compare growth rather than absolute level, each series is set to ____ at a common baseline date.",
-"answer": "100",
-"accept": [
-"100",
-"one hundred"
-],
-"explain": "الـ index to 100 بيحوّل المقارنة من الحجم المطلق للنمو النسبي، وكل سلسلة بتبدأ من نفس النقطة."
-},
-{
-"id": "s2-010",
-"type": "complete",
-"difficulty": "medium",
-"lecture": "L9",
-"q": "Clicking a legend entry in a Plotly figure usually toggles trace ____ instead of filtering the underlying data.",
-"answer": "visibility",
-"accept": [
-"visibility",
-"visible"
-],
-"explain": "الـ legend toggle بيخفي أو يظهر trace، لكنه مش بيعيد حساب الـ summaries زي الـ analytical filter."
-},
-{
-"id": "s2-011",
-"type": "complete",
-"difficulty": "medium",
-"lecture": "L9",
-"q": "A ____ slider keeps an overview of the full time span while the main panel shows the focused interval.",
-"answer": "range",
-"accept": [
-"range",
-"rangeslider",
-"range slider"
-],
-"explain": "الـ range slider هو تطبيق overview-plus-focus: المدى الكامل بيفضل ظاهر تحت الرسم، والمستخدم بيزوم على فترة."
-},
-{
-"id": "s2-012",
-"type": "complete",
-"difficulty": "medium",
-"lecture": "L9",
-"q": "Hover is a details-on-demand technique, so information the reader needs in order to interpret the chart must not be ____ only.",
-"answer": "hover",
-"accept": [
-"hover",
-"hover-only",
-"on hover"
-],
-"explain": "الـ hover مش متاح لكل المستخدمين زي الـ touch والـ keyboard، فالمعلومة الأساسية لازم تكون ظاهرة أو في مكان تاني."
-},
-{
-"id": "s2-013",
-"type": "complete",
-"difficulty": "medium",
-"lecture": "L10",
-"q": "A choropleth needs one comparable ____ per region, usually a rate or an index rather than a raw total.",
-"answer": "statistic",
-"accept": [
-"statistic",
-"value",
-"measure",
-"metric"
-],
-"explain": "الخريطة بتلوّن المنطقة كلها بقيمة واحدة، فلازم تكون إحصائية واحدة قابلة للمقارنة ومنسوبة لـ denominator مناسب."
-},
-{
-"id": "s2-014",
-"type": "complete",
-"difficulty": "medium",
-"lecture": "L10",
-"q": "Proportional symbols should scale marker ____ to the value, not the radius.",
-"answer": "area",
-"accept": [
-"area",
-"areas"
-],
-"explain": "الـ area هي اللي بتشفّر القيمة، فنصف القطر بيتحرك مع الجذر التربيعي. لو كبّرنا الـ radius مباشرة، المساحة بتتضخم بشكل كبير."
-},
-{
-"id": "s2-015",
-"type": "complete",
-"difficulty": "medium",
-"lecture": "L10",
-"q": "In a treemap, rectangle area encodes ____ while nesting encodes the hierarchy.",
-"answer": "magnitude",
-"accept": [
-"magnitude",
-"value",
-"size",
-"quantity"
-],
-"explain": "التداخل بيمثل parent-child، والمساحة بتمثل المقدار، واللون ممكن يمثل مقياس تاني."
-},
-{
-"id": "s2-016",
-"type": "complete",
-"difficulty": "medium",
-"lecture": "L11",
-"q": "A dashboard is a coordinated analytical ____, not a collage of charts.",
-"answer": "interface",
-"accept": [
-"interface",
-"tool",
-"system"
-],
-"explain": "كل view في الـ dashboard له دور، والتفاعل بيخدم مهمة واحدة معروفة لجمهور معروف، مش تجميع رسومات على صفحة."
-},
-{
-"id": "s2-017",
-"type": "complete",
-"difficulty": "medium",
-"lecture": "L11",
-"q": "The three parts of the dashboard anatomy are summary, evidence and ____.",
-"answer": "interaction",
-"accept": [
-"interaction",
-"interactivity",
-"controls"
-],
-"explain": "الـ KPIs هي الـ summary، والرسومات هي الـ evidence، والفلترة والأكشنز هي الـ interaction."
-},
-{
-"id": "s2-018",
-"type": "complete",
-"difficulty": "medium",
-"lecture": "L11",
-"q": "A KPI needs context, meaning a comparison, a target, a rate or a ____.",
-"answer": "period",
-"accept": [
-"period",
-"time period",
-"previous period",
-"baseline period"
-],
-"explain": "رقم لوحده مش بيقول حاجة. لازم target أو فترة سابقة أو rate عشان القارئ يعرف هو أحسن ولا أوحش."
-},
-{
-"id": "s2-019",
-"type": "complete",
-"difficulty": "medium",
-"lecture": "L8",
-"q": "A line implies a meaningful ordered path, so connecting points across a genuine data gap implies ____ that does not exist.",
-"answer": "continuity",
-"accept": [
-"continuity",
-"continuation"
-],
-"explain": "الخط معناها استمرارية. لو فيه فجوة حقيقية، الخط بيوهم ببيانات مش موجودة، والأفضل خط مقطوع أو نقاط."
-},
-{
-"id": "s2-020",
-"type": "complete",
-"difficulty": "medium",
-"lecture": "L7",
-"q": "A pair plot is strong for ____ many pairwise relationships but weak for high-level synthesis.",
-"answer": "screening",
-"accept": [
-"screening",
-"scanning",
-"exploring"
-],
-"explain": "الـ pair plot بيعدي على علاقات كتير بسرعة، لكنه مش بيجمّع الصورة الكبيرة ولا بيثبت سببية."
-},
-{
-"id": "s2-021",
 "type": "complete",
 "difficulty": "hard",
 "lecture": "L6",
@@ -12445,137 +12259,26 @@ const QUIZ_DATA = [
 "center",
 "centre"
 ],
-"explain": "من غير midpoint ذي معنى، الـ diverging بيخترع اتجاهين مش موجودين في البيانات."
+"explain": "من غير midpoint ذي معنى، الـ diverging بيخترع اتجاهين مش موجودين في البيانات.",
+"source": "existing"
 },
 {
-"id": "s2-022",
+"id": "s2-008",
 "type": "complete",
 "difficulty": "hard",
 "lecture": "L6",
-"q": "Because its hue steps are not perceptually uniform, a ____ palette can invent boundaries inside a continuous measure.",
-"answer": "rainbow",
+"q": "A takeaway title should be used only when the evidence actually ____ the claim it makes.",
+"answer": "supports",
 "accept": [
-"rainbow",
-"rainbow palette",
-"jet"
+"supports",
+"backs",
+"justifies"
 ],
-"explain": "الـ rainbow مش perceptually uniform، فالتغيير في الـ hue ممكن يبان كأنه قطع حقيقي في البيانات."
+"explain": "العنوان الاستنتاجي قوي في الإقناع، فبيبقى overclaiming لو البيانات مش داعماه. لازم مستوى الادعاء يطابق مستوى الدليل.",
+"source": "existing"
 },
 {
-"id": "s2-023",
-"type": "complete",
-"difficulty": "hard",
-"lecture": "L7",
-"q": "Correlation blocks that show several measures telling nearly the same story are evidence of ____.",
-"answer": "multicollinearity",
-"accept": [
-"multicollinearity",
-"collinearity",
-"redundancy"
-],
-"explain": "الـ multicollinearity معناها إن كذا متغير بيقولوا نفس الحاجة، فبتضيف clutter وبتدي وزن مضاعف لنفس البُعد."
-},
-{
-"id": "s2-024",
-"type": "complete",
-"difficulty": "hard",
-"lecture": "L8",
-"q": "A 7-day window suppresses within-week noise, while a 30-day window reveals slower movement but can ____ abrupt changes.",
-"answer": "delay",
-"accept": [
-"delay",
-"flatten",
-"hide",
-"smooth out"
-],
-"explain": "كل ما الـ window يطول، الـ smoothing بيزيد والاستجابة للتغيير المفاجئ بتتأخر أو بتتسطح."
-},
-{
-"id": "s2-025",
-"type": "complete",
-"difficulty": "hard",
-"lecture": "L9",
-"q": "Selection should produce a clear visual ____ so the user knows which marks are active.",
-"answer": "state",
-"accept": [
-"state",
-"selection state",
-"feedback"
-],
-"explain": "من غير visible state، المستخدم مش عارف هو مختار إيه، وحلقة observe-act-feedback بتتكسر."
-},
-{
-"id": "s2-026",
-"type": "complete",
-"difficulty": "hard",
-"lecture": "L7",
-"q": "In a bubble plot, opacity should be used to reduce ____ rather than to encode another critical variable.",
-"answer": "overlap",
-"accept": [
-"overlap",
-"overplotting",
-"occlusion"
-],
-"explain": "الـ opacity أداة لتقليل التراكب وبيان الكثافة، مش channel خامس للمتغيرات، لأنها مش بتقرأ كميًا."
-},
-{
-"id": "s2-027",
-"type": "complete",
-"difficulty": "hard",
-"lecture": "L8",
-"q": "Downsampling a time series requires an aggregation rule such as sum, mean, median or ____.",
-"answer": "count",
-"accept": [
-"count",
-"counting"
-],
-"explain": "التحويل لمستوى أبطأ لازم يحدد قاعدة التجميع: مجموع، متوسط، وسيط أو عدد. كل واحدة بتجاوب سؤال مختلف."
-},
-{
-"id": "s2-028",
-"type": "complete",
-"difficulty": "hard",
-"lecture": "L9",
-"q": "In Plotly, ____ gives lower-level control over traces, layout and update menus than Plotly Express.",
-"answer": "graph_objects",
-"accept": [
-"graph_objects",
-"graph objects",
-"go",
-"plotly.graph_objects"
-],
-"explain": "الـ Express بسيط وسريع للحالات الشائعة، والـ graph_objects بيكسب لما نحتاج تحكم أدق في الـ traces والـ subplots والـ menus."
-},
-{
-"id": "s2-029",
-"type": "complete",
-"difficulty": "hard",
-"lecture": "L10",
-"q": "Latitude and longitude are angular positions, so distance, area and direction calculations depend on the chosen ____.",
-"answer": "projection",
-"accept": [
-"projection",
-"map projection",
-"coordinate reference system",
-"crs"
-],
-"explain": "الإحداثيات الجغرافية مش x/y عادية؛ التحويل لسطح مستوي بيتم بـ projection، وخصائص المسافة والمساحة بتتغير معاها."
-},
-{
-"id": "s2-030",
-"type": "complete",
-"difficulty": "hard",
-"lecture": "L11",
-"q": "Counts may be summed, but a percentage must be recomputed from its numerator and ____ at the level being displayed.",
-"answer": "denominator",
-"accept": [
-"denominator",
-"base"
-],
-"explain": "النسبة مش additive. لازم نرجع للبسط والمقام عند نفس المستوى، وإلا الوزن بيبقى غلط لما المجموعات مختلفة الحجم."
-},
-{
-"id": "s2-031",
+"id": "s2-009",
 "type": "complete",
 "difficulty": "hard",
 "lecture": "L6",
@@ -12587,10 +12290,26 @@ const QUIZ_DATA = [
 "limited",
 "used sparingly"
 ],
-"explain": "التمييز بيشتغل بالندرة. لو كل عنصر ملوّن، مفيش حاجة بتشد الانتباه، والـ hierarchy بتختفي."
+"explain": "التمييز بيشتغل بالندرة. لو كل عنصر ملوّن، مفيش حاجة بتشد الانتباه، والـ hierarchy بتختفي.",
+"source": "existing"
 },
 {
-"id": "s2-032",
+"id": "s2-010",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L6",
+"q": "Because its hue steps are not perceptually uniform, a ____ palette can invent boundaries inside a continuous measure.",
+"answer": "rainbow",
+"accept": [
+"rainbow",
+"rainbow palette",
+"jet"
+],
+"explain": "الـ rainbow مش perceptually uniform، فالتغيير في الـ hue ممكن يبان كأنه قطع حقيقي في البيانات.",
+"source": "existing"
+},
+{
+"id": "s2-011",
 "type": "complete",
 "difficulty": "hard",
 "lecture": "L6",
@@ -12601,123 +12320,29 @@ const QUIZ_DATA = [
 "look-up",
 "search"
 ],
-"explain": "الرجوع للـ legend خطوة إدراكية إضافية. لو السلاسل قليلة، اللصق المباشر بيشيل الخطوة دي."
+"explain": "الرجوع للـ legend خطوة إدراكية إضافية. لو السلاسل قليلة، اللصق المباشر بيشيل الخطوة دي.",
+"source": "existing"
 },
 {
-"id": "s2-033",
-"type": "complete",
-"difficulty": "hard",
-"lecture": "L7",
-"q": "Small multiples keep a common ____ across panels so that subgroup comparison stays valid.",
-"answer": "scale",
-"accept": [
-"scale",
-"axis scale",
-"axes"
-],
-"explain": "لو كل panel له scale مختلف، المقارنة بينهم تبقى غلط. الـ small multiples قيمتها في إن الـ grammar والـ scale مشتركين."
-},
-{
-"id": "s2-034",
-"type": "complete",
-"difficulty": "hard",
-"lecture": "L8",
-"q": "Seasonality repeats at a known ____ frequency, while a cycle has no fixed period.",
-"answer": "calendar",
-"accept": [
-"calendar",
-"calendar-based",
-"fixed calendar"
-],
-"explain": "الـ seasonality مرتبطة بالتقويم (يومي، أسبوعي، سنوي)، أما الـ cycle فروح صعود وهبوط من غير فترة ثابتة."
-},
-{
-"id": "s2-035",
-"type": "complete",
-"difficulty": "hard",
-"lecture": "L9",
-"q": "Interaction cost rises when state is hidden, controls are undiscoverable, and the reset path is ____.",
-"answer": "hidden",
-"accept": [
-"hidden",
-"unclear",
-"not obvious",
-"missing"
-],
-"explain": "لو المستخدم مش عارف يرجّع الحالة الأصلية، التفاعل بيبقى مخاطرة، وده جزء من تكلفة التفاعل."
-},
-{
-"id": "s2-036",
-"type": "complete",
-"difficulty": "hard",
-"lecture": "L10",
-"q": "On a choropleth, unequal class ____ can exaggerate or hide differences between regions.",
-"answer": "breaks",
-"accept": [
-"breaks",
-"bins",
-"class breaks",
-"intervals"
-],
-"explain": "اختيار حدود الفئات بيغيّر الرسالة: نفس القيم ممكن تطلع «كلها متقاربة» أو «فيها فرق كبير» حسب الـ breaks."
-},
-{
-"id": "s2-037",
-"type": "complete",
-"difficulty": "hard",
-"lecture": "L11",
-"q": "The classic information-seeking sequence is overview, then focus, then filter, then ____ on demand.",
-"answer": "details",
-"accept": [
-"details",
-"detail"
-],
-"explain": "تبدأ بالصورة العامة، بعدين تركيز وفلترة، وبعدها تفاصيل للحالات المختارة. الترتيب ده بيحافظ على السياق."
-},
-{
-"id": "s2-038",
+"id": "s2-012",
 "type": "complete",
 "difficulty": "hard",
 "lecture": "L6",
-"q": "A takeaway title should be used only when the evidence actually ____ the claim it makes.",
-"answer": "supports",
+"q": "Annotations earn their place because they reduce ____, but they must not replace the axis or the evidence.",
+"answer": "search cost",
 "accept": [
-"supports",
-"backs",
-"justifies"
+"search cost",
+"the search",
+"lookup cost",
+"searching",
+"the search cost",
+"lookup effort"
 ],
-"explain": "العنوان الاستنتاجي قوي في الإقناع، فبيبقى overclaiming لو البيانات مش داعماه. لازم مستوى الادعاء يطابق مستوى الدليل."
+"explain": "الـ annotation بتقلل تكلفة البحث: بتوجّه العين للحتة المهمة على طول. لكنها مش بديل عن المحاور ولا عن الدليل نفسه.",
+"source": "new"
 },
 {
-"id": "s2-039",
-"type": "complete",
-"difficulty": "hard",
-"lecture": "L7",
-"q": "Non-linear embeddings such as t-SNE and UMAP expose local structure, but their distances require ____.",
-"answer": "caution",
-"accept": [
-"caution",
-"care",
-"careful interpretation"
-],
-"explain": "المسافات في الـ embeddings مش مضمونة المعنى، وبتتأثر بالـ parameters والـ preprocessing، فمينفعش تتقري كخريطة حرفية."
-},
-{
-"id": "s2-040",
-"type": "complete",
-"difficulty": "hard",
-"lecture": "L8",
-"q": "Percent change near zero is unstable because the ____ is tiny, so the level must be shown alongside the rate.",
-"answer": "denominator",
-"accept": [
-"denominator",
-"base",
-"baseline"
-],
-"explain": "لو الأساس صغير، نسبة كبيرة ممكن تطلع من فرق صغير. لازم نعرض المستوى جنب النسبة."
-},
-{
-"id": "s2-041",
+"id": "s2-013",
 "type": "complete",
 "difficulty": "very_hard",
 "lecture": "L6",
@@ -12728,136 +12353,29 @@ const QUIZ_DATA = [
 "small",
 "tight"
 ],
-"explain": "الـ line هدفها التغيير، فتكبير نطاق ضيق ممكن يكون مشروع لو مكتوب وواضح. أما الـ bars فالطول فيها هو التشفير، فلازم يبدأ من صفر."
+"explain": "الـ line هدفها التغيير، فتكبير نطاق ضيق ممكن يكون مشروع لو مكتوب وواضح. أما الـ bars فالطول فيها هو التشفير، فلازم يبدأ من صفر.",
+"source": "existing"
 },
 {
-"id": "s2-042",
+"id": "s2-014",
 "type": "complete",
 "difficulty": "very_hard",
-"lecture": "L7",
-"q": "A third variable goes to hue only when it answers a real question, and a fourth goes to size only if ____ magnitude is enough.",
-"answer": "approximate",
+"lecture": "L6",
+"q": "With twelve series on one chart, direct labelling every line fails because the labels ____; the defensible fix is a legend plus highlighting a few series.",
+"answer": "collide and clutter the plot area",
 "accept": [
-"approximate",
-"approximation",
-"rough"
+"collide and clutter the plot area",
+"collide",
+"overlap and clutter",
+"clutter the plot",
+"overlap",
+"collide and clutter"
 ],
-"explain": "الـ size/area بيتقري تقريبيًا، فمينفعش نحمل عليه حاجة محتاجة ترتيب دقيق."
+"explain": "الـ direct labels ممتازة لما السلاسل قليلة. مع اتناشر سلسلة اللابلات بتتراكب وتزحم الرسم، فالأفضل legend مع إبراز كام سلسلة.",
+"source": "new"
 },
 {
-"id": "s2-043",
-"type": "complete",
-"difficulty": "very_hard",
-"lecture": "L8",
-"q": "Resampling to a coarser frequency can hide short events, so the aggregation rule must match the ____ of the measure.",
-"answer": "meaning",
-"accept": [
-"meaning",
-"semantics",
-"nature"
-],
-"explain": "Revenue بتتجمع بالجمع، لكن النسب والمعدلات لأ. قاعدة التجميع لازم تطابق معنى المقياس نفسه."
-},
-{
-"id": "s2-044",
-"type": "complete",
-"difficulty": "very_hard",
-"lecture": "L9",
-"q": "Animation is risky for exact comparison because viewers must remember previous ____.",
-"answer": "frames",
-"accept": [
-"frames",
-"states",
-"steps"
-],
-"explain": "المقارنة بين حالات منفصلة بتعتمد على الذاكرة العاملة. لما الدقة مطلوبة، الـ small multiples أو side-by-side أأمن."
-},
-{
-"id": "s2-045",
-"type": "complete",
-"difficulty": "very_hard",
-"lecture": "L10",
-"q": "For a global choropleth of per-capita values, an equal-____ projection is the defensible choice.",
-"answer": "area",
-"accept": [
-"area",
-"area-preserving"
-],
-"explain": "لما اللون يمثل كثافة أو نسبة للفرد، لازم مساحة كل بلد تبقى عادلة، وإلا الحكم البصري على «الحجم» يبقى مضلل."
-},
-{
-"id": "s2-046",
-"type": "complete",
-"difficulty": "very_hard",
-"lecture": "L11",
-"q": "Because a rate must be recomputed at the displayed level, company margin is SUM(Profit) divided by SUM(Revenue), not the ____ of the row margins.",
-"answer": "average",
-"accept": [
-"average",
-"mean",
-"simple average"
-],
-"explain": "المتوسط البسيط بيدي كل صف نفس الوزن، فالمنطقة الصغيرة تاخد وزن الكبيرة. الـ ratio of sums هو الصح."
-},
-{
-"id": "s2-047",
-"type": "complete",
-"difficulty": "very_hard",
-"lecture": "L11",
-"q": "Mixing two grains in one view repeats region totals across rows, so the sums ____ count.",
-"answer": "double",
-"accept": [
-"double",
-"over",
-"double-count"
-],
-"explain": "خلط الـ grain بيخلي إجمالي المنطقة يتكرر مع كل صف، فالـ sum بيتضاعف والـ rates بتطلع غلط."
-},
-{
-"id": "s2-048",
-"type": "complete",
-"difficulty": "very_hard",
-"lecture": "L10",
-"q": "Dot-density maps usually place dots randomly inside polygons, so they show concentration rather than exact ____.",
-"answer": "locations",
-"accept": [
-"locations",
-"positions",
-"points"
-],
-"explain": "النقطة مش عنوان حقيقي؛ النقط بتتوزع لتمثيل عدد ثابت من الأحداث داخل المنطقة."
-},
-{
-"id": "s2-049",
-"type": "complete",
-"difficulty": "very_hard",
-"lecture": "L7",
-"q": "PCA is linear, so it can miss structure that a non-linear ____ such as UMAP would capture.",
-"answer": "embedding",
-"accept": [
-"embedding",
-"projection",
-"manifold"
-],
-"explain": "الـ PCA بيدوّر اتجاهات تباين خطية. العلاقات غير الخطية ممكن تحتاج embedding غير خطي، مع الحذر في تفسير المسافات."
-},
-{
-"id": "s2-050",
-"type": "complete",
-"difficulty": "very_hard",
-"lecture": "L8",
-"q": "A cumulative curve can only stay flat or rise, so it hides a recent ____ in the monthly series.",
-"answer": "slowdown",
-"accept": [
-"slowdown",
-"decline",
-"drop",
-"fall"
-],
-"explain": "القيم القديمة بتفضل محفوظة في التراكمي، فنزول شهر واحد مش بيظهر كإنخفاض في المنحنى."
-},
-{
-"id": "s2-051",
+"id": "s2-015",
 "type": "match",
 "difficulty": "medium",
 "lecture": "L6",
@@ -12904,960 +12422,11 @@ const QUIZ_DATA = [
 "c": "3",
 "d": "1"
 },
-"explain": "اللون له وظائف محددة: فصل الفئات، ترتيب المقدار، الانحراف حوالين midpoint، وإبراز عنصر واحد."
+"explain": "اللون له وظائف محددة: فصل الفئات، ترتيب المقدار، الانحراف حوالين midpoint، وإبراز عنصر واحد.",
+"source": "existing"
 },
 {
-"id": "s2-052",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L6",
-"q": "Match each dashboard element to the hierarchy tier it belongs to.",
-"left": [
-{
-"id": "a",
-"text": "The main pattern or comparison"
-},
-{
-"id": "b",
-"text": "A benchmark or uncertainty context"
-},
-{
-"id": "c",
-"text": "A source note or metadata"
-},
-{
-"id": "d",
-"text": "A decorative border or shadow"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Tertiary"
-},
-{
-"id": "2",
-"text": "Removable noise, not a tier of information"
-},
-{
-"id": "3",
-"text": "Primary"
-},
-{
-"id": "4",
-"text": "Secondary"
-}
-],
-"pairs": {
-"a": "3",
-"b": "4",
-"c": "1",
-"d": "2"
-},
-"explain": "الأساسي هو النمط، الثانوي مرجع أو سياق، الثالثي بيانات وصفية، والإطار الزخرفي noise مش معلومة."
-},
-{
-"id": "s2-053",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L6",
-"q": "Match each layout principle to its effect.",
-"left": [
-{
-"id": "a",
-"text": "Alignment"
-},
-{
-"id": "b",
-"text": "Whitespace"
-},
-{
-"id": "c",
-"text": "Proximity"
-},
-{
-"id": "d",
-"text": "Enclosure"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Groups elements by nearness without a border"
-},
-{
-"id": "2",
-"text": "Separates groups and creates emphasis"
-},
-{
-"id": "3",
-"text": "A light container groups items without repeating labels"
-},
-{
-"id": "4",
-"text": "Ties titles, plots and labels to common edges"
-}
-],
-"pairs": {
-"a": "4",
-"b": "2",
-"c": "1",
-"d": "3"
-},
-"explain": "الـ alignment بينظّم، الـ whitespace بيفصل ويبرز، الـ proximity بيجمّع بالقرب، والـ enclosure بيجمّع بإطار خفيف."
-},
-{
-"id": "s2-054",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L7",
-"q": "Match each multivariate question to the visual strategy that answers it.",
-"left": [
-{
-"id": "a",
-"text": "Pairwise: which variables move together"
-},
-{
-"id": "b",
-"text": "Profile: how entities differ across many measures"
-},
-{
-"id": "c",
-"text": "Subgroup: does the relationship change by category"
-},
-{
-"id": "d",
-"text": "Structure: can dimensions be summarised"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Small multiples or faceting"
-},
-{
-"id": "2",
-"text": "PCA or an embedding"
-},
-{
-"id": "3",
-"text": "Pair plot or scatter matrix"
-},
-{
-"id": "4",
-"text": "Parallel coordinates or a clustered heatmap"
-}
-],
-"pairs": {
-"a": "3",
-"b": "4",
-"c": "1",
-"d": "2"
-},
-"explain": "كل سؤال multivariate له استراتيجية: العلاقات الثنائية pair plot، البروفايل parallel coordinates، المجموعات small multiples، والبنية العامة PCA."
-},
-{
-"id": "s2-055",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L7",
-"q": "Match each multivariate view to what it encodes.",
-"left": [
-{
-"id": "a",
-"text": "Pair plot"
-},
-{
-"id": "b",
-"text": "Correlation heatmap"
-},
-{
-"id": "c",
-"text": "Bubble plot"
-},
-{
-"id": "d",
-"text": "Parallel coordinates"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Each observation as a polyline across several axes"
-},
-{
-"id": "2",
-"text": "Many pairwise relationships in one matrix"
-},
-{
-"id": "3",
-"text": "Position, hue and size together"
-},
-{
-"id": "4",
-"text": "Linear association shown as colour"
-}
-],
-"pairs": {
-"a": "2",
-"b": "4",
-"c": "3",
-"d": "1"
-},
-"explain": "الـ pair plot بيعرض علاقات ثنائية كتير، الـ correlation heatmap بيشفّر الارتباط بلون، الـ bubble بيجمع position وhue وsize، والـ parallel coordinates بيحوّل كل مشاهدة لخط."
-},
-{
-"id": "s2-056",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L7",
-"q": "Match each channel to how accurately it supports quantitative comparison.",
-"left": [
-{
-"id": "a",
-"text": "Position on a common scale"
-},
-{
-"id": "b",
-"text": "Length from a shared baseline"
-},
-{
-"id": "c",
-"text": "Area"
-},
-{
-"id": "d",
-"text": "Colour hue"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Approximate only, not linear"
-},
-{
-"id": "2",
-"text": "Most accurate for quantitative comparison"
-},
-{
-"id": "3",
-"text": "Identity only, carries no natural order"
-},
-{
-"id": "4",
-"text": "Precise when bars share a baseline"
-}
-],
-"pairs": {
-"a": "2",
-"b": "4",
-"c": "1",
-"d": "3"
-},
-"explain": "الدقة بتنزل من position إلى length إلى area إلى hue، والـ hue للهوية مش للمقدار."
-},
-{
-"id": "s2-057",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L8",
-"q": "Match each temporal pattern to its description.",
-"left": [
-{
-"id": "a",
-"text": "Trend"
-},
-{
-"id": "b",
-"text": "Seasonality"
-},
-{
-"id": "c",
-"text": "Cycle"
-},
-{
-"id": "d",
-"text": "Irregular variation"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Repeats at a known calendar frequency"
-},
-{
-"id": "2",
-"text": "Noise and one-off shocks"
-},
-{
-"id": "3",
-"text": "Long-term direction of the level"
-},
-{
-"id": "4",
-"text": "Recurring rises and falls with no fixed period"
-}
-],
-"pairs": {
-"a": "3",
-"b": "1",
-"c": "4",
-"d": "2"
-},
-"explain": "الـ trend اتجاه طويل المدى، الـ seasonality بتتقفل على التقويم، الـ cycle من غير فترة ثابتة، والـ irregular هي الضوضاء والصدمات."
-},
-{
-"id": "s2-058",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L8",
-"q": "Match each temporal question to the most defensible first view.",
-"left": [
-{
-"id": "a",
-"text": "How is the level changing over time"
-},
-{
-"id": "b",
-"text": "Is there a repeated calendar pattern"
-},
-{
-"id": "c",
-"text": "How do many groups differ through time"
-},
-{
-"id": "d",
-"text": "Did behaviour change around a known event"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Annotation or an interval marker"
-},
-{
-"id": "2",
-"text": "Line chart"
-},
-{
-"id": "3",
-"text": "Small multiples or interactive filtering"
-},
-{
-"id": "4",
-"text": "Seasonal profile or calendar heatmap"
-}
-],
-"pairs": {
-"a": "2",
-"b": "4",
-"c": "3",
-"d": "1"
-},
-"explain": "الاختيار بيتبع السؤال: line للمستوى، seasonal profile للنمط المتكرر، small multiples للمجموعات، وannotation للحدث المعروف."
-},
-{
-"id": "s2-059",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L8",
-"q": "Match each granularity to the question it answers.",
-"left": [
-{
-"id": "a",
-"text": "Daily"
-},
-{
-"id": "b",
-"text": "Weekly"
-},
-{
-"id": "c",
-"text": "Monthly"
-},
-{
-"id": "d",
-"text": "Quarterly"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Longer-horizon planning"
-},
-{
-"id": "2",
-"text": "Operational variability"
-},
-{
-"id": "3",
-"text": "Strategic direction within the year"
-},
-{
-"id": "4",
-"text": "Medium-term rhythm"
-}
-],
-"pairs": {
-"a": "2",
-"b": "4",
-"c": "3",
-"d": "1"
-},
-"explain": "كل مستوى بيجاوب سؤال مختلف: يومي تشغيلي، أسبوعي إيقاع، شهري اتجاه، وربع سنوي تخطيط أطول."
-},
-{
-"id": "s2-060",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L9",
-"q": "Match each interaction technique to its purpose.",
-"left": [
-{
-"id": "a",
-"text": "Hover"
-},
-{
-"id": "b",
-"text": "Zoom"
-},
-{
-"id": "c",
-"text": "Filter"
-},
-{
-"id": "d",
-"text": "Selection"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Remove non-matching records from the view"
-},
-{
-"id": "2",
-"text": "Request record-level detail without labelling every mark"
-},
-{
-"id": "3",
-"text": "Mark which items are interesting"
-},
-{
-"id": "4",
-"text": "Change the scale or visible extent"
-}
-],
-"pairs": {
-"a": "2",
-"b": "4",
-"c": "1",
-"d": "3"
-},
-"explain": "الـ hover تفاصيل عند الطلب، الـ zoom تغيير المدى، الـ filter بيشيل صفوف، والـ selection بيعلّم اللي يهم."
-},
-{
-"id": "s2-061",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L9",
-"q": "Match each part of a Plotly figure to what it holds.",
-"left": [
-{
-"id": "a",
-"text": "Traces"
-},
-{
-"id": "b",
-"text": "Layout"
-},
-{
-"id": "c",
-"text": "Config"
-},
-{
-"id": "d",
-"text": "Update menus"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Axes, legend, annotations and controls"
-},
-{
-"id": "2",
-"text": "The data series and their channels"
-},
-{
-"id": "3",
-"text": "Buttons that switch trace visibility or styling"
-},
-{
-"id": "4",
-"text": "Renderer and interaction options"
-}
-],
-"pairs": {
-"a": "2",
-"b": "1",
-"c": "4",
-"d": "3"
-},
-"explain": "الـ traces للبيانات، الـ layout للمحاور والـ legend، الـ config للرندر، والـ update menus بتغيّر الـ visibility أو الـ styling."
-},
-{
-"id": "s2-062",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L9",
-"q": "Match each need to the medium that suits it.",
-"left": [
-{
-"id": "a",
-"text": "The message is known and must be printable"
-},
-{
-"id": "b",
-"text": "The reader must explore alternatives and subsets"
-},
-{
-"id": "c",
-"text": "The dataset is dense and multi-level"
-},
-{
-"id": "d",
-"text": "The result must be archived with exact values"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Interactive view with overview and filters"
-},
-{
-"id": "2",
-"text": "Static chart plus a table"
-},
-{
-"id": "3",
-"text": "Static chart"
-},
-{
-"id": "4",
-"text": "Interactive view"
-}
-],
-"pairs": {
-"a": "3",
-"b": "4",
-"c": "1",
-"d": "2"
-},
-"explain": "الـ static للرسالة الثابتة والطباعة، والـ interactive للاستكشاف، والكثيف محتاج overview وفلاتر، والأرشفة الدقيقة محتاجة جدول."
-},
-{
-"id": "s2-063",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L10",
-"q": "Match each spatial data type to an example.",
-"left": [
-{
-"id": "a",
-"text": "Point"
-},
-{
-"id": "b",
-"text": "Line"
-},
-{
-"id": "c",
-"text": "Polygon"
-},
-{
-"id": "d",
-"text": "Grid or raster"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Countries and districts"
-},
-{
-"id": "2",
-"text": "Store or hospital locations"
-},
-{
-"id": "3",
-"text": "Satellite image pixels"
-},
-{
-"id": "4",
-"text": "Roads and routes"
-}
-],
-"pairs": {
-"a": "2",
-"b": "4",
-"c": "1",
-"d": "3"
-},
-"explain": "نوع الـ geometry بيحدد السؤال والعلامة: نقط لمواقع، خطوط لمسارات، مضلعات لمناطق، وgrid لقيم على شبكة."
-},
-{
-"id": "s2-064",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L10",
-"q": "Match each map type to its best use.",
-"left": [
-{
-"id": "a",
-"text": "Choropleth"
-},
-{
-"id": "b",
-"text": "Proportional symbol"
-},
-{
-"id": "c",
-"text": "Dot density"
-},
-{
-"id": "d",
-"text": "Flow map"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Concentration of counts across an area"
-},
-{
-"id": "2",
-"text": "One comparable rate per region"
-},
-{
-"id": "3",
-"text": "Movement between places"
-},
-{
-"id": "4",
-"text": "Discrete locations where totals matter"
-}
-],
-"pairs": {
-"a": "2",
-"b": "4",
-"c": "1",
-"d": "3"
-},
-"explain": "الـ choropleth لنسبة واحدة لكل منطقة، الـ symbols للمواقع المتفرقة، الـ dot density للتركيز، والـ flow للحركة بين الأماكن."
-},
-{
-"id": "s2-065",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L10",
-"q": "Match each hierarchy term to its meaning.",
-"left": [
-{
-"id": "a",
-"text": "Root"
-},
-{
-"id": "b",
-"text": "Leaf"
-},
-{
-"id": "c",
-"text": "Depth"
-},
-{
-"id": "d",
-"text": "Branching factor"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "An item with no children"
-},
-{
-"id": "2",
-"text": "Distance from the root"
-},
-{
-"id": "3",
-"text": "The top item"
-},
-{
-"id": "4",
-"text": "The number of children of a node"
-}
-],
-"pairs": {
-"a": "3",
-"b": "1",
-"c": "2",
-"d": "4"
-},
-"explain": "مصطلحات الشجرة: الجذر فوق، الورقة بدون أطفال، العمق مسافة من الجذر، والـ branching عدد الأبناء."
-},
-{
-"id": "s2-066",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L10",
-"q": "Match each hierarchy view to its strength.",
-"left": [
-{
-"id": "a",
-"text": "Node-link tree"
-},
-{
-"id": "b",
-"text": "Indented list"
-},
-{
-"id": "c",
-"text": "Treemap"
-},
-{
-"id": "d",
-"text": "Sunburst"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Space-efficient part-to-whole"
-},
-{
-"id": "2",
-"text": "Topology and parent-child paths are explicit"
-},
-{
-"id": "3",
-"text": "Depth shown as concentric rings"
-},
-{
-"id": "4",
-"text": "Readable labels and easy browsing"
-}
-],
-"pairs": {
-"a": "2",
-"b": "4",
-"c": "1",
-"d": "3"
-},
-"explain": "الـ node-link بيوضح المسارات، الـ indented list سهل في القراءة، الـ treemap أكفأ في المساحة، والـ sunburst بيرتب العمق في حلقات."
-},
-{
-"id": "s2-067",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L11",
-"q": "Match each dashboard element to its role.",
-"left": [
-{
-"id": "a",
-"text": "KPI card"
-},
-{
-"id": "b",
-"text": "Trend view"
-},
-{
-"id": "c",
-"text": "Filter"
-},
-{
-"id": "d",
-"text": "Annotation"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Controls which subset is shown"
-},
-{
-"id": "2",
-"text": "Explains an event or a point worth attention"
-},
-{
-"id": "3",
-"text": "Summarises the current state"
-},
-{
-"id": "4",
-"text": "Shows the pattern behind the summary"
-}
-],
-"pairs": {
-"a": "3",
-"b": "4",
-"c": "1",
-"d": "2"
-},
-"explain": "الـ KPI ملخص، الـ trend هو الدليل، الـ filter بيتحكم في الـ subset، والـ annotation بتشرح نقطة معينة."
-},
-{
-"id": "s2-068",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L11",
-"q": "Match each metric to what it adds to the dashboard.",
-"left": [
-{
-"id": "a",
-"text": "Revenue"
-},
-{
-"id": "b",
-"text": "Profit"
-},
-{
-"id": "c",
-"text": "Margin"
-},
-{
-"id": "d",
-"text": "Orders"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Efficiency as a ratio of value to scale"
-},
-{
-"id": "2",
-"text": "Activity volume and demand context"
-},
-{
-"id": "3",
-"text": "Scale and commercial volume"
-},
-{
-"id": "4",
-"text": "Value captured in absolute terms"
-}
-],
-"pairs": {
-"a": "3",
-"b": "4",
-"c": "1",
-"d": "2"
-},
-"explain": "الإيراد حجم، الـ profit قيمة مطلقة، الـ margin كفاءة كنسبة، والأوردرز حجم نشاط وطلب."
-},
-{
-"id": "s2-069",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L11",
-"q": "Match each step of an analytical story to its purpose.",
-"left": [
-{
-"id": "a",
-"text": "Context"
-},
-{
-"id": "b",
-"text": "Pattern"
-},
-{
-"id": "c",
-"text": "Evidence"
-},
-{
-"id": "d",
-"text": "Next step"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Which views and values support the statement"
-},
-{
-"id": "2",
-"text": "What should be investigated or acted on"
-},
-{
-"id": "3",
-"text": "What changed, differs or stands out"
-},
-{
-"id": "4",
-"text": "The period, population or process under study"
-}
-],
-"pairs": {
-"a": "4",
-"b": "3",
-"c": "1",
-"d": "2"
-},
-"explain": "القصة بتبدأ بالسياق، بعدها النمط، بعدها الدليل، وتنتهي بالخطوة التالية، ومن غير قفزة من النمط للتوصية."
-},
-{
-"id": "s2-070",
-"type": "match",
-"difficulty": "medium",
-"lecture": "L11",
-"q": "Match each Tableau field type to its example.",
-"left": [
-{
-"id": "a",
-"text": "Dimension"
-},
-{
-"id": "b",
-"text": "Measure"
-},
-{
-"id": "c",
-"text": "Calculated field"
-},
-{
-"id": "d",
-"text": "Filter"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "SUM(Profit) / SUM(Revenue)"
-},
-{
-"id": "2",
-"text": "Revenue, Profit, Orders"
-},
-{
-"id": "3",
-"text": "Channel = Store"
-},
-{
-"id": "4",
-"text": "Region, Category, Month"
-}
-],
-"pairs": {
-"a": "4",
-"b": "2",
-"c": "1",
-"d": "3"
-},
-"explain": "الـ dimensions بتقسّم، الـ measures بتتجمع، الـ calculated field معادلة، والـ filter شرط على الـ subset."
-},
-{
-"id": "s2-071",
+"id": "s2-016",
 "type": "match",
 "difficulty": "hard",
 "lecture": "L6",
@@ -13904,60 +12473,336 @@ const QUIZ_DATA = [
 "c": "4",
 "d": "3"
 },
-"explain": "كل عيب له إصلاح محدد: truncation بيحتاج zero baseline، المحورين بيتحلوا بـ normalization أو small multiples، والـ 3D بيتشال، والزحمة بتحتاج accent واحد."
+"explain": "كل عيب له إصلاح محدد: truncation بيحتاج zero baseline، المحورين بيتحلوا بـ normalization أو small multiples، والـ 3D بيتشال، والزحمة بتحتاج accent واحد.",
+"source": "existing"
 },
 {
-"id": "s2-072",
-"type": "match",
+"id": "s2-017",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L7",
+"q": "A pair plot is strong for ____ many pairwise relationships but weak for high-level synthesis.",
+"answer": "screening",
+"accept": [
+"screening",
+"scanning",
+"exploring"
+],
+"explain": "الـ pair plot بيعدي على علاقات كتير بسرعة، لكنه مش بيجمّع الصورة الكبيرة ولا بيثبت سببية.",
+"source": "existing"
+},
+{
+"id": "s2-018",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L7",
+"q": "A parallel coordinates plot compares profiles across metrics in different units only after ____.",
+"answer": "normalization",
+"accept": [
+"normalization",
+"normalisation",
+"normalizing",
+"scaling",
+"standardization"
+],
+"explain": "من غير normalization، المتغير صاحب أكبر مدى هو اللي بيحدد شكل كل خط، والمقارنة تبقى بلا معنى.",
+"source": "existing"
+},
+{
+"id": "s2-019",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L7",
+"q": "Humans compare lengths and aligned positions more accurately than they compare ____.",
+"answer": "areas",
+"accept": [
+"areas",
+"area",
+"sizes",
+"size"
+],
+"explain": "الـ area وangle أقل دقة من position وlength، فمينفعش نعتمد عليهم في ترتيب كمي دقيق.",
+"source": "existing"
+},
+{
+"id": "s2-020",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L7",
+"q": "In PCA, the ____ show where each observation lies in component space, while the loadings show how the original variables build each component.",
+"answer": "scores",
+"accept": [
+"scores",
+"component scores",
+"pc scores"
+],
+"explain": "الـ scores = مكان المشاهدة، والـ loadings = مساهمة المتغيرات الأصلية. من غير الـ loadings مفيش تفسير للمعنى.",
+"source": "existing"
+},
+{
+"id": "s2-021",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L7",
+"q": "A correlation heatmap uses a diverging scale centred at ____, because the sign of the association is the message.",
+"answer": "zero",
+"accept": [
+"zero",
+"0",
+"zero correlation",
+"a correlation of zero"
+],
+"explain": "الارتباط ليه إشارة: موجب وسالب. فالـ diverging متمركز على صفر، والفئات الموجبة والسالبة بيبقوا على ناحيتين مختلفتين.",
+"source": "new"
+},
+{
+"id": "s2-022",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L7",
+"q": "Jitter is the right remedy when many observations share ____.",
+"answer": "the same discrete coordinates",
+"accept": [
+"the same discrete coordinates",
+"identical coordinates",
+"the same coordinates",
+"discrete coordinates",
+"overlapping coordinates",
+"the same values"
+],
+"explain": "الـ jitter بيفصل النقط اللي واقفة على نفس الإحداثيات (زي قيم صحيحة متكررة). الـ alpha بيحل التزاحم المستمر، مش التطابق التام.",
+"source": "new"
+},
+{
+"id": "s2-023",
+"type": "complete",
 "difficulty": "hard",
-"lecture": "L6",
-"q": "Match each title or annotation type to its example.",
+"lecture": "L7",
+"q": "Correlation blocks that show several measures telling nearly the same story are evidence of ____.",
+"answer": "multicollinearity",
+"accept": [
+"multicollinearity",
+"collinearity",
+"redundancy"
+],
+"explain": "الـ multicollinearity معناها إن كذا متغير بيقولوا نفس الحاجة، فبتضيف clutter وبتدي وزن مضاعف لنفس البُعد.",
+"source": "existing"
+},
+{
+"id": "s2-024",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L7",
+"q": "In a bubble plot, opacity should be used to reduce ____ rather than to encode another critical variable.",
+"answer": "overlap",
+"accept": [
+"overlap",
+"overplotting",
+"occlusion"
+],
+"explain": "الـ opacity أداة لتقليل التراكب وبيان الكثافة، مش channel خامس للمتغيرات، لأنها مش بتقرأ كميًا.",
+"source": "existing"
+},
+{
+"id": "s2-025",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L7",
+"q": "Non-linear embeddings such as t-SNE and UMAP expose local structure, but their distances require ____.",
+"answer": "caution",
+"accept": [
+"caution",
+"care",
+"careful interpretation"
+],
+"explain": "المسافات في الـ embeddings مش مضمونة المعنى، وبتتأثر بالـ parameters والـ preprocessing، فمينفعش تتقري كخريطة حرفية.",
+"source": "existing"
+},
+{
+"id": "s2-026",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L7",
+"q": "Small multiples keep a common ____ across panels so that subgroup comparison stays valid.",
+"answer": "scale",
+"accept": [
+"scale",
+"axis scale",
+"axes"
+],
+"explain": "لو كل panel له scale مختلف، المقارنة بينهم تبقى غلط. الـ small multiples قيمتها في إن الـ grammar والـ scale مشتركين.",
+"source": "existing"
+},
+{
+"id": "s2-027",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L7",
+"q": "PCA on variables measured in different units requires standardization because the method chases ____.",
+"answer": "variance in whatever units are supplied",
+"accept": [
+"variance in whatever units are supplied",
+"variance",
+"raw variance",
+"the largest variance in the original units",
+"variance in the original units"
+],
+"explain": "الـ PCA بيدور على اتجاهات أكبر تباين. لو الوحدات مختلفة، المتغير اللي وحدته كبيرة هياخد التباين كله، فالتوحيد شرط قبل التحليل.",
+"source": "new"
+},
+{
+"id": "s2-028",
+"type": "complete",
+"difficulty": "very_hard",
+"lecture": "L7",
+"q": "A third variable goes to hue only when it answers a real question, and a fourth goes to size only if ____ magnitude is enough.",
+"answer": "approximate",
+"accept": [
+"approximate",
+"approximation",
+"rough"
+],
+"explain": "الـ size/area بيتقري تقريبيًا، فمينفعش نحمل عليه حاجة محتاجة ترتيب دقيق.",
+"source": "existing"
+},
+{
+"id": "s2-029",
+"type": "complete",
+"difficulty": "very_hard",
+"lecture": "L7",
+"q": "PCA is linear, so it can miss structure that a non-linear ____ such as UMAP would capture.",
+"answer": "embedding",
+"accept": [
+"embedding",
+"projection",
+"manifold"
+],
+"explain": "الـ PCA بيدوّر اتجاهات تباين خطية. العلاقات غير الخطية ممكن تحتاج embedding غير خطي، مع الحذر في تفسير المسافات.",
+"source": "existing"
+},
+{
+"id": "s2-030",
+"type": "complete",
+"difficulty": "very_hard",
+"lecture": "L7",
+"q": "At tens of thousands of points, alpha transparency stops recovering structure, so the defensible next step is to ____.",
+"answer": "aggregate into bins or hexbins",
+"accept": [
+"aggregate into bins or hexbins",
+"aggregate",
+"bin the data",
+"use hexbin",
+"aggregate into bins",
+"binning",
+"aggregate the points"
+],
+"explain": "الـ alpha بتحل التزاحم لحد معين. بعد كده لازم تجميع: bins أو hexbin بيوريك الكثافة من غير ما ترسم كل نقطة.",
+"source": "new"
+},
+{
+"id": "s2-031",
+"type": "match",
+"difficulty": "medium",
+"lecture": "L7",
+"q": "Match each channel to how accurately it supports quantitative comparison.",
 "left": [
 {
 "id": "a",
-"text": "Descriptive title"
+"text": "Position on a common scale"
 },
 {
 "id": "b",
-"text": "Takeaway title"
+"text": "Length from a shared baseline"
 },
 {
 "id": "c",
-"text": "Generic title"
+"text": "Area"
 },
 {
 "id": "d",
-"text": "Annotation"
+"text": "Colour hue"
 }
 ],
 "right": [
 {
 "id": "1",
-"text": "Chart 1"
+"text": "Approximate only, not linear"
 },
 {
 "id": "2",
-"text": "Cairo led sales throughout the year"
+"text": "Most accurate for quantitative comparison"
 },
 {
 "id": "3",
-"text": "Campaign launched in May"
+"text": "Identity only, carries no natural order"
 },
 {
 "id": "4",
-"text": "Monthly Sales by Region"
+"text": "Precise when bars share a baseline"
 }
 ],
 "pairs": {
-"a": "4",
-"b": "2",
+"a": "2",
+"b": "4",
 "c": "1",
 "d": "3"
 },
-"explain": "الوصفي بيسمّي الموضوع، الاستنتاجي بيقول الرسالة، العنوان العام غامض، والـ annotation بتربط حدث بنقطة على الرسم."
+"explain": "الدقة بتنزل من position إلى length إلى area إلى hue، والـ hue للهوية مش للمقدار.",
+"source": "existing"
 },
 {
-"id": "s2-073",
+"id": "s2-032",
+"type": "match",
+"difficulty": "medium",
+"lecture": "L7",
+"q": "Match each multivariate question to the visual strategy that answers it.",
+"left": [
+{
+"id": "a",
+"text": "Pairwise: which variables move together"
+},
+{
+"id": "b",
+"text": "Profile: how entities differ across many measures"
+},
+{
+"id": "c",
+"text": "Subgroup: does the relationship change by category"
+},
+{
+"id": "d",
+"text": "Structure: can dimensions be summarised"
+}
+],
+"right": [
+{
+"id": "1",
+"text": "Small multiples or faceting"
+},
+{
+"id": "2",
+"text": "PCA or an embedding"
+},
+{
+"id": "3",
+"text": "Pair plot or scatter matrix"
+},
+{
+"id": "4",
+"text": "Parallel coordinates or a clustered heatmap"
+}
+],
+"pairs": {
+"a": "3",
+"b": "4",
+"c": "1",
+"d": "2"
+},
+"explain": "كل سؤال multivariate له استراتيجية: العلاقات الثنائية pair plot، البروفايل parallel coordinates، المجموعات small multiples، والبنية العامة PCA.",
+"source": "existing"
+},
+{
+"id": "s2-033",
 "type": "match",
 "difficulty": "hard",
 "lecture": "L7",
@@ -14004,110 +12849,385 @@ const QUIZ_DATA = [
 "c": "1",
 "d": "2"
 },
-"explain": "الـ alpha للتراكب، الـ jitter للإحداثيات المنفصلة، الـ hexbin للأعداد الضخمة، والـ sampling لما الحالة الفردية مهمة."
+"explain": "الـ alpha للتراكب، الـ jitter للإحداثيات المنفصلة، الـ hexbin للأعداد الضخمة، والـ sampling لما الحالة الفردية مهمة.",
+"source": "existing"
 },
 {
-"id": "s2-074",
+"id": "s2-034",
 "type": "match",
-"difficulty": "hard",
+"difficulty": "very_hard",
 "lecture": "L7",
-"q": "Match each PCA output to the question it answers.",
+"q": "Match each PCA judgement to the reasoning that supports it.",
 "left": [
 {
 "id": "a",
-"text": "Scores"
+"text": "Two components explain 83% of the variance"
 },
 {
 "id": "b",
-"text": "Loadings"
+"text": "The first component alone explains 60%"
 },
 {
 "id": "c",
-"text": "Explained variance"
+"text": "17% of the variance is left in the dropped components"
 },
 {
 "id": "d",
-"text": "Residual components"
+"text": "Loadings have not been inspected"
 }
 ],
 "right": [
 {
 "id": "1",
-"text": "How much structure the projection captured"
+"text": "The variables behind the separation cannot be named yet"
 },
 {
 "id": "2",
-"text": "Where each observation sits in component space"
+"text": "Enough to describe the main structure, not to explain everything"
 },
 {
 "id": "3",
-"text": "What was discarded by reducing dimensions"
+"text": "Residual structure may still matter for the question"
 },
 {
 "id": "4",
-"text": "Which original variables build each component"
+"text": "One dominant direction of variation"
 }
 ],
 "pairs": {
 "a": "2",
 "b": "4",
-"c": "1",
-"d": "3"
+"c": "3",
+"d": "1"
 },
-"explain": "الـ scores للمواقع، الـ loadings لتفسير المتغيرات، الـ explained variance لمقدار البنية، والباقي هو اللي اترمى."
+"explain": "83% كفاية لوصف البنية الأساسية، 60% لمكوّن واحد معناها اتجاه مهيمن، 17% المتبقية ممكن تهم للسؤال، ومن غير الـ loadings مفيش تسمية للمتغيرات.",
+"source": "existing"
 },
 {
-"id": "s2-075",
-"type": "match",
+"id": "s2-035",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L8",
+"q": "A line implies a meaningful ordered path, so connecting points across a genuine data gap implies ____ that does not exist.",
+"answer": "continuity",
+"accept": [
+"continuity",
+"continuation"
+],
+"explain": "الخط معناها استمرارية. لو فيه فجوة حقيقية، الخط بيوهم ببيانات مش موجودة، والأفضل خط مقطوع أو نقاط.",
+"source": "existing"
+},
+{
+"id": "s2-036",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L8",
+"q": "A missing date in a series is a data-quality signal: absence of a record is not the same as a measured ____.",
+"answer": "zero",
+"accept": [
+"zero",
+"0"
+],
+"explain": "صفر معناه اتقاس وكان صفر، والناقص معناه مش معروف. ربط الخط فوق الفجوة بيوهم باستمرارية مش موجودة.",
+"source": "existing"
+},
+{
+"id": "s2-037",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L8",
+"q": "To compare growth rather than absolute level, each series is set to ____ at a common baseline date.",
+"answer": "100",
+"accept": [
+"100",
+"one hundred"
+],
+"explain": "الـ index to 100 بيحوّل المقارنة من الحجم المطلق للنمو النسبي، وكل سلسلة بتبدأ من نفس النقطة.",
+"source": "existing"
+},
+{
+"id": "s2-038",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L8",
+"q": "A one-off spike that no repeating calendar rule explains is ____ variation, not seasonality.",
+"answer": "irregular",
+"accept": [
+"irregular",
+"irregular variation",
+"random",
+"noise",
+"residual"
+],
+"explain": "الـ seasonality متكررة بتردد تقويمي معروف. الحدث اللي بيحصل مرة واحدة ومفيش ليه دورة ثابتة اسمه irregular variation.",
+"source": "new"
+},
+{
+"id": "s2-039",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L8",
+"q": "Before smoothing a series, the analyst should first ____.",
+"answer": "inspect the raw observations",
+"accept": [
+"inspect the raw observations",
+"inspect the observations",
+"plot the raw series",
+"look at the raw data",
+"inspect the raw data",
+"examine the raw values"
+],
+"explain": "التمهيد قبل الفحص بيخلي الرسم الناعم يبان كأنه الحقيقة. لازم تشوف المشاهدات الخام الأول، وبعدين تعرض الـ smooth جنبها.",
+"source": "new"
+},
+{
+"id": "s2-040",
+"type": "complete",
 "difficulty": "hard",
-"lecture": "L7",
-"q": "Match each multivariate view to its main limitation.",
+"lecture": "L8",
+"q": "A 7-day window suppresses within-week noise, while a 30-day window reveals slower movement but can ____ abrupt changes.",
+"answer": "delay",
+"accept": [
+"delay",
+"flatten",
+"hide",
+"smooth out"
+],
+"explain": "كل ما الـ window يطول، الـ smoothing بيزيد والاستجابة للتغيير المفاجئ بتتأخر أو بتتسطح.",
+"source": "existing"
+},
+{
+"id": "s2-041",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L8",
+"q": "Downsampling a time series requires an aggregation rule such as sum, mean, median or ____.",
+"answer": "count",
+"accept": [
+"count",
+"counting"
+],
+"explain": "التحويل لمستوى أبطأ لازم يحدد قاعدة التجميع: مجموع، متوسط، وسيط أو عدد. كل واحدة بتجاوب سؤال مختلف.",
+"source": "existing"
+},
+{
+"id": "s2-042",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L8",
+"q": "Percent change near zero is unstable because the ____ is tiny, so the level must be shown alongside the rate.",
+"answer": "denominator",
+"accept": [
+"denominator",
+"base",
+"baseline"
+],
+"explain": "لو الأساس صغير، نسبة كبيرة ممكن تطلع من فرق صغير. لازم نعرض المستوى جنب النسبة.",
+"source": "existing"
+},
+{
+"id": "s2-043",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L8",
+"q": "Seasonality repeats at a known ____ frequency, while a cycle has no fixed period.",
+"answer": "calendar",
+"accept": [
+"calendar",
+"calendar-based",
+"fixed calendar"
+],
+"explain": "الـ seasonality مرتبطة بالتقويم (يومي، أسبوعي، سنوي)، أما الـ cycle فروح صعود وهبوط من غير فترة ثابتة.",
+"source": "existing"
+},
+{
+"id": "s2-044",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L8",
+"q": "A rate per period must be computed with ____, not with the number of rows in the file.",
+"answer": "actual elapsed time",
+"accept": [
+"actual elapsed time",
+"elapsed time",
+"the actual elapsed time",
+"real elapsed time",
+"time elapsed"
+],
+"explain": "المعدل بيتقسم على الزمن الفعلي اللي فات، مش على عدد الصفوف. صفوف ناقصة أو فترات غير متساوية بتكسر الحساب لو استخدمت عدد الصفوف.",
+"source": "new"
+},
+{
+"id": "s2-045",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L8",
+"q": "Comparing several series over time requires ____ so that differences in level do not masquerade as differences in shape.",
+"answer": "shared scales",
+"accept": [
+"shared scales",
+"shared axes",
+"common scales",
+"the same scale",
+"aligned shared axes",
+"a common scale"
+],
+"explain": "لو كل سلسلة على مقياس مختلف، الفروق في المستوى هتبان كأنها فروق في الشكل. المحاور المشتركة أو الألواح المتوازية بتحل ده.",
+"source": "new"
+},
+{
+"id": "s2-046",
+"type": "complete",
+"difficulty": "very_hard",
+"lecture": "L8",
+"q": "A cumulative curve can only stay flat or rise, so it hides a recent ____ in the monthly series.",
+"answer": "slowdown",
+"accept": [
+"slowdown",
+"decline",
+"drop",
+"fall"
+],
+"explain": "القيم القديمة بتفضل محفوظة في التراكمي، فنزول شهر واحد مش بيظهر كإنخفاض في المنحنى.",
+"source": "existing"
+},
+{
+"id": "s2-047",
+"type": "complete",
+"difficulty": "very_hard",
+"lecture": "L8",
+"q": "Resampling to a coarser frequency can hide short events, so the aggregation rule must match the ____ of the measure.",
+"answer": "meaning",
+"accept": [
+"meaning",
+"semantics",
+"nature"
+],
+"explain": "Revenue بتتجمع بالجمع، لكن النسب والمعدلات لأ. قاعدة التجميع لازم تطابق معنى المقياس نفسه.",
+"source": "existing"
+},
+{
+"id": "s2-048",
+"type": "complete",
+"difficulty": "very_hard",
+"lecture": "L8",
+"q": "Reporting the mean of daily revenue as 'monthly revenue' is wrong because the mean is ____.",
+"answer": "an average daily level, not a monthly total",
+"accept": [
+"an average daily level, not a monthly total",
+"a daily average",
+"an average per day",
+"a daily mean",
+"an average daily level",
+"the average per day"
+],
+"explain": "متوسط الإيراد اليومي هو مستوى يومي، مش إجمالي الشهر. الإجمالي يحتاج sum، والمتوسط يحتاج توضيح إنه per day.",
+"source": "new"
+},
+{
+"id": "s2-049",
+"type": "match",
+"difficulty": "medium",
+"lecture": "L8",
+"q": "Match each temporal pattern to its description.",
 "left": [
 {
 "id": "a",
-"text": "Radar chart"
+"text": "Trend"
 },
 {
 "id": "b",
-"text": "Glyph-based views"
+"text": "Seasonality"
 },
 {
 "id": "c",
-"text": "Pair plot"
+"text": "Cycle"
 },
 {
 "id": "d",
-"text": "Parallel coordinates"
+"text": "Irregular variation"
 }
 ],
 "right": [
 {
 "id": "1",
-"text": "Cannot show every high-dimensional interaction"
+"text": "Repeats at a known calendar frequency"
 },
 {
 "id": "2",
-"text": "Angles and radial length make exact comparison hard"
+"text": "Noise and one-off shocks"
 },
 {
 "id": "3",
-"text": "Dense lines create a hairball"
+"text": "Long-term direction of the level"
 },
 {
 "id": "4",
-"text": "Weak for precise quantitative comparison in large sets"
+"text": "Recurring rises and falls with no fixed period"
+}
+],
+"pairs": {
+"a": "3",
+"b": "1",
+"c": "4",
+"d": "2"
+},
+"explain": "الـ trend اتجاه طويل المدى، الـ seasonality بتتقفل على التقويم، الـ cycle من غير فترة ثابتة، والـ irregular هي الضوضاء والصدمات.",
+"source": "existing"
+},
+{
+"id": "s2-050",
+"type": "match",
+"difficulty": "medium",
+"lecture": "L8",
+"q": "Match each temporal question to the most defensible first view.",
+"left": [
+{
+"id": "a",
+"text": "How is the level changing over time"
+},
+{
+"id": "b",
+"text": "Is there a repeated calendar pattern"
+},
+{
+"id": "c",
+"text": "How do many groups differ through time"
+},
+{
+"id": "d",
+"text": "Did behaviour change around a known event"
+}
+],
+"right": [
+{
+"id": "1",
+"text": "Annotation or an interval marker"
+},
+{
+"id": "2",
+"text": "Line chart"
+},
+{
+"id": "3",
+"text": "Small multiples or interactive filtering"
+},
+{
+"id": "4",
+"text": "Seasonal profile or calendar heatmap"
 }
 ],
 "pairs": {
 "a": "2",
 "b": "4",
-"c": "1",
-"d": "3"
+"c": "3",
+"d": "1"
 },
-"explain": "الـ radar صعب المقارنة الدقيقة، الـ glyphs ضعيفة في الأعداد الكبيرة، الـ pair plot بيهمل التفاعلات العالية، والـ parallel coordinates بتتلبّد بالخطوط."
+"explain": "الاختيار بيتبع السؤال: line للمستوى، seasonal profile للنمط المتكرر، small multiples للمجموعات، وannotation للحدث المعروف.",
+"source": "existing"
 },
 {
-"id": "s2-076",
+"id": "s2-051",
 "type": "match",
 "difficulty": "hard",
 "lecture": "L8",
@@ -14154,48 +13274,49 @@ const QUIZ_DATA = [
 "c": "3",
 "d": "1"
 },
-"explain": "الناقص يتحقق، الصفر الحقيقي يترسم، التكرار يتفحص، والمسافات غير المنتظمة تتحفظ كما هي على المحور."
+"explain": "الناقص يتحقق، الصفر الحقيقي يترسم، التكرار يتفحص، والمسافات غير المنتظمة تتحفظ كما هي على المحور.",
+"source": "existing"
 },
 {
-"id": "s2-077",
+"id": "s2-052",
 "type": "match",
-"difficulty": "hard",
+"difficulty": "very_hard",
 "lecture": "L8",
-"q": "Match each change measure to the question it answers.",
+"q": "Match each honesty problem in a time chart to its fix.",
 "left": [
 {
 "id": "a",
-"text": "Absolute change"
+"text": "Start date chosen to exaggerate a trend"
 },
 {
 "id": "b",
-"text": "Percent change"
+"text": "A gap joined by a continuous line"
 },
 {
 "id": "c",
-"text": "Index to 100"
+"text": "Smoothed line presented as the data"
 },
 {
 "id": "d",
-"text": "Cumulative total"
+"text": "Two unrelated series made to look aligned"
 }
 ],
 "right": [
 {
 "id": "1",
-"text": "How fast one series grew relative to another"
+"text": "Show the raw series alongside the smoother"
 },
 {
 "id": "2",
-"text": "How much was added in the same units"
+"text": "Show a longer, justified window"
 },
 {
 "id": "3",
-"text": "Progress against a target for the year"
+"text": "Remove the dual axis, index the series or use small multiples"
 },
 {
 "id": "4",
-"text": "The relative size of a move against its base"
+"text": "Break the line or show points with an annotation"
 }
 ],
 "pairs": {
@@ -14204,60 +13325,272 @@ const QUIZ_DATA = [
 "c": "1",
 "d": "3"
 },
-"explain": "التغيير المطلق بيقيس الإضافة، النسبة بتقيس الحركة مقابل الأساس، الـ index بيقارن النمو، والتراكمي بيقيس التقدم للهدف."
+"explain": "الأمانة الزمنية: نافذة أطول ومبررة، فصل الخط عند الفجوة، عرض الخام مع الـ smoother، وتجنب المحورين المتلاعب بهم.",
+"source": "existing"
 },
 {
-"id": "s2-078",
-"type": "match",
+"id": "s2-053",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L9",
+"q": "A ____ slider keeps an overview of the full time span while the main panel shows the focused interval.",
+"answer": "range",
+"accept": [
+"range",
+"rangeslider",
+"range slider"
+],
+"explain": "الـ range slider هو تطبيق overview-plus-focus: المدى الكامل بيفضل ظاهر تحت الرسم، والمستخدم بيزوم على فترة.",
+"source": "existing"
+},
+{
+"id": "s2-054",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L9",
+"q": "Clicking a legend entry in a Plotly figure usually toggles trace ____ instead of filtering the underlying data.",
+"answer": "visibility",
+"accept": [
+"visibility",
+"visible"
+],
+"explain": "الـ legend toggle بيخفي أو يظهر trace، لكنه مش بيعيد حساب الـ summaries زي الـ analytical filter.",
+"source": "existing"
+},
+{
+"id": "s2-055",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L9",
+"q": "Hover is a details-on-demand technique, so information the reader needs in order to interpret the chart must not be ____ only.",
+"answer": "hover",
+"accept": [
+"hover",
+"hover-only",
+"on hover"
+],
+"explain": "الـ hover مش متاح لكل المستخدمين زي الـ touch والـ keyboard، فالمعلومة الأساسية لازم تكون ظاهرة أو في مكان تاني.",
+"source": "existing"
+},
+{
+"id": "s2-056",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L9",
+"q": "Information that exists only on hover fails for ____ users.",
+"answer": "touch and keyboard-only",
+"accept": [
+"touch and keyboard-only",
+"touch and keyboard users",
+"keyboard-only users",
+"touch users",
+"mobile and keyboard users",
+"keyboard users"
+],
+"explain": "الـ hover مش متاح على التاتش ولا للكيبورد. أي معلومة أساسية لازم تكون ظاهرة في الرسم نفسه، والـ hover يبقى تفاصيل إضافية.",
+"source": "new"
+},
+{
+"id": "s2-057",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L9",
+"q": "Panning, unlike zooming, moves the visible window while ____.",
+"answer": "keeping the scale unchanged",
+"accept": [
+"keeping the scale unchanged",
+"keeping the scale",
+"without changing the scale",
+"keeping the same scale",
+"the scale stays the same"
+],
+"explain": "الـ pan بيحرّك النافذة بس، والـ zoom بيغيّر المقياس. عشان كده الـ pan محتاج سياق وأوضح زوم محتاج توجيه (axes/reset).",
+"source": "new"
+},
+{
+"id": "s2-058",
+"type": "complete",
 "difficulty": "hard",
-"lecture": "L8",
-"q": "Match each smoothing choice to its consequence.",
+"lecture": "L9",
+"q": "In Plotly, ____ gives lower-level control over traces, layout and update menus than Plotly Express.",
+"answer": "graph_objects",
+"accept": [
+"graph_objects",
+"graph objects",
+"go",
+"plotly.graph_objects"
+],
+"explain": "الـ Express بسيط وسريع للحالات الشائعة، والـ graph_objects بيكسب لما نحتاج تحكم أدق في الـ traces والـ subplots والـ menus.",
+"source": "existing"
+},
+{
+"id": "s2-059",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L9",
+"q": "Interaction cost rises when state is hidden, controls are undiscoverable, and the reset path is ____.",
+"answer": "hidden",
+"accept": [
+"hidden",
+"unclear",
+"not obvious",
+"missing"
+],
+"explain": "لو المستخدم مش عارف يرجّع الحالة الأصلية، التفاعل بيبقى مخاطرة، وده جزء من تكلفة التفاعل.",
+"source": "existing"
+},
+{
+"id": "s2-060",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L9",
+"q": "Selection should produce a clear visual ____ so the user knows which marks are active.",
+"answer": "state",
+"accept": [
+"state",
+"selection state",
+"feedback"
+],
+"explain": "من غير visible state، المستخدم مش عارف هو مختار إيه، وحلقة observe-act-feedback بتتكسر.",
+"source": "existing"
+},
+{
+"id": "s2-061",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L9",
+"q": "Adding interaction is not automatically an improvement because it adds ____.",
+"answer": "controls, state, and testing responsibilities",
+"accept": [
+"controls, state, and testing responsibilities",
+"controls and state",
+"state",
+"hidden state",
+"controls and testing",
+"state and testing"
+],
+"explain": "كل تفاعل بيضيف كنترول وحالة واختبار ومسؤولية وصول. لو مش بيخدم سؤال تحليلي حقيقي، فهو تكلفة مش مكسب.",
+"source": "new"
+},
+{
+"id": "s2-062",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L9",
+"q": "Brushing in one view and seeing the same records highlighted in another view is called ____.",
+"answer": "brushing and linking",
+"accept": [
+"brushing and linking",
+"linked selection",
+"coordinated views",
+"linked brushing",
+"coordinated multiple views"
+],
+"explain": "ده brushing and linking: تحديد في رسمة بيتنقل لرسمة تانية، فتشوف نفس الـ subset من أكتر من زاوية بدون تحميل قنوات زيادة.",
+"source": "new"
+},
+{
+"id": "s2-063",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L9",
+"q": "Static communication can be the better choice when ____.",
+"answer": "the narrative is known in advance",
+"accept": [
+"the narrative is known in advance",
+"the story is known in advance",
+"the message is fixed",
+"the narrative is fixed",
+"the story is fixed"
+],
+"explain": "التفاعل مش دايمًا تحسين. لو الرسالة معروفة والقصة ثابتة، الرسم الثابت بيوصل أسرع وأوضح، والتفاعل بيضيف كنترول وحالة واختبار.",
+"source": "new"
+},
+{
+"id": "s2-064",
+"type": "complete",
+"difficulty": "very_hard",
+"lecture": "L9",
+"q": "Animation is risky for exact comparison because viewers must remember previous ____.",
+"answer": "frames",
+"accept": [
+"frames",
+"states",
+"steps"
+],
+"explain": "المقارنة بين حالات منفصلة بتعتمد على الذاكرة العاملة. لما الدقة مطلوبة، الـ small multiples أو side-by-side أأمن.",
+"source": "existing"
+},
+{
+"id": "s2-065",
+"type": "complete",
+"difficulty": "very_hard",
+"lecture": "L9",
+"q": "A filter and a highlight look similar but differ: a filter removes records from the view, while a highlight ____.",
+"answer": "keeps them and changes their appearance",
+"accept": [
+"keeps them and changes their appearance",
+"keeps the records and changes appearance",
+"keeps them visible",
+"changes appearance only",
+"keeps the records visible"
+],
+"explain": "الفلتر بيشيل صفوف فالمجاميع بتتحسب على subset جديد. الهايلايت بيسيب كل الصفوف وبيغيّر شكل جزء منها بس، فالأرقام ثابتة.",
+"source": "new"
+},
+{
+"id": "s2-066",
+"type": "match",
+"difficulty": "medium",
+"lecture": "L9",
+"q": "Match each interaction technique to its purpose.",
 "left": [
 {
 "id": "a",
-"text": "No smoothing"
+"text": "Hover"
 },
 {
 "id": "b",
-"text": "3-day window"
+"text": "Zoom"
 },
 {
 "id": "c",
-"text": "7-day window"
+"text": "Filter"
 },
 {
 "id": "d",
-"text": "30-day window"
+"text": "Selection"
 }
 ],
 "right": [
 {
 "id": "1",
-"text": "Slow movement visible, abrupt changes flattened"
+"text": "Remove non-matching records from the view"
 },
 {
 "id": "2",
-"text": "All noise and anomalies stay visible"
+"text": "Request record-level detail without labelling every mark"
 },
 {
 "id": "3",
-"text": "Weekly noise suppressed, local detail kept"
+"text": "Mark which items are interesting"
 },
 {
 "id": "4",
-"text": "Very responsive, still noisy"
+"text": "Change the scale or visible extent"
 }
 ],
 "pairs": {
 "a": "2",
 "b": "4",
-"c": "3",
-"d": "1"
+"c": "1",
+"d": "3"
 },
-"explain": "كل ما الـ window يطول، الضوضاء بتقل والتفاصيل والتغييرات المفاجئة بتختفي أو تتأخر."
+"explain": "الـ hover تفاصيل عند الطلب، الـ zoom تغيير المدى، الـ filter بيشيل صفوف، والـ selection بيعلّم اللي يهم.",
+"source": "existing"
 },
 {
-"id": "s2-079",
+"id": "s2-067",
 "type": "match",
 "difficulty": "hard",
 "lecture": "L9",
@@ -14304,48 +13637,49 @@ const QUIZ_DATA = [
 "c": "1",
 "d": "3"
 },
-"explain": "التفاعل لازم يخدم سؤال: الزخرفة، الحالة المخفية، الترقيع لرسمة غلط، والكنترولات الزيادة كلها أعراض مشاكل."
+"explain": "التفاعل لازم يخدم سؤال: الزخرفة، الحالة المخفية، الترقيع لرسمة غلط، والكنترولات الزيادة كلها أعراض مشاكل.",
+"source": "existing"
 },
 {
-"id": "s2-080",
+"id": "s2-068",
 "type": "match",
-"difficulty": "hard",
+"difficulty": "very_hard",
 "lecture": "L9",
-"q": "Match each interaction to what it changes in the data.",
+"q": "Match each source of interaction cost to the fix.",
 "left": [
 {
 "id": "a",
-"text": "Highlight"
+"text": "Three clicks needed to compare two groups"
 },
 {
 "id": "b",
-"text": "Filter"
+"text": "Unlabelled icons for core controls"
 },
 {
 "id": "c",
-"text": "Legend toggle"
+"text": "No visible sign of the active filter"
 },
 {
 "id": "d",
-"text": "Range slider"
+"text": "Slow redraw after every selection"
 }
 ],
 "right": [
 {
 "id": "1",
-"text": "Visible interval only, values unchanged"
+"text": "Aggregate earlier and remove unused views"
 },
 {
 "id": "2",
-"text": "Emphasis only, all marks stay"
+"text": "One preconfigured control with a visible state"
 },
 {
 "id": "3",
-"text": "Which traces are drawn, summaries unchanged"
+"text": "Show the current filter state and a reset path"
 },
 {
 "id": "4",
-"text": "The subset, so summaries recompute"
+"text": "Label the controls and use conventional placement"
 }
 ],
 "pairs": {
@@ -14354,107 +13688,266 @@ const QUIZ_DATA = [
 "c": "3",
 "d": "1"
 },
-"explain": "الـ highlight بيغير التأكيد، الـ filter بيغير الـ subset، الـ legend toggle بيغير الرسم بس، والـ slider بيغير المدى المعروض."
+"explain": "تكلفة التفاعل بتقل بتقليل الخطوات، تسمية الكنترولات، إظهار الحالة، وتحسين الأداء.",
+"source": "existing"
+},
+{
+"id": "s2-069",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L10",
+"q": "A choropleth needs one comparable ____ per region, usually a rate or an index rather than a raw total.",
+"answer": "statistic",
+"accept": [
+"statistic",
+"value",
+"measure",
+"metric"
+],
+"explain": "الخريطة بتلوّن المنطقة كلها بقيمة واحدة، فلازم تكون إحصائية واحدة قابلة للمقارنة ومنسوبة لـ denominator مناسب.",
+"source": "existing"
+},
+{
+"id": "s2-070",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L10",
+"q": "In a treemap, rectangle area encodes ____ while nesting encodes the hierarchy.",
+"answer": "magnitude",
+"accept": [
+"magnitude",
+"value",
+"size",
+"quantity"
+],
+"explain": "التداخل بيمثل parent-child، والمساحة بتمثل المقدار، واللون ممكن يمثل مقياس تاني.",
+"source": "existing"
+},
+{
+"id": "s2-071",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L10",
+"q": "Proportional symbols should scale marker ____ to the value, not the radius.",
+"answer": "area",
+"accept": [
+"area",
+"areas"
+],
+"explain": "الـ area هي اللي بتشفّر القيمة، فنصف القطر بيتحرك مع الجذر التربيعي. لو كبّرنا الـ radius مباشرة، المساحة بتتضخم بشكل كبير.",
+"source": "existing"
+},
+{
+"id": "s2-072",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L10",
+"q": "A measurement table joins to geometry more reliably through ____ than through country names.",
+"answer": "ISO codes or stable IDs",
+"accept": [
+"ISO codes or stable IDs",
+"ISO codes",
+"stable IDs",
+"ISO3 codes",
+"iso codes or stable ids"
+],
+"explain": "أسماء الدول بتتكتب بأشكال مختلفة، فالـ join بيفشل. الكود الثابت (ISO3) أو الـ ID المستقر بيخلي الربط مضمون.",
+"source": "new"
+},
+{
+"id": "s2-073",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L10",
+"q": "The projection should be chosen according to whether ____ matters most for the task.",
+"answer": "area, direction, distance, or shape",
+"accept": [
+"area, direction, distance, or shape",
+"area direction distance or shape",
+"area, direction, distance and shape",
+"which property (area, direction, distance, shape)"
+],
+"explain": "مفيش إسقاط بيحفظ كل حاجة. اختار الإسقاط حسب اللي المهم للمهمة: مساحة، اتجاه، مسافة، أو شكل محلي.",
+"source": "new"
+},
+{
+"id": "s2-074",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L10",
+"q": "Latitude and longitude are angular positions, so distance, area and direction calculations depend on the chosen ____.",
+"answer": "projection",
+"accept": [
+"projection",
+"map projection",
+"coordinate reference system",
+"crs"
+],
+"explain": "الإحداثيات الجغرافية مش x/y عادية؛ التحويل لسطح مستوي بيتم بـ projection، وخصائص المسافة والمساحة بتتغير معاها.",
+"source": "existing"
+},
+{
+"id": "s2-075",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L10",
+"q": "On a choropleth, unequal class ____ can exaggerate or hide differences between regions.",
+"answer": "breaks",
+"accept": [
+"breaks",
+"bins",
+"class breaks",
+"intervals"
+],
+"explain": "اختيار حدود الفئات بيغيّر الرسالة: نفس القيم ممكن تطلع «كلها متقاربة» أو «فيها فرق كبير» حسب الـ breaks.",
+"source": "existing"
+},
+{
+"id": "s2-076",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L10",
+"q": "A node-link tree is the better view when the main question is ____.",
+"answer": "topology and parent-child paths",
+"accept": [
+"topology and parent-child paths",
+"topology",
+"parent-child paths",
+"paths and ancestry",
+"structure and paths"
+],
+"explain": "الـ node-link بيوضح العلاقات والمسارات (مين ابن مين، وإزاي نوصل للورقة). للجزء-من-الكل الكمي الـ treemap أنسب.",
+"source": "new"
+},
+{
+"id": "s2-077",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L10",
+"q": "A polygon on a map is ____, not the measurement itself.",
+"answer": "geometry",
+"accept": [
+"geometry",
+"the geometry",
+"just geometry",
+"only geometry"
+],
+"explain": "المضلع هو شكل المنطقة، مش القيمة. القيمة بتتضاف بالـ join بعدين، والـ choropleth بيلوّن إحصائية واحدة لكل منطقة.",
+"source": "new"
+},
+{
+"id": "s2-078",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L10",
+"q": "A tree table beats a treemap when the task needs ____.",
+"answer": "exact values and readable labels",
+"accept": [
+"exact values and readable labels",
+"exact values",
+"readable labels",
+"sorting and exact values",
+"precise values and labels"
+],
+"explain": "الـ treemap كويس للمقارنة الكمية الكلية، لكن الـ tree table بيدي أرقام دقيقة ولابلات مقروءة وترتيب، وده أنسب لما الدقة والقراءة مهمين.",
+"source": "new"
+},
+{
+"id": "s2-079",
+"type": "complete",
+"difficulty": "very_hard",
+"lecture": "L10",
+"q": "Dot-density maps usually place dots randomly inside polygons, so they show concentration rather than exact ____.",
+"answer": "locations",
+"accept": [
+"locations",
+"positions",
+"points"
+],
+"explain": "النقطة مش عنوان حقيقي؛ النقط بتتوزع لتمثيل عدد ثابت من الأحداث داخل المنطقة.",
+"source": "existing"
+},
+{
+"id": "s2-080",
+"type": "complete",
+"difficulty": "very_hard",
+"lecture": "L10",
+"q": "For a global choropleth of per-capita values, an equal-____ projection is the defensible choice.",
+"answer": "area",
+"accept": [
+"area",
+"area-preserving"
+],
+"explain": "لما اللون يمثل كثافة أو نسبة للفرد، لازم مساحة كل بلد تبقى عادلة، وإلا الحكم البصري على «الحجم» يبقى مضلل.",
+"source": "existing"
 },
 {
 "id": "s2-081",
-"type": "match",
-"difficulty": "hard",
-"lecture": "L9",
-"q": "Match each output to what it can do.",
-"left": [
-{
-"id": "a",
-"text": "Standalone Plotly HTML file"
-},
-{
-"id": "b",
-"text": "Running application"
-},
-{
-"id": "c",
-"text": "Static exported image"
-},
-{
-"id": "d",
-"text": "Dashboard of coordinated views"
-}
+"type": "complete",
+"difficulty": "very_hard",
+"lecture": "L10",
+"q": "A business hierarchy has a root followed by three levels, and every node has exactly three children, so the number of leaves is ____.",
+"answer": "27",
+"accept": [
+"27",
+"twenty-seven",
+"3^3",
+"3 to the power 3",
+"27 leaves"
 ],
-"right": [
-{
-"id": "1",
-"text": "Client-side hover, zoom and legend toggling"
-},
-{
-"id": "2",
-"text": "Server-side computation and live queries"
-},
-{
-"id": "3",
-"text": "No interaction at all"
-},
-{
-"id": "4",
-"text": "Several views that share filter and selection state"
-}
-],
-"pairs": {
-"a": "1",
-"b": "2",
-"c": "3",
-"d": "4"
-},
-"explain": "الملف المستقل بيحتفظ بتفاعل المتصفح، التطبيق بيشغّل كود السيرفر، الصورة الثابتة بدون تفاعل، والـ dashboard بيربط views بحالة مشتركة."
+"explain": "الـ branching factor = 3 والعمق 3 مستويات تحت الجذر، فعدد الأوراق = 3×3×3 = 27. الـ tree terminology في المحاضرة هو اللي بيحدد الحساب ده.",
+"source": "new"
 },
 {
 "id": "s2-082",
 "type": "match",
-"difficulty": "hard",
-"lecture": "L9",
-"q": "Match each need to the Plotly interface that fits it.",
+"difficulty": "medium",
+"lecture": "L10",
+"q": "Match each map type to its best use.",
 "left": [
 {
 "id": "a",
-"text": "Tidy DataFrame and a standard chart"
+"text": "Choropleth"
 },
 {
 "id": "b",
-"text": "Mixed trace types in one figure"
+"text": "Proportional symbol"
 },
 {
 "id": "c",
-"text": "Custom subplot logic"
+"text": "Dot density"
 },
 {
 "id": "d",
-"text": "Quick faceting with hover"
+"text": "Flow map"
 }
 ],
 "right": [
 {
 "id": "1",
-"text": "graph_objects"
+"text": "Concentration of counts across an area"
 },
 {
 "id": "2",
-"text": "Plotly Express"
+"text": "One comparable rate per region"
 },
 {
 "id": "3",
-"text": "graph_objects with subplots"
+"text": "Movement between places"
 },
 {
 "id": "4",
-"text": "Plotly Express with facet arguments"
+"text": "Discrete locations where totals matter"
 }
 ],
 "pairs": {
 "a": "2",
-"b": "1",
-"c": "3",
-"d": "4"
+"b": "4",
+"c": "1",
+"d": "3"
 },
-"explain": "الـ Express بيكفي للحالات الشائعة والـ faceting، والـ graph_objects لما نحتاج traces مختلطة أو subplots مخصصة."
+"explain": "الـ choropleth لنسبة واحدة لكل منطقة، الـ symbols للمواقع المتفرقة، الـ dot density للتركيز، والـ flow للحركة بين الأماكن.",
+"source": "existing"
 },
 {
 "id": "s2-083",
@@ -14504,110 +13997,11 @@ const QUIZ_DATA = [
 "c": "3",
 "d": "1"
 },
-"explain": "أخطاء الخرائط بتيجي من التحويل والتصنيف: raw totals، class breaks غير متساوية، distortion في الـ projection، ولون الفراغات."
+"explain": "أخطاء الخرائط بتيجي من التحويل والتصنيف: raw totals، class breaks غير متساوية، distortion في الـ projection، ولون الفراغات.",
+"source": "existing"
 },
 {
 "id": "s2-084",
-"type": "match",
-"difficulty": "hard",
-"lecture": "L10",
-"q": "Match each spatial question to the measure that answers it.",
-"left": [
-{
-"id": "a",
-"text": "Where is the largest market"
-},
-{
-"id": "b",
-"text": "Where is each transaction most valuable"
-},
-{
-"id": "c",
-"text": "Where is the concentration highest"
-},
-{
-"id": "d",
-"text": "Where do shipments move"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Events per km2"
-},
-{
-"id": "2",
-"text": "A flow map with width by volume"
-},
-{
-"id": "3",
-"text": "Total revenue"
-},
-{
-"id": "4",
-"text": "Revenue per order"
-}
-],
-"pairs": {
-"a": "3",
-"b": "4",
-"c": "1",
-"d": "2"
-},
-"explain": "السؤال بيحدد الـ measure: إجمالي للسوق، نسبة للعملية، كثافة للتركيز، وflow للحركة."
-},
-{
-"id": "s2-085",
-"type": "match",
-"difficulty": "hard",
-"lecture": "L10",
-"q": "Match each hierarchy task to the view that fits it.",
-"left": [
-{
-"id": "a",
-"text": "Trace ancestry and paths"
-},
-{
-"id": "b",
-"text": "Read exact values with labels"
-},
-{
-"id": "c",
-"text": "Show part-to-whole in a large hierarchy"
-},
-{
-"id": "d",
-"text": "Emphasise depth as rings"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Sunburst"
-},
-{
-"id": "2",
-"text": "Node-link tree"
-},
-{
-"id": "3",
-"text": "Tree table or indented list"
-},
-{
-"id": "4",
-"text": "Treemap"
-}
-],
-"pairs": {
-"a": "2",
-"b": "3",
-"c": "4",
-"d": "1"
-},
-"explain": "الـ node-link للمسارات، الجدول للقيم الدقيقة، الـ treemap للجزء-من-الكل، والـ sunburst للعمق في حلقات."
-},
-{
-"id": "s2-086",
 "type": "match",
 "difficulty": "hard",
 "lecture": "L10",
@@ -14654,510 +14048,11 @@ const QUIZ_DATA = [
 "c": "4",
 "d": "3"
 },
-"explain": "الـ projection اختيار حسب المهمة: مساحة عادلة للنسب للفرد، اتجاه للملاحة، شكل للخرائط المحلية، ومسافة للطرق."
+"explain": "الـ projection اختيار حسب المهمة: مساحة عادلة للنسب للفرد، اتجاه للملاحة، شكل للخرائط المحلية، ومسافة للطرق.",
+"source": "existing"
 },
 {
-"id": "s2-087",
-"type": "match",
-"difficulty": "hard",
-"lecture": "L11",
-"q": "Match each dashboard red flag to its consequence.",
-"left": [
-{
-"id": "a",
-"text": "Too many KPIs"
-},
-{
-"id": "b",
-"text": "Hidden filter state"
-},
-{
-"id": "c",
-"text": "The same category changes colour across views"
-},
-{
-"id": "d",
-"text": "A narrative that exceeds the evidence"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "The reader misreads the context"
-},
-{
-"id": "2",
-"text": "The reader must relearn the legend in every view"
-},
-{
-"id": "3",
-"text": "Nothing is prioritised"
-},
-{
-"id": "4",
-"text": "The dashboard implies a causal claim it cannot support"
-}
-],
-"pairs": {
-"a": "3",
-"b": "1",
-"c": "2",
-"d": "4"
-},
-"explain": "أعلام الخطر: KPIs كتير بتلغي الأولوية، حالة مخفية بتضلل، ألوان متغيرة بتتعب القارئ، وسرد أقوى من الدليل ادعاء سببي."
-},
-{
-"id": "s2-088",
-"type": "match",
-"difficulty": "hard",
-"lecture": "L11",
-"q": "Match each KPI to the correct way to compute it at the displayed level.",
-"left": [
-{
-"id": "a",
-"text": "Total revenue"
-},
-{
-"id": "b",
-"text": "Profit margin"
-},
-{
-"id": "c",
-"text": "Conversion rate"
-},
-{
-"id": "d",
-"text": "Average order value"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "SUM(Profit) / SUM(Revenue)"
-},
-{
-"id": "2",
-"text": "SUM(Revenue) / SUM(Orders)"
-},
-{
-"id": "3",
-"text": "SUM(Revenue)"
-},
-{
-"id": "4",
-"text": "SUM(Orders) / SUM(Visitors)"
-}
-],
-"pairs": {
-"a": "3",
-"b": "1",
-"c": "4",
-"d": "2"
-},
-"explain": "المجاميع بتتجمع، والنسب بتتحسب من البسط والمقام عند نفس المستوى، مش متوسط نسب الصفوف."
-},
-{
-"id": "s2-089",
-"type": "match",
-"difficulty": "hard",
-"lecture": "L11",
-"q": "Match each audience to the design consequence.",
-"left": [
-{
-"id": "a",
-"text": "Executives"
-},
-{
-"id": "b",
-"text": "Analysts"
-},
-{
-"id": "c",
-"text": "Domain experts"
-},
-{
-"id": "d",
-"text": "Public audience"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "More explanation and accessibility safeguards"
-},
-{
-"id": "2",
-"text": "Stronger hierarchy and concise context"
-},
-{
-"id": "3",
-"text": "Denser detail is tolerable"
-},
-{
-"id": "4",
-"text": "Detail on demand plus filters for their own questions"
-}
-],
-"pairs": {
-"a": "2",
-"b": "4",
-"c": "3",
-"d": "1"
-},
-"explain": "الجمهور بيحدد التصميم: تنفيذي محتاج hierarchy، محلل محتاج فلاتر، خبير بيتحمل كثافة، والجمهور العام محتاج شرح وإتاحة."
-},
-{
-"id": "s2-090",
-"type": "match",
-"difficulty": "hard",
-"lecture": "L11",
-"q": "Match each control to how it behaves.",
-"left": [
-{
-"id": "a",
-"text": "Filter card"
-},
-{
-"id": "b",
-"text": "Filter action"
-},
-{
-"id": "c",
-"text": "Highlight"
-},
-{
-"id": "d",
-"text": "Parameter control"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Emphasises a subset without removing marks"
-},
-{
-"id": "2",
-"text": "Visible control that consumes interface space"
-},
-{
-"id": "3",
-"text": "Switches the measure or dimension being shown"
-},
-{
-"id": "4",
-"text": "Triggered by selecting a mark in another view"
-}
-],
-"pairs": {
-"a": "2",
-"b": "4",
-"c": "1",
-"d": "3"
-},
-"explain": "الـ filter card ظاهر وبياخد مساحة، الـ filter action بيبدأ من اختيار mark، الـ highlight بيأكد من غير حذف، والـ parameter بيغير المقياس."
-},
-{
-"id": "s2-091",
-"type": "match",
-"difficulty": "very_hard",
-"lecture": "L6",
-"q": "Match each scale decision to the condition that makes it defensible.",
-"left": [
-{
-"id": "a",
-"text": "Zero baseline on bars"
-},
-{
-"id": "b",
-"text": "Nonzero baseline on a line"
-},
-{
-"id": "c",
-"text": "Dual axes with explicit scales"
-},
-{
-"id": "d",
-"text": "Small multiples instead of dual axes"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "The task is change within a narrow range and the range is shown"
-},
-{
-"id": "2",
-"text": "Two series must be compared and a shared scale is honest"
-},
-{
-"id": "3",
-"text": "Length encodes magnitude, so the origin must stay at zero"
-},
-{
-"id": "4",
-"text": "Two scales are genuinely necessary and both are labelled"
-}
-],
-"pairs": {
-"a": "3",
-"b": "1",
-"c": "4",
-"d": "2"
-},
-"explain": "الـ bars محتاجة zero لأن الطول هو التشفير، والـ line ممكن تبدأ من غير صفر لو المهمة تغيير في نطاق ضيق ومكتوب، والـ dual axes آخر حل، والأفضل small multiples أو مقياس مشترك."
-},
-{
-"id": "s2-092",
-"type": "match",
-"difficulty": "very_hard",
-"lecture": "L7",
-"q": "Match each PCA judgement to the reasoning that supports it.",
-"left": [
-{
-"id": "a",
-"text": "Two components explain 83% of the variance"
-},
-{
-"id": "b",
-"text": "The first component alone explains 60%"
-},
-{
-"id": "c",
-"text": "17% of the variance is left in the dropped components"
-},
-{
-"id": "d",
-"text": "Loadings have not been inspected"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "The variables behind the separation cannot be named yet"
-},
-{
-"id": "2",
-"text": "Enough to describe the main structure, not to explain everything"
-},
-{
-"id": "3",
-"text": "Residual structure may still matter for the question"
-},
-{
-"id": "4",
-"text": "One dominant direction of variation"
-}
-],
-"pairs": {
-"a": "2",
-"b": "4",
-"c": "3",
-"d": "1"
-},
-"explain": "83% كفاية لوصف البنية الأساسية، 60% لمكوّن واحد معناها اتجاه مهيمن، 17% المتبقية ممكن تهم للسؤال، ومن غير الـ loadings مفيش تسمية للمتغيرات."
-},
-{
-"id": "s2-093",
-"type": "match",
-"difficulty": "very_hard",
-"lecture": "L7",
-"q": "Match each reduction view to what it keeps and what it costs.",
-"left": [
-{
-"id": "a",
-"text": "PCA"
-},
-{
-"id": "b",
-"text": "t-SNE or UMAP"
-},
-{
-"id": "c",
-"text": "Clustered heatmap"
-},
-{
-"id": "d",
-"text": "Pair plot"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Keeps every pairwise projection and hides high-order interactions"
-},
-{
-"id": "2",
-"text": "Keeps linear variance directions and can miss non-linear structure"
-},
-{
-"id": "3",
-"text": "Keeps local neighbourhoods but distances need caution"
-},
-{
-"id": "4",
-"text": "Keeps the original variables and reorders them by similarity"
-}
-],
-"pairs": {
-"a": "2",
-"b": "3",
-"c": "4",
-"d": "1"
-},
-"explain": "الـ PCA خطي وبيحفظ التباين، الـ embedding بيحفظ الجوار المحلي بمسافات حذرة، الـ clustered heatmap بيحفظ المتغيرات الأصلية ويعيد ترتيبها، والـ pair plot بيعرض الأزواج بس."
-},
-{
-"id": "s2-094",
-"type": "match",
-"difficulty": "very_hard",
-"lecture": "L8",
-"q": "Match each statement about the same series to what it is actually claiming.",
-"left": [
-{
-"id": "a",
-"text": "April fell 4.2%"
-},
-{
-"id": "b",
-"text": "The cumulative curve rose 34.8% from March"
-},
-{
-"id": "c",
-"text": "April's index is 114 with January = 100"
-},
-{
-"id": "d",
-"text": "The two missing days were zero"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "A month-on-month change in the monthly series"
-},
-{
-"id": "2",
-"text": "An assumption that turns a gap into a measured value"
-},
-{
-"id": "3",
-"text": "Growth since the start of the year, not since March"
-},
-{
-"id": "4",
-"text": "Progress in the accumulated total, which can rise while the month falls"
-}
-],
-"pairs": {
-"a": "1",
-"b": "4",
-"c": "3",
-"d": "2"
-},
-"explain": "كل جملة بتقيس حاجة مختلفة: تغيير شهري، تراكم، مؤشر من يناير، أو افتراض غلط بخصوص الفجوة."
-},
-{
-"id": "s2-095",
-"type": "match",
-"difficulty": "very_hard",
-"lecture": "L8",
-"q": "Match each honesty problem in a time chart to its fix.",
-"left": [
-{
-"id": "a",
-"text": "Start date chosen to exaggerate a trend"
-},
-{
-"id": "b",
-"text": "A gap joined by a continuous line"
-},
-{
-"id": "c",
-"text": "Smoothed line presented as the data"
-},
-{
-"id": "d",
-"text": "Two unrelated series made to look aligned"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Show the raw series alongside the smoother"
-},
-{
-"id": "2",
-"text": "Show a longer, justified window"
-},
-{
-"id": "3",
-"text": "Remove the dual axis, index the series or use small multiples"
-},
-{
-"id": "4",
-"text": "Break the line or show points with an annotation"
-}
-],
-"pairs": {
-"a": "2",
-"b": "4",
-"c": "1",
-"d": "3"
-},
-"explain": "الأمانة الزمنية: نافذة أطول ومبررة، فصل الخط عند الفجوة، عرض الخام مع الـ smoother، وتجنب المحورين المتلاعب بهم."
-},
-{
-"id": "s2-096",
-"type": "match",
-"difficulty": "very_hard",
-"lecture": "L9",
-"q": "Match each source of interaction cost to the fix.",
-"left": [
-{
-"id": "a",
-"text": "Three clicks needed to compare two groups"
-},
-{
-"id": "b",
-"text": "Unlabelled icons for core controls"
-},
-{
-"id": "c",
-"text": "No visible sign of the active filter"
-},
-{
-"id": "d",
-"text": "Slow redraw after every selection"
-}
-],
-"right": [
-{
-"id": "1",
-"text": "Aggregate earlier and remove unused views"
-},
-{
-"id": "2",
-"text": "One preconfigured control with a visible state"
-},
-{
-"id": "3",
-"text": "Show the current filter state and a reset path"
-},
-{
-"id": "4",
-"text": "Label the controls and use conventional placement"
-}
-],
-"pairs": {
-"a": "2",
-"b": "4",
-"c": "3",
-"d": "1"
-},
-"explain": "تكلفة التفاعل بتقل بتقليل الخطوات، تسمية الكنترولات، إظهار الحالة، وتحسين الأداء."
-},
-{
-"id": "s2-097",
+"id": "s2-085",
 "type": "match",
 "difficulty": "very_hard",
 "lecture": "L10",
@@ -15204,157 +14099,348 @@ const QUIZ_DATA = [
 "c": "1",
 "d": "3"
 },
-"explain": "الوحدة المكانية بتغيّر النمط: district بيوضح المحلي بضوضاء، region بيملس القمم، grid مستقل عن الحدود، وcountry بيخفي التنوع الداخلي."
+"explain": "الوحدة المكانية بتغيّر النمط: district بيوضح المحلي بضوضاء، region بيملس القمم، grid مستقل عن الحدود، وcountry بيخفي التنوع الداخلي.",
+"source": "existing"
+},
+{
+"id": "s2-086",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L11",
+"q": "A KPI needs context, meaning a comparison, a target, a rate or a ____.",
+"answer": "period",
+"accept": [
+"period",
+"time period",
+"previous period",
+"baseline period"
+],
+"explain": "رقم لوحده مش بيقول حاجة. لازم target أو فترة سابقة أو rate عشان القارئ يعرف هو أحسن ولا أوحش.",
+"source": "existing"
+},
+{
+"id": "s2-087",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L11",
+"q": "A dashboard is a coordinated analytical ____, not a collage of charts.",
+"answer": "interface",
+"accept": [
+"interface",
+"tool",
+"system"
+],
+"explain": "كل view في الـ dashboard له دور، والتفاعل بيخدم مهمة واحدة معروفة لجمهور معروف، مش تجميع رسومات على صفحة.",
+"source": "existing"
+},
+{
+"id": "s2-088",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L11",
+"q": "The three parts of the dashboard anatomy are summary, evidence and ____.",
+"answer": "interaction",
+"accept": [
+"interaction",
+"interactivity",
+"controls"
+],
+"explain": "الـ KPIs هي الـ summary، والرسومات هي الـ evidence، والفلترة والأكشنز هي الـ interaction.",
+"source": "existing"
+},
+{
+"id": "s2-089",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L11",
+"q": "A dashboard purpose is well formed when it can be stated in ____.",
+"answer": "one sentence",
+"accept": [
+"one sentence",
+"a single sentence",
+"one clear sentence"
+],
+"explain": "لو مقدرتش تقول غرض الداشبورد في جملة واحدة، فهو غالبًا هيبقى كولاج رسومات ومقاييس مش مرتبطة.",
+"source": "new"
+},
+{
+"id": "s2-090",
+"type": "complete",
+"difficulty": "medium",
+"lecture": "L11",
+"q": "In the dashboard layout hierarchy, filters, definitions and metadata belong to the ____ tier.",
+"answer": "tertiary",
+"accept": [
+"tertiary",
+"the tertiary tier",
+"third",
+"lowest"
+],
+"explain": "التخطيط ثلاث طبقات: الأساسي أكبر وأوضح، الثانوي بيشرح المكونات، والتالت (فلاتر وتعريفات وميتاداتا) موجود بس هادي.",
+"source": "new"
+},
+{
+"id": "s2-091",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L11",
+"q": "Counts may be summed, but a percentage must be recomputed from its numerator and ____ at the level being displayed.",
+"answer": "denominator",
+"accept": [
+"denominator",
+"base"
+],
+"explain": "النسبة مش additive. لازم نرجع للبسط والمقام عند نفس المستوى، وإلا الوزن بيبقى غلط لما المجموعات مختلفة الحجم.",
+"source": "existing"
+},
+{
+"id": "s2-092",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L11",
+"q": "The classic information-seeking sequence is overview, then focus, then filter, then ____ on demand.",
+"answer": "details",
+"accept": [
+"details",
+"detail"
+],
+"explain": "تبدأ بالصورة العامة، بعدين تركيز وفلترة، وبعدها تفاصيل للحالات المختارة. الترتيب ده بيحافظ على السياق.",
+"source": "existing"
+},
+{
+"id": "s2-093",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L11",
+"q": "A category that changes colour between views forces the reader to ____.",
+"answer": "relearn the legend",
+"accept": [
+"relearn the legend",
+"learn the legend again",
+"re-learn the legend",
+"relearn the mapping",
+"relearn the colour mapping"
+],
+"explain": "اللون في الداشبورد نظام: نفس الفئة بنفس اللون في كل الـ views. تغييره بيجبر القارئ يتعلم الـ legend من جديد في كل رسمة.",
+"source": "new"
+},
+{
+"id": "s2-094",
+"type": "complete",
+"difficulty": "hard",
+"lecture": "L11",
+"q": "A filter action differs from a filter card because the action is triggered by ____.",
+"answer": "interacting with a view, such as selecting a mark",
+"accept": [
+"interacting with a view, such as selecting a mark",
+"selecting a mark in a view",
+"a selection in a view",
+"using a view as a filter",
+"interaction with a view",
+"selecting a mark"
+],
+"explain": "الـ filter card كنترول ظاهر على الداشبورد. الـ filter action بيتفعّل من التفاعل نفسه، زي ما تختار مارك في رسمة فتتفلتر الباقي.",
+"source": "new"
+},
+{
+"id": "s2-095",
+"type": "complete",
+"difficulty": "very_hard",
+"lecture": "L11",
+"q": "Because a rate must be recomputed at the displayed level, company margin is SUM(Profit) divided by SUM(Revenue), not the ____ of the row margins.",
+"answer": "average",
+"accept": [
+"average",
+"mean",
+"simple average"
+],
+"explain": "المتوسط البسيط بيدي كل صف نفس الوزن، فالمنطقة الصغيرة تاخد وزن الكبيرة. الـ ratio of sums هو الصح.",
+"source": "existing"
+},
+{
+"id": "s2-096",
+"type": "complete",
+"difficulty": "very_hard",
+"lecture": "L11",
+"q": "Mixing two grains in one view repeats region totals across rows, so the sums ____ count.",
+"answer": "double",
+"accept": [
+"double",
+"over",
+"double-count"
+],
+"explain": "خلط الـ grain بيخلي إجمالي المنطقة يتكرر مع كل صف، فالـ sum بيتضاعف والـ rates بتطلع غلط.",
+"source": "existing"
+},
+{
+"id": "s2-097",
+"type": "complete",
+"difficulty": "very_hard",
+"lecture": "L11",
+"q": "Narrative visualization balances author-driven flow with reader-driven exploration, so an executive briefing leans ____.",
+"answer": "author-driven",
+"accept": [
+"author-driven",
+"toward author-driven",
+"author driven",
+"author-led",
+"the author-driven side"
+],
+"explain": "البريفنج التنفيذي محتاج تتابع محكوم من الكاتب: سياق، نمط، تفسير، قرار. الاستكشاف الحر بيسيب القارئ يبني القصة بنفسه.",
+"source": "new"
 },
 {
 "id": "s2-098",
 "type": "match",
-"difficulty": "very_hard",
-"lecture": "L10",
-"q": "Match each symbol setting to what the reader perceives.",
+"difficulty": "medium",
+"lecture": "L11",
+"q": "Match each dashboard element to its role.",
 "left": [
 {
 "id": "a",
-"text": "Area proportional to value"
+"text": "KPI card"
 },
 {
 "id": "b",
-"text": "Radius proportional to value"
+"text": "Trend view"
 },
 {
 "id": "c",
-"text": "Colour on a sequential scale"
+"text": "Filter"
 },
 {
 "id": "d",
-"text": "A label with the exact value"
+"text": "Annotation"
 }
 ],
 "right": [
 {
 "id": "1",
-"text": "Correct magnitude comparison"
+"text": "Controls which subset is shown"
 },
 {
 "id": "2",
-"text": "Magnitude exaggerated for large values"
+"text": "Explains an event or a point worth attention"
 },
 {
 "id": "3",
-"text": "Ordered magnitude, approximate reading"
+"text": "Summarises the current state"
 },
 {
 "id": "4",
-"text": "Exact value, no visual comparison"
+"text": "Shows the pattern behind the summary"
 }
 ],
 "pairs": {
-"a": "1",
-"b": "2",
-"c": "3",
-"d": "4"
+"a": "3",
+"b": "4",
+"c": "1",
+"d": "2"
 },
-"explain": "المساحة هي التشفير الصح، الـ radius بيضخّم الكبير، اللون المتدرج بيقري ترتيب تقريبي، والليبل بيدي الرقم بالظبط."
+"explain": "الـ KPI ملخص، الـ trend هو الدليل، الـ filter بيتحكم في الـ subset، والـ annotation بتشرح نقطة معينة.",
+"source": "existing"
 },
 {
 "id": "s2-099",
 "type": "match",
-"difficulty": "very_hard",
+"difficulty": "hard",
 "lecture": "L11",
-"q": "Match each grain question to the answer it implies.",
+"q": "Match each KPI to the correct way to compute it at the displayed level.",
 "left": [
 {
 "id": "a",
-"text": "What does one row mean"
+"text": "Total revenue"
 },
 {
 "id": "b",
-"text": "Why does the summed revenue look 120 times too large"
+"text": "Profit margin"
 },
 {
 "id": "c",
-"text": "Why do two views disagree on margin"
+"text": "Conversion rate"
 },
 {
 "id": "d",
-"text": "Why is a rate wrong after filtering"
+"text": "Average order value"
 }
 ],
 "right": [
 {
 "id": "1",
-"text": "A region total was repeated across the rows of a finer grain"
+"text": "SUM(Profit) / SUM(Revenue)"
 },
 {
 "id": "2",
-"text": "Month x region x category x channel"
+"text": "SUM(Revenue) / SUM(Orders)"
 },
 {
 "id": "3",
-"text": "The rate was averaged across unequal groups instead of recomputed"
+"text": "SUM(Revenue)"
 },
 {
 "id": "4",
-"text": "The views are built at different levels of aggregation"
+"text": "SUM(Orders) / SUM(Visitors)"
 }
 ],
 "pairs": {
-"a": "2",
+"a": "3",
 "b": "1",
 "c": "4",
-"d": "3"
+"d": "2"
 },
-"explain": "الـ grain بيحدد كل حاجة: معنى الصف، سبب التضاعف، اختلاف المستويات بين الـ views، وخطأ متوسط النسب."
+"explain": "المجاميع بتتجمع، والنسب بتتحسب من البسط والمقام عند نفس المستوى، مش متوسط نسب الصفوف.",
+"source": "existing"
 },
 {
 "id": "s2-100",
 "type": "match",
-"difficulty": "very_hard",
+"difficulty": "hard",
 "lecture": "L11",
-"q": "Match each KPI statement to whether the computation is valid.",
+"q": "Match each dashboard red flag to its consequence.",
 "left": [
 {
 "id": "a",
-"text": "Total revenue = SUM(Revenue)"
+"text": "Too many KPIs"
 },
 {
 "id": "b",
-"text": "Average margin = mean of the row margins"
+"text": "Hidden filter state"
 },
 {
 "id": "c",
-"text": "Company margin = SUM(Profit) / SUM(Revenue)"
+"text": "The same category changes colour across views"
 },
 {
 "id": "d",
-"text": "Average order value = mean of the row AOV values"
+"text": "A narrative that exceeds the evidence"
 }
 ],
 "right": [
 {
 "id": "1",
-"text": "Invalid, because rows with more orders must carry more weight"
+"text": "The reader misreads the context"
 },
 {
 "id": "2",
-"text": "Valid, because revenue is additive"
+"text": "The reader must relearn the legend in every view"
 },
 {
 "id": "3",
-"text": "Valid, because it is recomputed from the two sums"
+"text": "Nothing is prioritised"
 },
 {
 "id": "4",
-"text": "Invalid, because unequal groups are weighted equally"
+"text": "The dashboard implies a causal claim it cannot support"
 }
 ],
 "pairs": {
-"a": "2",
-"b": "4",
-"c": "3",
-"d": "1"
+"a": "3",
+"b": "1",
+"c": "2",
+"d": "4"
 },
-"explain": "الجمع صحيح للإيراد، ونسبة المجاميع صحيحة للهامش، لكن متوسط النسب ومتوسط قيم الصفوف بيدّي وزن متساوي لمجموعات مختلفة الحجم."
+"explain": "أعلام الخطر: KPIs كتير بتلغي الأولوية، حالة مخفية بتضلل، ألوان متغيرة بتتعب القارئ، وسرد أقوى من الدليل ادعاء سببي.",
+"source": "existing"
 }
 ];
 </script>
@@ -15478,11 +14564,23 @@ var STORAGE_OK = (function(){
 })();
 
 /* ---------------- state ---------------- */
+/* bump DATA_V and list the section whose items changed when a data swap lands,
+   so saved answers never re-attach to different questions */
+var DATA_V = 2;
+var CHANGED_IN = { 2: 2 };
+var MIGRATED = false;
 function loadState(){
   try {
     var raw = localStorage.getItem(KEY);
     var p = raw ? JSON.parse(raw) : null;
     if (p && typeof p === 'object' && p.v === 1 && p.answers && typeof p.answers === 'object') {
+      var pv = Number(p.dv) || 1;
+      MODEL.sections.forEach(function(sec){
+        if ((CHANGED_IN[sec.n] || 0) > pv) {
+          sec.items.forEach(function(q){ delete p.answers[q.id]; });
+          MIGRATED = true;
+        }
+      });
       return {
         v: 1,
         answers: p.answers,
@@ -15492,15 +14590,17 @@ function loadState(){
         filter: (p.filter && typeof p.filter === 'object') ? p.filter : {},
         sort: (p.sort && typeof p.sort === 'object') ? p.sort : {},
         shuf: (p.shuf && typeof p.shuf === 'object') ? p.shuf : {},
-        diff: (p.diff && typeof p.diff === 'object') ? p.diff : {}
+        diff: (p.diff && typeof p.diff === 'object') ? p.diff : {},
+        dv: DATA_V
       };
     }
   } catch (e) {}
-  return { v: 1, answers: {}, order: {}, pos: {}, time: {}, filter: {}, sort: {}, shuf: {}, diff: {} };
+  return { v: 1, answers: {}, order: {}, pos: {}, time: {}, filter: {}, sort: {}, shuf: {}, diff: {}, dv: DATA_V };
 }
 var S = loadState();
+if (MIGRATED) { try { S.dv = DATA_V; localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
 function save(){
-  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+  try { S.dv = DATA_V; localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
 }
 
 /* ---------------- clock ---------------- */
@@ -15940,7 +15040,7 @@ function examCardHTML(){
   return '<div class="panel examcard">' +
     '<div class="eyebrow">امتحان تجريبي</div>' +
     '<h2 style="font-size:22px;margin-top:8px">40 درجة · ساعتين</h2>' +
-    '<p class="intro" style="margin:8px 0 14px;font-size:13px">26 اختيار من المحاضرات 1–11 + 3 مسائل من الأقسام 3 و4. الاختيارات بتتقفل بعد الإجابة، والإجابات النموذجية بتفتح بعد التسليم.</p>' +
+    '<p class="intro" style="margin:8px 0 14px;font-size:13px">26 اختيار من المحاضرات 1–11 (13 درجة) + 9 بنود أكمل ووصّل من القسم الثاني (9 درجات) + مسألتين من القسمين 3 و4 (9 درجات لكل واحدة). الإجابات بتتقفل بعد ما تحل، والإجابات النموذجية بتفتح بعد التسليم.</p>' +
     '<div class="controls" style="margin-top:0">' +
       '<button class="btn" data-act="exam">' + (live ? 'كمّل الامتحان' : done ? 'شوف نتيجة الامتحان' : 'ابدأ الامتحان') + '</button>' +
       (E ? '<button class="btn alt" data-act="examnew">امتحان جديد</button>' : '') +
