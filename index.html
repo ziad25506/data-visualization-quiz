@@ -15365,7 +15365,7 @@ const QUIZ_DATA = [
 /* ---------------- constants ---------------- */
 var KEY = 'dv-final-2026-v1';
 var EKEY = 'dv-final-2026-exam-v1';
-var EXAM = { mcq: 26, probs: 3, mcqMark: 0.5, probMark: 9, total: 40, ms: 2 * 60 * 60 * 1000 };
+var EXAM = { mcq: 26, q2: 9, probs: 2, mcqMark: 0.5, q2Mark: 1, probMark: 9, total: 40, ms: 2 * 60 * 60 * 1000 };
 var DIFF = {
   medium:    { r: 0, l: 'متوسط',   c: 'medium'    },
   hard:      { r: 1, l: 'صعب',     c: 'hard'      },
@@ -15528,7 +15528,7 @@ window.addEventListener('pagehide', flushClock);
 function loadExam(){
   try {
     var p = JSON.parse(localStorage.getItem(EKEY) || 'null');
-    if (p && p.v === 1 && p.items && p.items.length) {
+    if (p && p.v === 1 && p.items && p.items.length === (EXAM.mcq + EXAM.q2 + EXAM.probs)) {
       return {
         v: 1, id: p.id || ('e' + Date.now()), started: p.started || Date.now(),
         left: Math.max(0, Number(p.left) || 0), items: p.items,
@@ -15579,24 +15579,38 @@ function examEarned(q){
     (q.parts || []).forEach(function(p, i){ if (a.parts && a.parts[i] === true) t += Number(p.marks) || 0; });
     return t;
   }
+  if (q.type === 'complete') return completeOK(q, a) ? EXAM.q2Mark : 0;
+  if (q.type === 'match') return matchOK(q, a) ? EXAM.q2Mark : 0;
   return (a.pick != null && a.pick === q.answer) ? EXAM.mcqMark : 0;
 }
 function examItemLabel(idx){
   if (idx < EXAM.mcq) return 'سؤال 1 · اختيار ' + (idx + 1) + ' من ' + EXAM.mcq;
-  return 'سؤال ' + (idx - EXAM.mcq + 2) + ' · مسألة ' + (idx - EXAM.mcq + 1) + ' من ' + EXAM.probs;
+  if (idx < EXAM.mcq + EXAM.q2) return 'سؤال 2 · بند ' + (idx - EXAM.mcq + 1) + ' من ' + EXAM.q2;
+  return 'سؤال ' + (idx - EXAM.mcq - EXAM.q2 + 3) + ' · مسألة';
 }
 function examTotals(){
   var items = examItems();
-  var mcq = items.slice(0, EXAM.mcq), probs = items.slice(EXAM.mcq);
+  var mcq = items.slice(0, EXAM.mcq);
+  var q2 = items.slice(EXAM.mcq, EXAM.mcq + EXAM.q2);
+  var probs = items.slice(EXAM.mcq + EXAM.q2);
   var right = 0, answered = 0;
   mcq.forEach(function(q){
     var a = E.answers[q.id];
     if (a && a.pick != null) { answered++; if (a.pick === q.answer) right++; }
   });
+  var q2got = 0, q2done = 0;
+  q2.forEach(function(q){
+    var a = E.answers[q.id];
+    if (a && a.checked) { q2done++; if (examEarned(q) > 0) q2got++; }
+  });
   var rows = [{
-    title: 'سؤال 1', sub: EXAM.mcq + ' اختيار · نصف درجة لكل واحد',
+    title: 'سؤال 1', sub: EXAM.mcq + ' اختيار · نصف درجة',
     max: EXAM.mcq * EXAM.mcqMark, got: right * EXAM.mcqMark,
-    state: answered + ' من ' + EXAM.mcq + ' متجاوب', done: true, idx: 0
+    state: answered + ' من ' + EXAM.mcq, done: true, idx: 0
+  }, {
+    title: 'سؤال 2', sub: EXAM.q2 + ' بند · أكمل ووصّل',
+    max: EXAM.q2 * EXAM.q2Mark, got: q2got * EXAM.q2Mark,
+    state: q2done + ' من ' + EXAM.q2, done: q2done >= EXAM.q2, idx: EXAM.mcq
   }];
   var probGot = 0, marked = 0;
   probs.forEach(function(q, k){
@@ -15607,14 +15621,15 @@ function examTotals(){
     probGot += got;
     if (complete) marked++;
     rows.push({
-      title: 'سؤال ' + (k + 2), sub: 'مسألة · ' + marksTxt(EXAM.probMark),
+      title: 'سؤال ' + (k + 3), sub: 'مسألة · ' + marksTxt(EXAM.probMark),
       max: EXAM.probMark, got: got, done: complete,
       state: complete ? 'مصححة' : (m ? 'مصححة جزئيًا' : 'لسه ما اتصححت'),
-      idx: EXAM.mcq + k
+      idx: EXAM.mcq + EXAM.q2 + k
     });
   });
   return {
-    rows: rows, total: right * EXAM.mcqMark + probGot, right: right, answered: answered,
+    rows: rows, total: right * EXAM.mcqMark + q2got * EXAM.q2Mark + probGot,
+    right: right, answered: answered, q2got: q2got, q2done: q2done,
     marked: marked, probs: probs.length, unmarked: probs.length - marked, max: EXAM.total
   };
 }
@@ -15644,24 +15659,33 @@ function drawExam(){
   }
   for (i = picks.length - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); t = picks[i]; picks[i] = picks[j]; picks[j] = t; }
 
-  var probs = [];
-  MODEL.sections.forEach(function(sec){
-    if (sec.n < 3) return;
-    probs = probs.concat(sec.items.filter(function(q){ return q.type === 'problem'; }));
-  });
-  var pby = {}, pl = [];
-  probs.forEach(function(q){
-    var l = lectNum(q.lecture);
-    if (l < 6 || l > 11) return;
-    if (!pby[l]) { pby[l] = []; pl.push(l); }
-    pby[l].push(q);
-  });
-  pl.sort(function(a, b){ return a - b; });
-  for (i = pl.length - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); t = pl[i]; pl[i] = pl[j]; pl[j] = t; }
-  var chosen = pl.slice(0, EXAM.probs).sort(function(a, b){ return a - b; });
-  var picksP = chosen.map(function(l){ var a = pby[l]; return a[Math.floor(Math.random() * a.length)]; });
+  function mixPick(arr, n){
+    var a = arr.slice(), k, m, tt;
+    for (k = a.length - 1; k > 0; k--) { m = Math.floor(Math.random() * (k + 1)); tt = a[k]; a[k] = a[m]; a[m] = tt; }
+    return a.slice(0, n);
+  }
+  var s2sec = MODEL.sections.filter(function(x){ return x.n === 2; })[0];
+  var s2 = s2sec ? s2sec.items : [];
+  var comp = s2.filter(function(q){ return q.type === 'complete'; });
+  var mat = s2.filter(function(q){ return q.type === 'match'; });
+  var wantM = Math.min(mat.length, Math.floor(EXAM.q2 / 2));
+  var wantC = Math.min(comp.length, EXAM.q2 - wantM);
+  wantM = Math.min(mat.length, EXAM.q2 - wantC);
+  var q2 = mixPick(mixPick(comp, wantC).concat(mixPick(mat, wantM)), wantC + wantM);
 
-  return picks.map(function(q){ return q.id; }).concat(picksP.map(function(q){ return q.id; }));
+  function probFrom(n){
+    var sec = MODEL.sections.filter(function(x){ return x.n === n; })[0];
+    if (!sec) return null;
+    var pool = sec.items.filter(function(q){ return q.type === 'problem'; });
+    var l6 = pool.filter(function(q){ var l = lectNum(q.lecture); return l >= 6 && l <= 11; });
+    if (l6.length) pool = l6;
+    return pool.length ? pool[Math.floor(Math.random() * pool.length)] : null;
+  }
+  var picksP = [probFrom(3), probFrom(4)].filter(Boolean);
+
+  return picks.map(function(q){ return q.id; })
+    .concat(q2.map(function(q){ return q.id; }))
+    .concat(picksP.map(function(q){ return q.id; }));
 }
 
 function startExam(){
@@ -16402,7 +16426,9 @@ function examHTML(){
   var q = items[i];
   var review = !!E.submitted;
   var last = i === total - 1;
-  var body = q.type === 'problem' ? examProblemHTML(q, i, review) : examMCQHTML(q, i, review);
+  var body = i < EXAM.mcq ? examMCQHTML(q, i, review)
+    : i < EXAM.mcq + EXAM.q2 ? examQ2HTML(q, i, review)
+    : examProblemHTML(q, i, review);
   var answered = items.slice(0, EXAM.mcq).filter(function(x){ return E.answers[x.id] && E.answers[x.id].pick != null; }).length;
   return examTopbar() +
     '<div class="wrap">' +
@@ -16415,7 +16441,89 @@ function examHTML(){
         '</div>' +
       '</div>' +
     '</div>' +
-    (R.confirm === 'submit' ? submitSheetHTML() : (R.sheet ? examSheetHTML(items, i) : ''));
+    (R.confirm === 'submit' ? submitSheetHTML()
+      : R.msheet ? examMatchSheetHTML(q, R.msel)
+      : (R.sheet ? examSheetHTML(items, i) : ''));
+}
+
+function examQ2HTML(q, i, review){
+  var a = E.answers[q.id] || {};
+  var head = '<div class="questiontop"><span>' + esc(examItemLabel(i)) + '</span>' + diffBadge(diffOf(q)) + '</div>' +
+    '<div class="bar"><div class="fill" style="width:' + Math.round((i + 1) / E.items.length * 100) + '%"></div></div>' +
+    '<div class="sub">سؤال 2 · ' + (q.type === 'complete' ? 'أكمل الفراغ' : 'وصّل') + ' · درجة</div>';
+  if (q.type === 'complete') {
+    var checked = !!a.checked;
+    var ok = completeOK(q, a);
+    var after = review ? fbHTML(ok, ok ? 'إجابة صحيحة' : 'غلط — الإجابة الصح: ' + esc(q.answer), q) : '';
+    var box = '<div class="cbox">' +
+      '<input class="cin" type="text" value="' + esc(a.text || '') + '"' + ((checked || review) ? ' readonly' : '') +
+        ' placeholder="اكتب الكلمة الناقصة" dir="auto" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="الإجابة">' +
+      (!review && checked ? '<button class="btn alt cbtn" data-act="cedit">عدّل</button>' : '') +
+      (!review && !checked ? '<button class="btn cbtn" data-act="ccheck">تحقق</button>' : '') +
+    '</div>';
+    return '<div class="panel main q">' + head + blankStem(q) + box + after + '</div>';
+  }
+  var done = !!a.checked || review;
+  var ord = matchOrder(q), left = q.left || [], right = q.right || [];
+  var sel = done ? null : (R.msel != null ? R.msel : firstOpen(left, a));
+  var rows = left.map(function(l, li){
+    var picked = (a.picks && a.picks[li] != null) ? right[ord[a.picks[li]]] : null;
+    var want = q.pairs ? q.pairs[l.id] : null;
+    var good = done && picked && want && picked.id === want;
+    var cls = 'mrow' + (done ? (good ? ' ok' : ' bad') : '') + (!done && sel === li ? ' sel' : '');
+    var corr = '';
+    if (done && !good) {
+      var w = right.filter(function(r){ return r.id === want; })[0];
+      if (w) corr = '<span class="mcorr" dir="' + dirOf(w.text) + '">الصح: ' + esc(w.text) + '</span>';
+    }
+    return '<div class="' + cls + '">' +
+      '<div class="mleft' + (dirOf(l.text) === 'ltr' ? ' ltr' : '') + '" dir="' + dirOf(l.text) + '">' + esc(l.text) + '</div>' +
+      '<button class="mpick' + (picked ? ' has' : '') + '" data-act="mpick" data-i="' + li + '"' + (done ? ' disabled' : '') + '>' +
+        (picked ? '<span dir="' + dirOf(picked.text) + '">' + esc(picked.text) + '</span>' : 'اختار') +
+      '</button>' + corr + '</div>';
+  }).join('');
+  var rights = ord.map(function(ri, di){
+    var used = Object.keys(a.picks || {}).some(function(k){ return a.picks[k] === di; });
+    return '<button class="mset' + (used ? ' used' : '') + '" data-act="mset" data-i="' + di + '"' + (done ? ' disabled' : '') + '>' +
+      '<span dir="' + dirOf(right[ri].text) + '">' + esc(right[ri].text) + '</span></button>';
+  }).join('');
+  var ctl = '', after2 = '';
+  if (review) {
+    var okM = matchOK(q, a), goodCount = 0;
+    left.forEach(function(l, li){
+      var pp = (a.picks && a.picks[li] != null) ? right[ord[a.picks[li]]] : null;
+      if (pp && pp.id === (q.pairs || {})[l.id]) goodCount++;
+    });
+    after2 = fbHTML(okM, okM ? 'إجابة صحيحة — كل التوصيلات صح' : 'غلط — ' + goodCount + ' من ' + left.length + ' صح', q);
+  } else if (a.checked) {
+    ctl = '<button class="btn alt" style="width:100%;margin-top:16px" data-act="medit">عدّل التوصيلات</button>';
+  } else {
+    ctl = '<button class="btn" style="width:100%;margin-top:16px" data-act="mcheck">تحقق</button>' +
+      '<p class="enote">دوس على أي عنصر، وبعدين اختار اللي بيوصله.</p>';
+  }
+  return '<div class="panel main q">' + head + stemHTML(q) +
+    '<div class="mwrap"><div class="mlefts">' + rows + '</div><div class="mrights">' + rights + '</div></div>' + ctl + after2 + '</div>';
+}
+
+function examMatchSheetHTML(q, li){
+  if (!q || q.type !== 'match') return '';
+  var a = E.answers[q.id] || {};
+  var ord = matchOrder(q), right = q.right || [];
+  var left = (q.left || [])[li];
+  var items = ord.map(function(ri, di){
+    var used = Object.keys(a.picks || {}).some(function(k){ return Number(k) !== li && a.picks[k] === di; });
+    return '<button class="mset' + (used ? ' used' : '') + (a.picks && a.picks[li] === di ? ' cur' : '') + '" data-act="mset" data-i="' + di + '" style="width:100%;margin-bottom:8px">' +
+      '<span dir="' + dirOf(right[ri].text) + '">' + esc(right[ri].text) + '</span>' +
+      (used ? '<span class="mtag">مستخدم</span>' : '') + '</button>';
+  }).join('');
+  return '<div class="backdrop" data-act="closesheet"></div>' +
+    '<div class="sheet" role="dialog" aria-label="اختار التوصيل">' +
+      '<div class="grip"></div>' +
+      '<div class="shead"><div><h2>بيتوصل بإيه؟</h2>' +
+        '<div class="s" dir="' + dirOf(left ? left.text : '') + '">' + esc(left ? left.text : '') + '</div></div>' +
+        '<button class="pill" data-act="closesheet">اقفل</button></div>' +
+      '<div style="margin-top:14px">' + items + '</div>' +
+    '</div>';
 }
 function examSheetHTML(items, cur){
   var ans = 0;
@@ -16424,20 +16532,31 @@ function examSheetHTML(items, cur){
     if (done) ans++;
     return '<button class="jchip ' + (done ? 'ok' : 'none') + (i === cur ? ' cur' : '') + '" data-act="goto" data-i="' + i + '">' + (i + 1) + '</button>';
   }).join('');
-  var pchips = items.slice(EXAM.mcq).map(function(q, k){
+  var q2ans = 0;
+  var q2chips = items.slice(EXAM.mcq, EXAM.mcq + EXAM.q2).map(function(q, k){
     var i = EXAM.mcq + k;
+    var a = E.answers[q.id] || {};
+    var on = !!a.checked;
+    if (on) q2ans++;
+    var cls = on ? (E.submitted ? (examEarned(q) > 0 ? 'ok' : 'bad') : 'ok') : 'none';
+    return '<button class="jchip ' + cls + (i === cur ? ' cur' : '') + '" data-act="goto" data-i="' + i + '">' + (k + 1) + '</button>';
+  }).join('');
+  var pchips = items.slice(EXAM.mcq + EXAM.q2).map(function(q, k){
+    var i = EXAM.mcq + EXAM.q2 + k;
     var a = E.answers[q.id] || {};
     var n = (q.parts || []).length, m = Object.keys(a.parts || {}).length;
     var cls = (n > 0 && m >= n) ? 'ok' : (m ? 'part' : 'none');
-    return '<button class="jchip wide ' + cls + (i === cur ? ' cur' : '') + '" data-act="goto" data-i="' + i + '">سؤال ' + (k + 2) + '</button>';
+    return '<button class="jchip wide ' + cls + (i === cur ? ' cur' : '') + '" data-act="goto" data-i="' + i + '">سؤال ' + (k + 3) + '</button>';
   }).join('');
   return '<div class="backdrop" data-act="closesheet"></div>' +
     '<div class="sheet" role="dialog" aria-label="أسئلة الامتحان">' +
       '<div class="grip"></div>' +
       '<div class="shead"><div><h2>أسئلة الامتحان</h2>' +
-        '<div class="s">' + ans + ' من ' + EXAM.mcq + ' اختيار متجاوب · ' + EXAM.probs + ' مسائل</div></div>' +
+        '<div class="s">' + ans + ' من ' + EXAM.mcq + ' اختيار · ' + q2ans + ' من ' + EXAM.q2 + ' بند · ' + EXAM.probs + ' مسائل</div></div>' +
         '<button class="pill" data-act="closesheet">اقفل</button></div>' +
       '<div class="jgrid">' + chips + '</div>' +
+      '<div class="egrp">سؤال 2 · أكمل ووصّل</div>' +
+      '<div class="jgrid">' + q2chips + '</div>' +
       '<div class="egrp">المسائل</div>' +
       '<div class="jgrid3">' + pchips + '</div>' +
       '<button class="btn" style="width:100%;margin-top:16px" data-act="examsubmit">سلّم الامتحان</button>' +
@@ -16479,10 +16598,18 @@ function examResultHTML(){
       var n = (q.parts || []).length, m = Object.keys(a.parts || {}).length;
       var done = n > 0 && m >= n;
       var got = examEarned(q);
-      badge = 'م' + (i - EXAM.mcq + 1);
-      label = 'مسألة ' + (i - EXAM.mcq + 1) + ' · ' + esc(q.lecture || '');
+      var pk = i - EXAM.mcq - EXAM.q2 + 1;
+      badge = 'م' + pk;
+      label = 'سؤال ' + (pk + 2) + ' · مسألة · ' + esc(q.lecture || '');
       val = done ? (num(got) + ' من ' + num(EXAM.probMark)) : 'لسه';
       cls = done ? (got >= EXAM.probMark ? 'ok' : (got > 0 ? '' : 'bad')) : '';
+    } else if (q.type === 'complete' || q.type === 'match') {
+      var qk = i - EXAM.mcq + 1;
+      var okq = examEarned(q) > 0;
+      badge = String(qk);
+      label = 'سؤال 2 · بند ' + qk + ' · ' + (q.type === 'complete' ? 'أكمل' : 'وصّل') + ' · ' + esc(q.lecture || '');
+      val = a.checked ? (okq ? 'صح' : 'غلط') : 'فاضي';
+      cls = a.checked ? (okq ? 'ok' : 'bad') : '';
     } else {
       var pick = (a.pick != null) ? a.pick : null;
       badge = String(i + 1);
@@ -16763,6 +16890,16 @@ document.addEventListener('change', function(e){
 document.addEventListener('input', function(e){
   var el = e.target;
   if (!el || !el.classList || !el.classList.contains('cin')) return;
+  if (R.name === 'exam') {
+    if (!E || E.submitted) return;
+    var eq = examItems()[R.i];
+    if (!eq || eq.type !== 'complete') return;
+    var ea = E.answers[eq.id] || {};
+    ea.text = el.value;
+    E.answers[eq.id] = ea;
+    saveExam();
+    return;
+  }
   if (R.name !== 'sec') return;
   var sec = sectionOf(R.n);
   if (!sec) return;
@@ -16782,7 +16919,7 @@ function examClick(act, el){
   if (act === 'examsubmit') { R.confirm = 'submit'; rerender(true); return; }
   if (act === 'examsubmitgo') { submitExam(false); return; }
   if (act === 'sheet') { R.sheet = true; rerender(true); return; }
-  if (act === 'closesheet') { R.sheet = false; R.confirm = false; rerender(true); return; }
+  if (act === 'closesheet') { R.sheet = false; R.confirm = false; R.msheet = false; R.msel = null; rerender(true); return; }
   if (act === 'prev') {
     if (R.i > 0) { R.i--; E.pos = R.i; saveExam(); rerender(false); }
     return;
@@ -16804,6 +16941,70 @@ function examClick(act, el){
     a.pick = Number(el.getAttribute('data-o'));
     E.answers[q.id] = a;
     saveExam(); rerender(true);
+    return;
+  }
+  if (act === 'ccheck' && !E.submitted) {
+    var cq = examItems()[R.i];
+    if (!cq || cq.type !== 'complete') return;
+    var ca = E.answers[cq.id] || {};
+    ca.checked = true;
+    E.answers[cq.id] = ca;
+    saveExam(); rerender(true);
+    return;
+  }
+  if (act === 'cedit' && !E.submitted) {
+    var eq = examItems()[R.i];
+    if (!eq || eq.type !== 'complete') return;
+    var ea = E.answers[eq.id] || {};
+    ea.checked = false;
+    E.answers[eq.id] = ea;
+    saveExam(); rerender(true);
+    setTimeout(function(){
+      var inp = document.querySelector('.cin');
+      if (inp) { inp.focus(); try { inp.setSelectionRange(inp.value.length, inp.value.length); } catch (e) {} }
+    }, 40);
+    return;
+  }
+  if (act === 'mcheck' && !E.submitted) {
+    var mq = examItems()[R.i];
+    if (!mq || mq.type !== 'match') return;
+    var ma = E.answers[mq.id] || {};
+    ma.checked = true;
+    E.answers[mq.id] = ma;
+    saveExam(); rerender(true);
+    return;
+  }
+  if (act === 'medit' && !E.submitted) {
+    var mq2 = examItems()[R.i];
+    if (!mq2 || mq2.type !== 'match') return;
+    var ma2 = E.answers[mq2.id] || {};
+    ma2.checked = false;
+    E.answers[mq2.id] = ma2;
+    saveExam(); rerender(true);
+    return;
+  }
+  if (act === 'mpick' && !E.submitted) {
+    var pq = examItems()[R.i];
+    if (!pq || pq.type !== 'match') return;
+    if (E.answers[pq.id] && E.answers[pq.id].checked) return;
+    R.msel = Number(el.getAttribute('data-i'));
+    if (window.matchMedia && window.matchMedia('(min-width:760px)').matches) { rerender(true); }
+    else { R.msheet = true; rerender(true); }
+    return;
+  }
+  if (act === 'mset' && !E.submitted) {
+    var sq = examItems()[R.i];
+    if (!sq || sq.type !== 'match') return;
+    var sa = E.answers[sq.id] || {};
+    if (sa.checked) return;
+    var mt = (R.msel != null) ? R.msel : firstOpen(sq.left || [], sa);
+    if (mt == null) return;
+    sa.picks = sa.picks || {};
+    sa.picks[mt] = Number(el.getAttribute('data-i'));
+    E.answers[sq.id] = sa;
+    saveExam();
+    R.msel = null; R.msheet = false;
+    rerender(true);
     return;
   }
   if (act === 'mark' && E.submitted) {
