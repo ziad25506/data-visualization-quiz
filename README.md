@@ -1,3 +1,3 @@
-# data-visualization-quiz
+Data Visualization — final review quiz: 400 questions in 4 sections. Single self-contained page; progress is saved in the browser.
 
-Data Visualization — final review quiz (4 sections, 1:00 PM exam, 30 Dec). Single self-contained page; progress is saved in the browser.
+Live site: https://ziad25506.github.io/data-visualization-quiz/
