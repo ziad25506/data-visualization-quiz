@@ -384,18 +384,18 @@ const QUIZ_DATA = [
 {
 "id": "s1-008",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L1",
-"q": "A manager needs to decide next quarter's target from five years of daily sales. Which first view is most defensible?",
+"q": "Which of these is an exploratory use of visualization?",
 "options": [
-"A scatter of day number against sales",
-"All daily values on one line with markers on every point",
-"A pie chart of the five yearly totals",
-"Monthly totals as a line, with the daily series kept for detail"
+"Reporting last quarter's revenue in a fixed monthly board pack",
+"Scanning a new dataset for unexpected patterns before choosing a model",
+"Showing one pre-agreed comparison to a client",
+"Printing the raw table so every value can be checked"
 ],
-"answer": 3,
-"explain": "المستوى الشهري بيدي الاتجاه اللي القرار محتاجه، والتفاصيل اليومية تفضل متاحة للفحص. الشكل الأدق مش الأشمل.",
-"source": "new (ChatGPT house style)"
+"answer": 1,
+"explain": "الاستكشاف (exploration) هو إنك تفتح البيانات وتسألها إيه اللي فيها قبل ما تقرر. العرض والتأكيد بيخدموا سؤال معروف مقدمًا.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-009",
@@ -528,18 +528,18 @@ const QUIZ_DATA = [
 {
 "id": "s1-017",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L2",
-"q": "A satisfaction column holds 1 to 5 with 12% missing and is stored as float. Which set of decisions is most defensible?",
+"q": "A column is empty for 12% of the rows and holds revenue for the rest. How should that missingness be treated?",
 "options": [
-"Treat it as ordinal, quantify the missing values before deciding, and avoid treating it as a free continuous measure",
-"Average it with revenue to summarise satisfaction",
-"Convert it to text so the missing values disappear",
-"Treat it as quantitative continuous, drop the missing rows, and plot a line"
+"As a separate value of the revenue attribute",
+"As a data-quality issue to record and handle explicitly before analysis",
+"As zero, because revenue is quantitative",
+"As a reason to delete the column immediately"
 ],
-"answer": 0,
-"explain": "1–5 مقياس ordinal مش continuous، والغياب لازم يتحسب ويتفهم قبل أي تعويض أو حذف، ومينفعش نخلطه بمقياس تاني.",
-"source": "new (ChatGPT house style)"
+"answer": 1,
+"explain": "الغياب مش قيمة من قيم المتغير، هو مشكلة جودة بيانات. لازم يتسجل ويتعالج بخطوة موثقة قبل أي تحليل أو رسم.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-018",
@@ -688,34 +688,34 @@ const QUIZ_DATA = [
 {
 "id": "s1-027",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L3",
-"q": "Three values are very close: 4.20, 4.35 and 4.50. Which encoding gives the most defensible precise comparison?",
+"q": "Connectedness overrides proximity when ____.",
 "options": [
-"Bubbles whose areas match the values",
-"Three pie slices",
-"Aligned dots or bars on a common quantitative scale",
-"A 3D bar chart"
+"Two marks happen to sit near each other",
+"A line explicitly connects the marks",
+"Two marks share the same hue",
+"The marks are the same size"
 ],
-"answer": 2,
-"explain": "المقارنة الدقيقة محتاجة position أو length على scale مشترك. الـ area وangle و3D بتقلل الدقة، والفروق الصغيرة بتضيع.",
-"source": "existing bank"
+"answer": 1,
+"explain": "لو في خط صريح بيربط العناصر، العين بتقرأها كمجموعة واحدة حتى لو بعيدة. القرب لوحده أضعف من الوصل الصريح.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-028",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L3",
-"q": "A team must compare six values precisely and also show how they make up a total. Which design is most defensible?",
+"q": "A subtle background panel behind four related controls groups them without any border line. Which Gestalt principle is at work?",
 "options": [
-"A 3D stacked bar",
-"One pie chart with six slices",
-"A bubble chart with area by value",
-"Sorted bars for the comparison plus a separate composition view"
+"Similarity",
+"Enclosure",
+"Connectedness",
+"Figure-ground"
 ],
-"answer": 3,
-"explain": "مهمتين مختلفتين: المقارنة الدقيقة محتاجة position/length، والتركيب محتاج view تانية. تحميل رسمة واحدة المهمتين بيضعف الاتنين.",
-"source": "new (ChatGPT house style)"
+"answer": 1,
+"explain": "الـ enclosure (أو common region) بيجمّع العناصر جوه منطقة خلفية واحدة. الـ similarity بالشكل أو اللون، والـ connectedness بالوصل الصريح.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-029",
@@ -848,18 +848,18 @@ const QUIZ_DATA = [
 {
 "id": "s1-037",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L4",
-"q": "A stacked bar and a grouped bar of the same data give different impressions of which channel grew. Which explanation is correct?",
+"q": "A question asks how order values are distributed across all orders. Which chart answers it?",
 "options": [
-"The stacked version shows totals while interior segments float, so segment growth is harder to read",
-"The grouped version hides the totals by design",
-"The stacked version recomputes the values",
-"The two charts cannot use the same data"
+"A line chart of order value over date",
+"A histogram of order values",
+"A pie chart of the top five orders",
+"A dual-axis chart of orders and revenue"
 ],
-"answer": 0,
-"explain": "الـ stacked بيقارن الإجمالي بسهولة، لكن الأجزاء الداخلية مش على baseline مشترك. الـ grouped بيقارن الأجزاء على حساب سهولة مقارنة الإجمالي.",
-"source": "new (ChatGPT house style)"
+"answer": 1,
+"explain": "توزيع متغير كمي بيتعرض بالـ histogram. الخط للاتجاه الزمني، والـ pie للتركيب مش للتوزيع.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-038",
@@ -976,34 +976,34 @@ const QUIZ_DATA = [
 {
 "id": "s1-045",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L5",
-"q": "Q1 = 40 and Q3 = 60. Values are 5, 45, 88 and 95. How many fall outside the 1.5 x IQR fences?",
+"q": "Which pair of summaries resists a few very large values?",
 "options": [
-"Two",
-"Three",
-"One",
-"Four"
+"Mean and standard deviation",
+"Median and interquartile range",
+"Maximum and range",
+"Sum and count"
 ],
-"answer": 0,
-"explain": "IQR = 20، فالأسوار 40 − 30 = 10 و60 + 30 = 90. اللي بره: 5 (تحت 10) و95 (فوق 90) = قيمتين، وبيتحققوا مش بيتحذفوا.",
-"source": "existing bank"
+"answer": 1,
+"explain": "الـ median والـ IQR مقاومين للقيم المتطرفة لأنهم بيقروا من ترتيب البيانات مش من مجموعها. الـ mean والـ SD بيتأثروا بالذيل.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-046",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L5",
-"q": "A variable has mean 120 and median 80. A colleague writes 'the typical value is 120'. Which correction is most defensible?",
+"q": "Why must a missing-value decision be written down?",
 "options": [
-"Nothing is wrong; the mean is always the typical value",
-"The median (80) describes the typical case better here, and the mean is pulled up by the right tail",
-"The mean should be replaced by the maximum",
-"The variable should be deleted because it is skewed"
+"Because the course requires a table of contents",
+"Because every correction, retention, transformation or exclusion changes what the numbers mean",
+"Because missing values are always errors",
+"Because the chart cannot be drawn otherwise"
 ],
 "answer": 1,
-"explain": "mean أكبر من median بكتير = right skew. القيمة النموذجية يوصفها الـ median، والـ mean بيتذكر مع توضيح إن الذيل ساحبه.",
-"source": "new (ChatGPT house style)"
+"explain": "أي قرار في الغياب (تصحيح، إبقاء، تحويل، استبعاد) بيغيّر معنى الأرقام، فلازم يتوثّق عشان النتيجة تبقى قابلة للمراجعة.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-047",
@@ -1104,34 +1104,34 @@ const QUIZ_DATA = [
 {
 "id": "s1-053",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L6",
-"q": "Two bars show 92 and 96. On a zero baseline the longer bar is 4.3% longer; on a baseline of 90 it is three times longer. How many times does the truncated chart inflate the visible difference?",
+"q": "A chart whose meaning survives when colour is lost relies on ____.",
 "options": [
-"About 2.9 times",
-"About 7 times",
-"About 4.3 times",
-"About 1.4 times"
+"A larger colour legend",
+"A redundant cue such as labels or line style",
+"A 3D effect",
+"Fewer data points"
 ],
-"answer": 0,
-"explain": "النسبة الظاهرة على الـ truncated = 3.0، والحقيقية = 1.043، فالتضخيم = 3.0 ÷ 1.043 ≈ 2.9 مرة.",
-"source": "existing bank"
+"answer": 1,
+"explain": "لو المعنى لسه مفهوم بعد ما اللون يضيع، فده لأن فيه قناة تانية شايلة المعلومة: لابل، شكل الماركر، أو نمط الخط.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-054",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L6",
-"q": "A diverging palette is centred on the average of the displayed values rather than on a meaningful reference. What is the problem?",
+"q": "Strong accent colour on a chart should be reserved for ____.",
 "options": [
-"It makes the palette qualitative",
-"The midpoint implies a meaningful reference, and a data-dependent centre shifts what reads as above or below",
-"Nothing; the average is always the right midpoint",
-"It changes the underlying values"
+"Every series so all look important",
+"Exceptions or the point of focus",
+"The background grid",
+"Axis tick labels"
 ],
 "answer": 1,
-"explain": "الـ diverging بيقول للقارئ: ده فوق المرجع وده تحته. لو الـ midpoint هو متوسط البيانات، فالمرجع نفسه بيتحرك مع البيانات ويضلل.",
-"source": "new (ChatGPT house style)"
+"explain": "لو كل حاجة ملوّنة بقوة، مفيش حاجة بتركز. الـ accent بيتحفظ للاستثناءات أو العنصر اللي عايز العين تروح له.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-055",
@@ -1248,50 +1248,50 @@ const QUIZ_DATA = [
 {
 "id": "s1-062",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L7",
-"q": "Segment means are: spend 850, 1,200 and 2,400 EGP; visits 12, 18 and 30; return rate 4.5, 6.0 and 9.0 percent. Before normalization, which variable decides the shape of every parallel-coordinates profile?",
+"q": "Small multiples compare subgroups fairly only when the panels share ____.",
 "options": [
-"All three equally, because each has three values",
-"Spend, because its range of 1,550 dwarfs the ranges of 18 and 4.5",
-"Visits, because it has the most observations",
-"Return rate, because it is a percentage"
+"A colour scale with as many hues as possible",
+"The same scale and axis ranges",
+"Different axis limits tuned per panel",
+"A 3D perspective"
 ],
 "answer": 1,
-"explain": "الخطوط بتترسم على محاور بوحداتها الخام، فالمتغير صاحب أكبر مدى (Spend بمدى 1,550) هو اللي بيحدد شكل البروفايل، والفرق في Visits وReturn بيختفي.",
-"source": "existing bank"
+"explain": "الألواح لازم تشترك في نفس المقياس والمحاور، وإلا الفروق بين الألواح تبان أكبر أو أصغر من الحقيقة.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-063",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L7",
-"q": "Visits, spend and orders correlate at 0.79 to 0.91. A composite index averages four standardized measures. What happens to the weight of that cluster when one of the three is dropped?",
+"q": "Dense overplotting in a scatter plot can falsely suggest that the data are ____.",
 "options": [
-"It rises from 66.7% to 75%",
-"It stays at 75% because the measures are correlated",
-"It falls from 75% to 66.7%",
-"It falls to 25%"
+"Uniformly spread",
+"Perfectly correlated",
+"Free of outliers",
+"Normally distributed"
 ],
-"answer": 2,
-"explain": "بأربع مقاييس: 3 من 4 = 75% للـ cluster. لو شيلنا واحد: 2 من 3 = 66.7%. يعني التكرار كان بيضاعف وزن نفس البُعد.",
-"source": "existing bank"
+"answer": 0,
+"explain": "لما النقط تتراكب، المناطق الفاضية والمناطق المزدحمة بتبان متساوية، فالرسم بيوحي بتوزيع منتظم مش موجود.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-064",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L7",
-"q": "Two components explain 83% of variance, but the loadings show component 1 is dominated by spend and orders, which correlate at 0.91. What is the defensible reading?",
+"q": "PCA rotates the coordinate system toward ____.",
 "options": [
-"The correlation of 0.91 can be ignored once PCA is applied",
-"The two components are independent dimensions of behaviour",
-"A general 'customer value' factor that explains everything",
-"Component 1 is essentially the spend/orders dimension, so report it as that rather than as a broad factor"
+"The directions with the most variance",
+"The variables with the fewest missing values",
+"The largest number of categories",
+"The most recent observations"
 ],
-"answer": 3,
-"explain": "الـ loadings هي اللي بتسمّي المكوّن. لو مسيطر عليه spend وorders المترابطين، فهو بُعد واحد مش عامل عام، والتسمية العامة overclaiming.",
-"source": "new (ChatGPT house style)"
+"answer": 0,
+"explain": "الـ PCA بيدور على الاتجاهات اللي فيها أكبر تباين ويحوّل المحاور عليها، عشان يلخص أكبر قدر من الاختلاف في أبعاد أقل.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-065",
@@ -1408,50 +1408,50 @@ const QUIZ_DATA = [
 {
 "id": "s1-072",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "A segment's revenue rises from 200,000 to 900,000. A slide says 'revenue grew by 350%'. What is the precise reading?",
+"q": "A date with no record is filled with zero so the line stays continuous. What does that do?",
 "options": [
-"Correct only if the base were the new level, 900,000",
-"Wrong: the growth is 4.5%, because the ratio is 900,000 to 200,000",
-"Wrong: the growth is 250%, because percentages must stay below 100",
-"Correct: the change is +700,000, which is 350% of the original level"
+"It invents a real drop to zero that never happened",
+"It makes the series more honest",
+"It has no effect on the chart",
+"It removes the need to check the gap"
 ],
-"answer": 3,
-"explain": "percent change = (900,000/200,000 − 1) × 100 = 350%، والزيادة 700,000 وهي فعلًا 350% من الـ base القديم. المشكلة مش في الحساب، بل إن الـ base صغير فلازم نعرض المستوى جنب النسبة.",
-"source": "existing bank"
+"answer": 0,
+"explain": "الغياب مش صفر. التعبية بصفر بتخترع هبوط حقيقي مش موجود، والصح إنك تتحقق من السبب وتسيب الفراغ ظاهر أو تعالجه بخطوة موثقة.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-073",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "Ten days of sales include two days with no record. The eight recorded days sum to 36,300. What does zero-filling do to the daily average?",
+"q": "Two series have very different levels and the task is to compare their growth. What is the defensible move?",
 "options": [
-"It lowers it from 4,537.5 to 3,630, about 20% too low",
-"It raises it from 3,630 to 4,537.5",
-"It makes it undefined, because division by zero",
-"It leaves it unchanged because the sum is the same"
+"Put them on a dual axis",
+"Index both to 100 at a common baseline date",
+"Plot them cumulatively",
+"Use a pie chart of the totals"
 ],
-"answer": 0,
-"explain": "الصح 36,300/8 = 4,537.5. لو حطينا صفر لليومين: 36,300/10 = 3,630، أي أقل بحوالي 20%، وده انهيار وهمي.",
-"source": "existing bank"
+"answer": 1,
+"explain": "الفهرسة عند 100 في تاريخ مشترك بتخلي المقارنة عن النمو مش عن المستوى، وده أصدق من محورين بمقاييس مختلفة.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-074",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "Revenue rises from 480,000 to 552,000 while orders fall from 4,000 to 3,600. What happened to average order value?",
+"q": "Seasonality is a pattern that repeats at ____.",
 "options": [
-"It stayed at 120 because revenue and orders moved in opposite directions",
-"It rose from 120 to about 153, roughly 28% higher",
-"It fell by 10%, following orders",
-"It rose by 15%, following revenue"
+"A known calendar or measurement frequency",
+"Any interval the analyst chooses",
+"The same rate as the trend",
+"Random intervals with no period"
 ],
-"answer": 1,
-"explain": "AOV = 480,000/4,000 = 120، وبعدين 552,000/3,600 = 153.3، أي +27.8%. الإيراد زاد 15% رغم نزول الأوردرز 10%، فالقيمة لكل أوردر هي اللي رفعت الرقم.",
-"source": "new (ChatGPT house style)"
+"answer": 0,
+"explain": "الـ seasonality مرتبطة بتردد تقويمي أو تردد قياس معروف (أسبوع، شهر، سنة). اللي بيتكرر بدون فترة ثابتة اسمه cycle.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-075",
@@ -1568,34 +1568,34 @@ const QUIZ_DATA = [
 {
 "id": "s1-082",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L9",
-"q": "A figure shows Web (revenue 4.5M, profit 1.17M) and Store (3.0M, 0.54M). A KPI card reports the overall margin. What happens when the reader toggles Store off the legend, then instead filters to Store?",
+"q": "Why must information the reader needs in order to understand a chart not live only on hover?",
 "options": [
-"Toggle: KPI becomes 26.0%; filter: KPI stays 22.8%",
-"Toggle: KPI stays 22.8%; filter: KPI becomes 18.0%",
-"Both leave the KPI at 22.8%",
-"Both change the KPI to 26.0%"
+"Because hover is slower than clicking",
+"Because touch and keyboard users lose it, and the base chart stays under-designed",
+"Because hover changes the data",
+"Because hover is only allowed on maps"
 ],
 "answer": 1,
-"explain": "الـ toggle بيخفي marks بتاعة Store بس، فالـ KPI بيفضل 22.8%. أما الفلتر على Store فبيشيل صفوف Web من الـ view، فالمتبقي هو Store بهامش 0.54/3.0 = 18.0%.",
-"source": "existing bank"
+"explain": "لو الفهم الأساسي معتمد على الـ hover، فمستخدم التاتش أو الكيبورد بيخسر المعلومة، والرسم نفسه يبقى ناقص. الـ hover للتفاصيل الإضافية.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-083",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L9",
-"q": "A filter reduces a view from 500 rows to 120. Which statement is correct?",
+"q": "Interaction is a feedback loop: the user changes focus, detail, or ____.",
 "options": [
-"The underlying data are permanently reduced to 120 rows",
-"Only the colours change, so the summaries stay the same",
-"Every summary recomputes on the 120 rows, while the underlying data are unchanged",
-"The filter behaves exactly like a legend toggle"
+"The raw data files",
+"The visible subset",
+"The database schema",
+"The colour palette definition"
 ],
-"answer": 2,
-"explain": "الفلتر بيغيّر الـ subset اللي الـ view بتحسب عليه، فالـ counts والمتوسطات بتتغير. البيانات نفسها ما اتغيرتش، وده الفرق عن الـ toggle.",
-"source": "new (ChatGPT house style)"
+"answer": 1,
+"explain": "التفاعل حلقة: المستخدم بيغيّر التركيز أو مستوى التفاصيل أو الـ subset الظاهر، والنظام بيرد على طول بشكل واضح.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-084",
@@ -1712,34 +1712,34 @@ const QUIZ_DATA = [
 {
 "id": "s1-091",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L10",
-"q": "Country A: revenue 9M, 300k orders. B: 6M, 50k orders. C: 3M, 120k orders. How do the rankings differ between raw revenue and revenue per order?",
+"q": "Each dot on a dot-density map represents ____.",
 "options": [
-"Raw: A, B, C; per order: A, B, C",
-"Raw: B, A, C; per order: A, B, C",
-"Raw: A, B, C; per order: B, A, C",
-"Raw: A, C, B; per order: B, C, A"
+"One exact customer address",
+"A fixed number of events or people distributed inside a region",
+"One polygon boundary",
+"One percentage point of change"
 ],
-"answer": 2,
-"explain": "الإجمالي: 9 > 6 > 3 يعني A ثم B ثم C. لكل order: B 120، A 30، C 25، فالترتيب بيتقلب بين B وA.",
-"source": "existing bank"
+"answer": 1,
+"explain": "النقطة في dot-density بتمثل عدد ثابت من الأحداث أو الأشخاص جوه المنطقة، وبتتوزع عشوائيًا، فمينفعش تتقري كعنوان دقيق.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-092",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L10",
-"q": "A dot-density map of customers and a choropleth of customer counts by region give different impressions of where customers concentrate. Why?",
+"q": "A view is needed when the data have parent-child structure. Which family fits?",
 "options": [
-"Dot density cannot show counts",
-"One of the two must have a data error",
-"The choropleth uses a projection and the dot map does not",
-"They answer different questions: dots show concentration per area, the choropleth shows totals per polygon"
+"Projection maps",
+"Hierarchy views such as treemaps, tree tables and node-link trees",
+"Dual-axis time charts",
+"Histograms"
 ],
-"answer": 3,
-"explain": "الـ dot density بتوضح التركيز داخل المساحة، والـ choropleth بتلوّن إجمالي كل منطقة. الاتنين صح لسؤالين مختلفين، والوحدة والـ denominator هما اللي بيغيّروا الانطباع.",
-"source": "new (ChatGPT house style)"
+"answer": 1,
+"explain": "البيانات الهرمية ليها أب وابن، فمحتاجة treemap أو tree table أو node-link، وكل واحدة بتناسب مهمة مختلفة.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s1-093",
@@ -1856,18 +1856,18 @@ const QUIZ_DATA = [
 {
 "id": "s1-100",
 "type": "mcq",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L11",
-"q": "Region A has revenue 30.0M and profit 4.80M; Region B has revenue 10.0M and profit 3.00M. Which statement about the company margin is correct?",
+"q": "A single KPI number needs context, meaning ____.",
 "options": [
-"23.0%, and the ratio of sums overstates it by 3.5 points",
-"19.5%, and the simple average overstates it by 7.0 points",
-"21.25%, and the two methods agree",
-"19.5%, and the simple average of the two margins overstates it by 3.5 points"
+"A larger font",
+"A comparison, a target, a rate or a period",
+"A 3D effect",
+"A second identical card"
 ],
-"answer": 3,
-"explain": "Margins: A 16%، B 30%. الشركة = (4.80+3.00)/(30+10) = 7.8/40 = 19.5%. المتوسط البسيط = 23%، فبيضخّم 3.5 نقطة، لأن B الصغيرة واخدة نفس وزن A الكبيرة.",
-"source": "existing bank"
+"answer": 1,
+"explain": "رقم لوحده مش بيقول إذا كان كويس ولا وحش. الـ KPI محتاج مقارنة أو هدف أو معدل أو فترة عشان يبقى ليه معنى.",
+"source": "new (medium replacement)"
 },
 {
 "id": "q3-001",
@@ -12344,35 +12344,36 @@ const QUIZ_DATA = [
 {
 "id": "s2-013",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L6",
-"q": "On bars a zero baseline preserves length comparison, but on lines a nonzero baseline may be defensible when the task is change within a ____ range.",
-"answer": "narrow",
+"q": "Low-contrast labels can disappear even when the chart is otherwise correct, so contrast is ____.",
+"answer": "functional, not decoration",
 "accept": [
-"narrow",
-"small",
-"tight"
+"functional, not decoration",
+"functional",
+"functional not decoration",
+"a functional requirement",
+"functional rather than decorative"
 ],
-"explain": "الـ line هدفها التغيير، فتكبير نطاق ضيق ممكن يكون مشروع لو مكتوب وواضح. أما الـ bars فالطول فيها هو التشفير، فلازم يبدأ من صفر.",
-"source": "existing"
+"explain": "الكونتراست مش لمسة جمالية: هو شرط للقراءة. لابل منخفض التباين بيختفي حتى لو الرسم كله صح.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-014",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L6",
-"q": "With twelve series on one chart, direct labelling every line fails because the labels ____; the defensible fix is a legend plus highlighting a few series.",
-"answer": "collide and clutter the plot area",
+"q": "Typography carries hierarchy, so a subtitle should be ____ than the title.",
+"answer": "smaller and lighter",
 "accept": [
-"collide and clutter the plot area",
-"collide",
-"overlap and clutter",
-"clutter the plot",
-"overlap",
-"collide and clutter"
+"smaller and lighter",
+"smaller",
+"lighter",
+"less prominent",
+"smaller and lighter than the title"
 ],
-"explain": "الـ direct labels ممتازة لما السلاسل قليلة. مع اتناشر سلسلة اللابلات بتتراكب وتزحم الرسم، فالأفضل legend مع إبراز كام سلسلة.",
-"source": "new"
+"explain": "حجم ووزن الخط بيعكسوا أولوية المعلومة: العنوان أكبر وأثقل، والـ subtitle أصغر وأخف، والمحاور أصغر كمان.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-015",
@@ -12653,51 +12654,52 @@ const QUIZ_DATA = [
 {
 "id": "s2-028",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L7",
-"q": "A third variable goes to hue only when it answers a real question, and a fourth goes to size only if ____ magnitude is enough.",
-"answer": "approximate",
+"q": "Small multiples should use common scales unless ____.",
+"answer": "there is a strong reason not to",
 "accept": [
-"approximate",
-"approximation",
-"rough"
+"there is a strong reason not to",
+"a strong reason exists",
+"there is a good reason",
+"the analyst prefers otherwise"
 ],
-"explain": "الـ size/area بيتقري تقريبيًا، فمينفعش نحمل عليه حاجة محتاجة ترتيب دقيق.",
-"source": "existing"
+"explain": "المقياس المشترك هو الأصل لأنه بيخلي المقارنة بين الألواح صحيحة. تغييره يحتاج سبب قوي ومعلن.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-029",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L7",
-"q": "PCA is linear, so it can miss structure that a non-linear ____ such as UMAP would capture.",
-"answer": "embedding",
+"q": "PCA orders its components by ____.",
+"answer": "the variance they explain",
 "accept": [
-"embedding",
-"projection",
-"manifold"
+"the variance they explain",
+"variance",
+"how much variance they explain",
+"explained variance",
+"their variance"
 ],
-"explain": "الـ PCA بيدوّر اتجاهات تباين خطية. العلاقات غير الخطية ممكن تحتاج embedding غير خطي، مع الحذر في تفسير المسافات.",
-"source": "existing"
+"explain": "الـ PCA بيرتب الاتجاهات حسب التباين: المكوّن الأول بيشرح أكبر تباين، والتاني اللي بعده، وهكذا.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-030",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L7",
-"q": "At tens of thousands of points, alpha transparency stops recovering structure, so the defensible next step is to ____.",
-"answer": "aggregate into bins or hexbins",
+"q": "Correlation is not causation, so a strong pattern is evidence of ____.",
+"answer": "association, not mechanism",
 "accept": [
-"aggregate into bins or hexbins",
-"aggregate",
-"bin the data",
-"use hexbin",
-"aggregate into bins",
-"binning",
-"aggregate the points"
+"association, not mechanism",
+"association",
+"an association",
+"association only",
+"correlation"
 ],
-"explain": "الـ alpha بتحل التزاحم لحد معين. بعد كده لازم تجميع: bins أو hexbin بيوريك الكثافة من غير ما ترسم كل نقطة.",
-"source": "new"
+"explain": "النمط القوي دليل على ارتباط، مش على آلية سببية. السببية محتاجة تصميم وأدلة إضافية.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-031",
@@ -12855,53 +12857,53 @@ const QUIZ_DATA = [
 {
 "id": "s2-034",
 "type": "match",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L7",
-"q": "Match each PCA judgement to the reasoning that supports it.",
+"q": "Match each visual channel to the variable role it suits.",
 "left": [
 {
 "id": "a",
-"text": "Two components explain 83% of the variance"
+"text": "Position on a common scale"
 },
 {
 "id": "b",
-"text": "The first component alone explains 60%"
+"text": "Hue"
 },
 {
 "id": "c",
-"text": "17% of the variance is left in the dropped components"
+"text": "Marker size"
 },
 {
 "id": "d",
-"text": "Loadings have not been inspected"
+"text": "Faceting"
 }
 ],
 "right": [
 {
 "id": "1",
-"text": "The variables behind the separation cannot be named yet"
+"text": "A categorical subgroup to separate"
 },
 {
 "id": "2",
-"text": "Enough to describe the main structure, not to explain everything"
+"text": "A secondary magnitude read only approximately"
 },
 {
 "id": "3",
-"text": "Residual structure may still matter for the question"
+"text": "A few subgroups compared side by side"
 },
 {
 "id": "4",
-"text": "One dominant direction of variation"
+"text": "The primary quantitative measure"
 }
 ],
 "pairs": {
-"a": "2",
-"b": "4",
-"c": "3",
-"d": "1"
+"a": "4",
+"b": "1",
+"c": "2",
+"d": "3"
 },
-"explain": "83% كفاية لوصف البنية الأساسية، 60% لمكوّن واحد معناها اتجاه مهيمن، 17% المتبقية ممكن تهم للسؤال، ومن غير الـ loadings مفيش تسمية للمتغيرات.",
-"source": "existing"
+"explain": "القناة الأقوى للقياس الأساسي هي الـ position، والـ hue للفئات، والـ size لمقدار ثانوي تقريبي، والـ faceting لمقارنة كام مجموعة جنب بعض.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-035",
@@ -13078,51 +13080,53 @@ const QUIZ_DATA = [
 {
 "id": "s2-046",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "A cumulative curve can only stay flat or rise, so it hides a recent ____ in the monthly series.",
-"answer": "slowdown",
+"q": "A rolling mean summarizes ____ observations.",
+"answer": "neighbouring",
 "accept": [
-"slowdown",
-"decline",
-"drop",
-"fall"
+"neighbouring",
+"neighboring",
+"adjacent",
+"nearby",
+"neighbouring observations"
 ],
-"explain": "القيم القديمة بتفضل محفوظة في التراكمي، فنزول شهر واحد مش بيظهر كإنخفاض في المنحنى.",
-"source": "existing"
+"explain": "الـ rolling mean بيحسب متوسط المشاهدات المجاورة في نافذة. عرض النافذة نفسه بيعبّر عن المقياس الزمني اللي مهتم بيه.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-047",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "Resampling to a coarser frequency can hide short events, so the aggregation rule must match the ____ of the measure.",
-"answer": "meaning",
+"q": "A true datetime axis is needed when ____ matters.",
+"answer": "the spacing between dates",
 "accept": [
-"meaning",
-"semantics",
-"nature"
+"the spacing between dates",
+"spacing",
+"the distance between dates",
+"gaps in time",
+"time spacing"
 ],
-"explain": "Revenue بتتجمع بالجمع، لكن النسب والمعدلات لأ. قاعدة التجميع لازم تطابق معنى المقياس نفسه.",
-"source": "existing"
+"explain": "لو المسافة بين التواريخ جزء من المعنى، لازم محور زمني حقيقي. لو الفئات مش زمنية بترتيبها، المحور الفئوي كفاية.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-048",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "Reporting the mean of daily revenue as 'monthly revenue' is wrong because the mean is ____.",
-"answer": "an average daily level, not a monthly total",
+"q": "Too many lines on one time chart reduce ____.",
+"answer": "traceability and comparison",
 "accept": [
-"an average daily level, not a monthly total",
-"a daily average",
-"an average per day",
-"a daily mean",
-"an average daily level",
-"the average per day"
+"traceability and comparison",
+"traceability",
+"comparison",
+"readability",
+"traceability, comparison and readability"
 ],
-"explain": "متوسط الإيراد اليومي هو مستوى يومي، مش إجمالي الشهر. الإجمالي يحتاج sum، والمتوسط يحتاج توضيح إنه per day.",
-"source": "new"
+"explain": "كل خط زيادة بيصعّب تتبع السلسلة ومقارنتها. الحل: small multiples أو إبراز كام سلسلة بدل عشرين خط.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-049",
@@ -13280,53 +13284,53 @@ const QUIZ_DATA = [
 {
 "id": "s2-052",
 "type": "match",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "Match each honesty problem in a time chart to its fix.",
+"q": "Match each time-series problem to the defensible fix.",
 "left": [
 {
 "id": "a",
-"text": "Start date chosen to exaggerate a trend"
+"text": "A date with no record"
 },
 {
 "id": "b",
-"text": "A gap joined by a continuous line"
+"text": "Two series with very different levels"
 },
 {
 "id": "c",
-"text": "Smoothed line presented as the data"
+"text": "Too many lines in one chart"
 },
 {
 "id": "d",
-"text": "Two unrelated series made to look aligned"
+"text": "A rate built on a tiny denominator"
 }
 ],
 "right": [
 {
 "id": "1",
-"text": "Show the raw series alongside the smoother"
+"text": "Index both series to a common baseline"
 },
 {
 "id": "2",
-"text": "Show a longer, justified window"
+"text": "Show the level alongside the rate, or aggregate"
 },
 {
 "id": "3",
-"text": "Remove the dual axis, index the series or use small multiples"
+"text": "Investigate the gap; do not zero-fill"
 },
 {
 "id": "4",
-"text": "Break the line or show points with an annotation"
+"text": "Small multiples or highlight a few series"
 }
 ],
 "pairs": {
-"a": "2",
-"b": "4",
-"c": "1",
-"d": "3"
+"a": "3",
+"b": "1",
+"c": "4",
+"d": "2"
 },
-"explain": "الأمانة الزمنية: نافذة أطول ومبررة، فصل الخط عند الفجوة، عرض الخام مع الـ smoother، وتجنب المحورين المتلاعب بهم.",
-"source": "existing"
+"explain": "كل مشكلة ليها حل: الغياب بيتفحص مش بيتعبى بصفر، اختلاف المستوى بيتحل بالفهرسة، الزحمة بالـ small multiples، والمقام الصغير بعرض المستوى.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-053",
@@ -13509,34 +13513,36 @@ const QUIZ_DATA = [
 {
 "id": "s2-064",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L9",
-"q": "Animation is risky for exact comparison because viewers must remember previous ____.",
-"answer": "frames",
+"q": "Selection must remain visually distinct until ____.",
+"answer": "the action is cleared",
 "accept": [
-"frames",
-"states",
-"steps"
+"the action is cleared",
+"it is cleared",
+"the user clears it",
+"the selection is cleared",
+"the action ends"
 ],
-"explain": "المقارنة بين حالات منفصلة بتعتمد على الذاكرة العاملة. لما الدقة مطلوبة، الـ small multiples أو side-by-side أأمن.",
-"source": "existing"
+"explain": "التحديد مقدمة لفعل تاني (مقارنة، فحص، حساب subset). طول ما الحالة مش باينة، المستخدم مش عارف هو محدّد إيه.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-065",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L9",
-"q": "A filter and a highlight look similar but differ: a filter removes records from the view, while a highlight ____.",
-"answer": "keeps them and changes their appearance",
+"q": "Zoom can destroy context, so the chart needs ____.",
+"answer": "orientation cues and a reset path",
 "accept": [
-"keeps them and changes their appearance",
-"keeps the records and changes appearance",
-"keeps them visible",
-"changes appearance only",
-"keeps the records visible"
+"orientation cues and a reset path",
+"orientation",
+"a reset control",
+"axes and a reset",
+"orientation cues and reset"
 ],
-"explain": "الفلتر بيشيل صفوف فالمجاميع بتتحسب على subset جديد. الهايلايت بيسيب كل الصفوف وبيغيّر شكل جزء منها بس، فالأرقام ثابتة.",
-"source": "new"
+"explain": "الزوم بيوسّع جزء وبيضيّع الباقي. المحاور والقيم الظاهرة والـ mini-overview وزر الإرجاع بيرجعوا السياق للمستخدم.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-066",
@@ -13643,53 +13649,53 @@ const QUIZ_DATA = [
 {
 "id": "s2-068",
 "type": "match",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L9",
-"q": "Match each source of interaction cost to the fix.",
+"q": "Match each Plotly concept to what it holds.",
 "left": [
 {
 "id": "a",
-"text": "Three clicks needed to compare two groups"
+"text": "Figure"
 },
 {
 "id": "b",
-"text": "Unlabelled icons for core controls"
+"text": "Trace"
 },
 {
 "id": "c",
-"text": "No visible sign of the active filter"
+"text": "Layout"
 },
 {
 "id": "d",
-"text": "Slow redraw after every selection"
+"text": "Update menu"
 }
 ],
 "right": [
 {
 "id": "1",
-"text": "Aggregate earlier and remove unused views"
+"text": "Axes, titles, legend and other frame settings"
 },
 {
 "id": "2",
-"text": "One preconfigured control with a visible state"
+"text": "Buttons that restyle the figure on demand"
 },
 {
 "id": "3",
-"text": "Show the current filter state and a reset path"
+"text": "One series and its marks"
 },
 {
 "id": "4",
-"text": "Label the controls and use conventional placement"
+"text": "The whole object: traces plus layout"
 }
 ],
 "pairs": {
-"a": "2",
-"b": "4",
-"c": "3",
-"d": "1"
+"a": "4",
+"b": "3",
+"c": "1",
+"d": "2"
 },
-"explain": "تكلفة التفاعل بتقل بتقليل الخطوات، تسمية الكنترولات، إظهار الحالة، وتحسين الأداء.",
-"source": "existing"
+"explain": "الـ figure هو الكل، والـ trace سلسلة واحدة، والـ layout الإطار (محاور وعناوين)، والـ update menu أزرار بتغيّر الشكل عند الطلب.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-069",
@@ -13855,48 +13861,52 @@ const QUIZ_DATA = [
 {
 "id": "s2-079",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L10",
-"q": "Dot-density maps usually place dots randomly inside polygons, so they show concentration rather than exact ____.",
-"answer": "locations",
+"q": "Point position is the primary spatial encoding, and symbol size is ____.",
+"answer": "useful but approximate",
 "accept": [
-"locations",
-"positions",
-"points"
+"useful but approximate",
+"approximate",
+"approximate but useful",
+"useful but imprecise",
+"approximate only"
 ],
-"explain": "النقطة مش عنوان حقيقي؛ النقط بتتوزع لتمثيل عدد ثابت من الأحداث داخل المنطقة.",
-"source": "existing"
+"explain": "الموقع بيقول المكان بدقة، لكن الحجم (المساحة) بيتقري تقريبيًا، والتراكب بيزيد المشكلة.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-080",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L10",
-"q": "For a global choropleth of per-capita values, an equal-____ projection is the defensible choice.",
-"answer": "area",
+"q": "No world projection preserves ____ everywhere.",
+"answer": "area, direction, distance and shape",
 "accept": [
-"area",
-"area-preserving"
+"area, direction, distance and shape",
+"all properties",
+"area direction distance and shape",
+"every property at once"
 ],
-"explain": "لما اللون يمثل كثافة أو نسبة للفرد، لازم مساحة كل بلد تبقى عادلة، وإلا الحكم البصري على «الحجم» يبقى مضلل.",
-"source": "existing"
+"explain": "كل إسقاط بيتنازل عن حاجة: مساحة، اتجاه، مسافة، أو شكل محلي. اختيار الإسقاط قرار تصميمي حسب المهمة.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-081",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L10",
-"q": "A business hierarchy has a root followed by three levels, and every node has exactly three children, so the number of leaves is ____.",
-"answer": "27",
+"q": "In a hierarchy, a leaf is ____.",
+"answer": "an item with no children",
 "accept": [
-"27",
-"twenty-seven",
-"3^3",
-"3 to the power 3",
-"27 leaves"
+"an item with no children",
+"a node with no children",
+"a terminal node",
+"the last item in a branch",
+"an item at the bottom"
 ],
-"explain": "الـ branching factor = 3 والعمق 3 مستويات تحت الجذر، فعدد الأوراق = 3×3×3 = 27. الـ tree terminology في المحاضرة هو اللي بيحدد الحساب ده.",
-"source": "new"
+"explain": "الورقة (leaf) هي العنصر اللي مفيش تحته أبناء، والجذر فوق الكل، والعمق هو المسافة من الجذر.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-082",
@@ -14054,53 +14064,53 @@ const QUIZ_DATA = [
 {
 "id": "s2-085",
 "type": "match",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L10",
-"q": "Match each spatial unit to the pattern it produces.",
+"q": "Match each spatial data type to an example.",
 "left": [
 {
 "id": "a",
-"text": "District level"
+"text": "Point"
 },
 {
 "id": "b",
-"text": "Regional level"
+"text": "Line"
 },
 {
 "id": "c",
-"text": "Regular grid"
+"text": "Polygon"
 },
 {
 "id": "d",
-"text": "Country level"
+"text": "Polygon plus a joined statistic"
 }
 ],
 "right": [
 {
 "id": "1",
-"text": "Density independent of administrative borders"
+"text": "Delivery routes between warehouses"
 },
 {
 "id": "2",
-"text": "Local variation visible but noisier"
+"text": "A choropleth of revenue per person by district"
 },
 {
 "id": "3",
-"text": "Comparable across sources but hides within-country variation"
+"text": "Store locations as latitude and longitude"
 },
 {
 "id": "4",
-"text": "Local peaks smoothed away"
+"text": "Administrative district boundaries"
 }
 ],
 "pairs": {
-"a": "2",
-"b": "4",
-"c": "1",
-"d": "3"
+"a": "3",
+"b": "1",
+"c": "4",
+"d": "2"
 },
-"explain": "الوحدة المكانية بتغيّر النمط: district بيوضح المحلي بضوضاء، region بيملس القمم، grid مستقل عن الحدود، وcountry بيخفي التنوع الداخلي.",
-"source": "existing"
+"explain": "النقطة موقع، والخط مسار، والمضلع حدود منطقة، ولما نضيف إحصائية للمضلع بيبقى choropleth.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-086",
@@ -14245,49 +14255,51 @@ const QUIZ_DATA = [
 {
 "id": "s2-095",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L11",
-"q": "Because a rate must be recomputed at the displayed level, company margin is SUM(Profit) divided by SUM(Revenue), not the ____ of the row margins.",
-"answer": "average",
+"q": "A KPI summarizes but does not ____.",
+"answer": "explain",
 "accept": [
-"average",
-"mean",
-"simple average"
+"explain",
+"explanation",
+"give the reason",
+"explain why"
 ],
-"explain": "المتوسط البسيط بيدي كل صف نفس الوزن، فالمنطقة الصغيرة تاخد وزن الكبيرة. الـ ratio of sums هو الصح.",
-"source": "existing"
+"explain": "الكارت بيلخص الحالة الحالية بس. الشرح بيجي من الرسم الزمني والمقارنات اللي تحته.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-096",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L11",
-"q": "Mixing two grains in one view repeats region totals across rows, so the sums ____ count.",
-"answer": "double",
+"q": "The primary view should take the largest area because ____.",
+"answer": "visual hierarchy should point the eye at the key evidence",
 "accept": [
-"double",
-"over",
-"double-count"
+"visual hierarchy should point the eye at the key evidence",
+"it is the biggest number",
+"readers prefer large charts",
+"it loads first"
 ],
-"explain": "خلط الـ grain بيخلي إجمالي المنطقة يتكرر مع كل صف، فالـ sum بيتضاعف والـ rates بتطلع غلط.",
-"source": "existing"
+"explain": "التخطيط بيمشي بالهرمية: الأساسي أكبر وأوضح، الثانوي بيشرح، والتالت (فلاتر وتعريفات) هادي.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-097",
 "type": "complete",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L11",
-"q": "Narrative visualization balances author-driven flow with reader-driven exploration, so an executive briefing leans ____.",
-"answer": "author-driven",
+"q": "A dashboard with many unrelated metrics usually means the ____ is unclear.",
+"answer": "purpose",
 "accept": [
-"author-driven",
-"toward author-driven",
-"author driven",
-"author-led",
-"the author-driven side"
+"purpose",
+"goal",
+"objective",
+"question",
+"dashboard purpose"
 ],
-"explain": "البريفنج التنفيذي محتاج تتابع محكوم من الكاتب: سياق، نمط، تفسير، قرار. الاستكشاف الحر بيسيب القارئ يبني القصة بنفسه.",
-"source": "new"
+"explain": "لو مقدرتش تقول الغرض في جملة واحدة، المقاييس بتتكاثر من غير محور، والداشبورد بيبقى كولاج.",
+"source": "new (medium replacement)"
 },
 {
 "id": "s2-098",
@@ -14566,8 +14578,10 @@ var STORAGE_OK = (function(){
 /* ---------------- state ---------------- */
 /* bump DATA_V and list the section whose items changed when a data swap lands,
    so saved answers never re-attach to different questions */
-var DATA_V = 2;
+var DATA_V = 3;
 var CHANGED_IN = { 2: 2 };
+/* ids whose stem changed in the 60/40 rebalance: only these lose a saved answer */
+var CHANGED_IDS = ["s1-008", "s1-017", "s1-027", "s1-028", "s1-037", "s1-045", "s1-046", "s1-053", "s1-054", "s1-062", "s1-063", "s1-064", "s1-072", "s1-073", "s1-074", "s1-082", "s1-083", "s1-091", "s1-092", "s1-100", "s2-013", "s2-014", "s2-028", "s2-029", "s2-030", "s2-034", "s2-046", "s2-047", "s2-048", "s2-052", "s2-064", "s2-065", "s2-068", "s2-079", "s2-080", "s2-081", "s2-085", "s2-095", "s2-096", "s2-097"];
 var MIGRATED = false;
 function loadState(){
   try {
@@ -14581,6 +14595,16 @@ function loadState(){
           MIGRATED = true;
         }
       });
+      if (pv < 3) {
+        CHANGED_IDS.forEach(function(id){
+          delete p.answers[id];
+          delete p.order[id];
+          delete p.order['m:' + id];
+        });
+        delete p.pos[1];
+        delete p.pos[2];
+        MIGRATED = true;
+      }
       return {
         v: 1,
         answers: p.answers,
@@ -14893,7 +14917,10 @@ function secView(sec){
     for (k = 0; k < n; k++) order.push(k);
   }
   var df = S.diff[sec.n] || 'all';
-  if (df !== 'all') order = order.filter(function(j){ return sec.items[j].difficulty === df; });
+  if (df !== 'all') {
+    var pool = order.filter(function(j){ return sec.items[j].difficulty === df; });
+    if (pool.length) order = pool;
+  }
   var f = S.filter[sec.n] || 'all';
   if (f === 'wrong') order = order.filter(function(j){ var st = stateOf(sec.items[j]); return st === 'bad' || st === 'part'; });
   else if (f === 'left') order = order.filter(function(j){ return !touchedOf(sec.items[j]); });
@@ -14990,7 +15017,14 @@ function sideHTML(sec){
       '<span>' + esc(s.title) + '</span><small>' + st.total + '</small></button>';
   }).join('');
   var diff = sec ? (S.diff[sec.n] || 'all') : 'all';
-  var chips = [['all', 'الكل'], ['medium', 'متوسط'], ['hard', 'صعب'], ['very_hard', 'صعب جدًا']].map(function(c){
+  var dcount = { medium: 0, hard: 0, very_hard: 0 };
+  if (sec) sec.items.forEach(function(q){ if (dcount[q.difficulty] != null) dcount[q.difficulty]++; });
+  if (diff !== 'all' && !dcount[diff]) diff = 'all';
+  var tiers = [['all', 'الكل']];
+  [['medium', 'متوسط'], ['hard', 'صعب'], ['very_hard', 'صعب جدًا']].forEach(function(c){
+    if (!sec || dcount[c[0]] > 0) tiers.push(c);
+  });
+  var chips = tiers.map(function(c){
     return '<button class="chip' + (diff === c[0] ? ' active' : '') + '" data-act="diff" data-v="' + c[0] + '">' + c[1] + '</button>';
   }).join('');
   var mode = sec ? (S.filter[sec.n] || 'all') : 'all';
