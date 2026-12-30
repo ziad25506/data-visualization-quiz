@@ -5992,52 +5992,48 @@ const QUIZ_DATA = [
 {
 "id": "q3-081",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L11",
-"q": "Three plans. Starter: 1,000 customers at 40 EGP per month with a 70% margin. Growth: 400 at 150 with 50%. Enterprise: 100 at 600 with 30%. Then 100 Growth customers downgrade to Starter.",
+"q": "A dashboard shows one KPI card: March revenue 480,000 EGP. February revenue was 400,000 EGP.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute each plan's MRR, profit and the company margin.",
-"marks": 3,
-"answer": "Starter 40,000 و 28,000؛ Growth 60,000 و 30,000؛ Enterprise 60,000 و 18,000؛ والشركة 47.5%.",
+"text": "State the context this card is missing.",
+"marks": 2,
+"answer": "محتاج مقارنة أو target أو rate أو فترة؛ رقم لوحده مش بيقول كويس ولا وحش.",
 "steps": [
-"Starter: 1,000 × 40 = 40,000، والـ profit 28,000",
-"Growth: 400 × 150 = 60,000، والـ profit 30,000",
-"Enterprise: 100 × 600 = 60,000، والـ profit 18,000؛ الإجمالي 160,000 و 76,000 → 47.5%"
+"KPI = summary, not explanation",
+"context = comparison / target / rate / period"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the simple average of the three plan margins and the gap.",
-"marks": 2,
-"answer": "50.0%، والفرق 2.5 pp.",
+"text": "Compute the percent change from February to March.",
+"marks": 3,
+"answer": "20.0%.",
 "steps": [
-"(70 + 50 + 30) ÷ 3 = 150 ÷ 3 = 50.0%",
-"الفرق = 50.0 − 47.5 = 2.5 pp",
-"الـ average بيدي Starter وزن 33.3% مع إنها 25% من الـ MRR"
+"(480,000 ÷ 400,000 − 1) × 100",
+"= (1.20 − 1) × 100 = 20.0%"
 ]
 },
 {
 "label": "(c)",
-"text": "Compute the company margin after the downgrade and the change in profit.",
+"text": "State whether the card alone shows whether 480,000 is good.",
 "marks": 2,
-"answer": "149,000 و 71,300 → 47.85%؛ والـ profit نزل 4,700.",
+"answer": "لأ؛ من غير مقارنة الرقم مبهم.",
 "steps": [
-"Starter: 1,100 × 40 = 44,000، والـ profit 30,800",
-"Growth: 300 × 150 = 45,000، والـ profit 22,500",
-"الإجمالي 149,000 و 71,300 → 47.85%، والـ profit 71,300 − 76,000 = −4,700"
+"single number بلا reference",
+"مينفعش نحكم improving/declining"
 ]
 },
 {
 "label": "(d)",
-"text": "State which KPI would have caught this and why the margin card alone looks fine.",
+"text": "State the one-sentence purpose of a KPI card.",
 "marks": 2,
-"answer": "الـ MRR والـ profit المطلق؛ الـ margin طلع من 47.5% لـ 47.85% فبيبان تحسن.",
+"answer": "يلخص الحالة الحالية؛ الشرح بيجي من الرسومات اللي تحته.",
 "steps": [
-"الـ margin زاد 0.35 pp بينما الـ profit نزل 4,700 EGP و الـ MRR نزل 11,000",
-"السبب: الـ customers نزلوا لمستوى أرخص، فالإيراد نزل أسرع من التكلفة",
-"الداشبورد محتاج MRR و ARPU و profit جنب الـ margin"
+"KPIs establish current state",
+"evidence charts explain"
 ]
 }
 ],
@@ -6046,52 +6042,46 @@ const QUIZ_DATA = [
 {
 "id": "q3-082",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L11",
-"q": "Two markets. Egypt: revenue 1,200,000 EGP and profit 180,000. UAE: revenue 400,000 AED and profit 80,000 AED. The rate is 13.50 EGP per AED.",
+"q": "An orders table has 2,000 orders and 5,000 order lines, with revenue 400,000 EGP recorded once per order.",
 "parts": [
 {
 "label": "(a)",
-"text": "Convert the UAE figures and compute the company margin in EGP.",
+"text": "Compute the average order value.",
 "marks": 3,
-"answer": "5,400,000 EGP و 1,080,000 EGP؛ والشركة 19.09%.",
+"answer": "200 EGP.",
 "steps": [
-"400,000 × 13.50 = 5,400,000 EGP",
-"80,000 × 13.50 = 1,080,000 EGP",
-"(180,000 + 1,080,000) ÷ (1,200,000 + 5,400,000) = 1,260,000 ÷ 6,600,000 = 19.09%"
+"400,000 ÷ 2,000 = 200"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the margin of each market in its own currency.",
+"text": "Compute revenue per order line.",
 "marks": 2,
-"answer": "Egypt 15.0%، UAE 20.0%.",
+"answer": "80 EGP.",
 "steps": [
-"180,000 ÷ 1,200,000 = 15.0%",
-"80,000 ÷ 400,000 = 20.0%",
-"الـ margins مش بتتأثر بالتحويل، لكن الأوزان بتتأثر"
+"400,000 ÷ 5,000 = 80"
 ]
 },
 {
 "label": "(c)",
-"text": "State what adding 1,200,000 and 400,000 gives, and why it is meaningless.",
+"text": "State which of the two is the AOV.",
 "marks": 2,
-"answer": "1,600,000، وهو مجموع بوحدتين مختلفتين (EGP + AED) ومفيش له معنى.",
+"answer": "200 EGP؛ لأن الـ revenue على مستوى الـ order.",
 "steps": [
-"الرقم 1,600,000 بيخلط EGP مع AED",
-"لو اعتبرته EGP، هتقلل UAE بـ 13.5 ضعف",
-"أي مقياس مركب لازم يكون بعملة واحدة وبـ rate موثقة"
+"AOV = revenue ÷ orders",
+"lines ≠ orders"
 ]
 },
 {
 "label": "(d)",
-"text": "Recompute the company margin if the rate moves to 15.00 EGP per AED, with no change in the business.",
+"text": "State what happens if revenue is summed after joining the lines.",
 "marks": 2,
-"answer": "7,200,000 و 1,380,000 → 19.17%.",
+"answer": "double counting؛ الـ revenue بيتكرر مع كل line.",
 "steps": [
-"400,000 × 15.00 = 6,000,000، و 80,000 × 15.00 = 1,200,000",
-"الإجمالي: 7,200,000 revenue و 1,380,000 profit",
-"1,380,000 ÷ 7,200,000 = 19.17%، أي +0.08 pp من تغير العملة فقط"
+"join one-to-many",
+"الـ order revenue بيتكرر 2.5 مرة في المتوسط"
 ]
 }
 ],
@@ -6100,52 +6090,47 @@ const QUIZ_DATA = [
 {
 "id": "q3-083",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L9",
-"q": "Eight products, revenue and profit in EGP thousand: P1 500 and 50; P2 400 and 60; P3 300 and 60; P4 200 and 50; P5 100 and 30; P6 500 and 25; P7 300 and 24; P8 200 and 30.",
+"q": "Three regions with a share-of-total KPI card. North 500,000 EGP, Delta 300,000, South 200,000.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the company margin.",
+"text": "Compute North's share of total revenue.",
 "marks": 3,
-"answer": "329 ÷ 2,500 = 13.16%.",
+"answer": "50%.",
 "steps": [
-"profit = 50 + 60 + 60 + 50 + 30 + 25 + 24 + 30 = 329",
-"revenue = 500 + 400 + 300 + 200 + 100 + 500 + 300 + 200 = 2,500",
-"329 ÷ 2,500 = 0.1316 = 13.16%"
+"total = 500,000 + 300,000 + 200,000 = 1,000,000",
+"500,000 ÷ 1,000,000 = 50%"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the margin of the top two products by margin, weighted.",
+"text": "State what the KPI reads after North is highlighted.",
 "marks": 2,
-"answer": "80 ÷ 300 = 26.67%.",
+"answer": "يفضل 50%؛ الـ highlight بيغيّر الشكل مش الصفوف.",
 "steps": [
-"أعلى 2 بالـ margin: P5 30.0% و P4 25.0%",
-"profit = 30 + 50 = 80، revenue = 100 + 200 = 300",
-"80 ÷ 300 = 0.26667 = 26.67%"
+"highlight = appearance only",
+"data unchanged"
 ]
 },
 {
 "label": "(c)",
-"text": "Compute the margin of the top two products by revenue.",
+"text": "State what the KPI reads after filtering to North.",
 "marks": 2,
-"answer": "75 ÷ 1,000 = 7.5%.",
+"answer": "100%؛ الصفوف التانية خرجت.",
 "steps": [
-"أعلى 2 بالـ revenue: P1 و P6 (500 لكل واحد)",
-"profit = 50 + 25 = 75، revenue = 1,000",
-"75 ÷ 1,000 = 7.5%"
+"filter removes rows",
+"500,000 ÷ 500,000 = 100%"
 ]
 },
 {
 "label": "(d)",
-"text": "Explain why the two selections give opposite pictures and what the card must state.",
+"text": "State the difference between the two in one line.",
 "marks": 2,
-"answer": "الاختيار بالـ margin بيجيب أعلى منتجين كفاءة (26.67%)، والاختيار بالـ revenue بيجيب أكبر منتجين حجمًا (7.5%)؛ فالكارت لازم يحدد متغير الترتيب.",
+"answer": "highlight بيحافظ على الـ subset، filter بيغيّره.",
 "steps": [
-"بالـ margin: 26.67% (أعلى 2 كفاءة) وبالـ revenue: 7.5% (أكبر 2 حجمًا)",
-"الاتنين subsets من نفس الـ 2,500، والشركة 13.16%",
-"بدون تحديد الترتيب، الرقم بيتقري كأنه أداء الشركة"
+"state vs subset"
 ]
 }
 ],
@@ -6154,52 +6139,46 @@ const QUIZ_DATA = [
 {
 "id": "q3-084",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L9",
-"q": "A subscription retailer has 4,000 customers on its books, 2,500 of them active, 10,000 orders and 1,500,000 EGP revenue. A card built on the customers-orders join reports 'average revenue per customer' as 150 EGP.",
+"q": "A scatter plot has 5,000 points and a tooltip that shows each order's price.",
 "parts": [
 {
 "label": "(a)",
-"text": "State the grain of the joined table and its row count.",
+"text": "State why the price must not be readable only on hover.",
 "marks": 3,
-"answer": "الـ join = صف لكل order، أي 10,000 صف.",
+"answer": "لأن الفهم الأساسي لازم يبقى في الرسم نفسه؛ hover تفاصيل إضافية.",
 "steps": [
-"customers grain = customer (4,000)",
-"orders grain = order (10,000)",
-"الـ join بياخد grain الـ order، فالـ customer بتتكرر بعدد orders"
+"essential vs optional information",
+"base chart must answer the question"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute revenue per customer for all customers and for active customers.",
+"text": "State what a touch or keyboard user gets from this chart.",
 "marks": 2,
-"answer": "375.00 لكل customer، و 600.00 لكل active customer.",
+"answer": "مش هيقدر يشوف الأسعار؛ hover مش متاح ليهم.",
 "steps": [
-"1,500,000 ÷ 4,000 = 375.00",
-"1,500,000 ÷ 2,500 = 600.00",
-"الفرق 225.00 EGP (37.5%)"
+"hover-only fails on touch",
+"keyboard access"
 ]
 },
 {
 "label": "(c)",
-"text": "State what the 150 EGP on the card actually measures.",
+"text": "State how long a selection highlight must stay visible.",
 "marks": 2,
-"answer": "متوسط revenue للـ order (AOV)، مش للعميل.",
+"answer": "لحد ما المستخدم يمسحها.",
 "steps": [
-"1,500,000 ÷ 10,000 = 150.00",
-"العميل بيعمل 10,000 ÷ 4,000 = 2.5 order",
-"150 × 2.5 = 375.00، فالفرق ×2.5"
+"selection state stays distinct until cleared"
 ]
 },
 {
 "label": "(d)",
-"text": "State the fix and the three figures the dashboard should show.",
+"text": "State one thing hover is good for.",
 "marks": 2,
-"answer": "استخدم SUM(revenue) ÷ COUNTD(customer_id)؛ واعرض 375.00 و 600.00 و AOV 150.00.",
+"answer": "تفاصيل على الطلب لمشاهدة واحدة (details on demand).",
 "steps": [
-"calculated field: SUM(revenue) / COUNTD(customer_id)",
-"بطاقتين للعميل: كل الحسابات 375.00، والنشِطة 600.00",
-"وبطاقة AOV 150.00 بعنوانها الصح"
+"hover = details on demand"
 ]
 }
 ],
@@ -6208,52 +6187,46 @@ const QUIZ_DATA = [
 {
 "id": "q3-085",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L11",
-"q": "Two channels with cart and checkout stages. A: 60,000 sessions, 6,000 carts, 1,200 orders. B: 20,000 sessions, 3,000 carts, 900 orders. A dashboard averages the two channels' overall conversion.",
+"q": "A checkout funnel: 60,000 sessions, 6,000 carts, 1,200 orders.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the cart rate, the checkout rate and the overall conversion of each channel.",
+"text": "Compute the cart-to-order conversion rate.",
 "marks": 3,
-"answer": "A: 10.0% و 20.0% و 2.0%؛ B: 15.0% و 30.0% و 4.5%.",
+"answer": "20%.",
 "steps": [
-"A: 6,000 ÷ 60,000 = 10.0%، و 1,200 ÷ 6,000 = 20.0% → 2.0%",
-"B: 3,000 ÷ 20,000 = 15.0%، و 900 ÷ 3,000 = 30.0% → 4.5%",
-"الـ overall = حاصل ضرب الـ stages"
+"1,200 ÷ 6,000 = 20%"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the company's cart rate, checkout rate and overall conversion.",
+"text": "Compute the session-to-order conversion rate.",
 "marks": 2,
-"answer": "11.25%، 23.33%، 2.625%.",
+"answer": "2%.",
 "steps": [
-"carts: 9,000 ÷ 80,000 = 11.25%",
-"checkout: 2,100 ÷ 9,000 = 23.33%",
-"overall: 2,100 ÷ 80,000 = 2.625%"
+"1,200 ÷ 60,000 = 2%"
 ]
 },
 {
 "label": "(c)",
-"text": "Show that the two company stage rates multiply to the company overall rate.",
+"text": "State why averaging the two stage rates is wrong.",
 "marks": 2,
-"answer": "11.25% × 23.33% = 2.625%.",
+"answer": "لأن كل rate له denominator مختلف؛ المتوسط بيطلع رقم مالوش معنى.",
 "steps": [
-"0.1125 × 0.23333 = 0.026250",
-"= 2.625%، ونفس الرقم من 2,100 ÷ 80,000",
-"الـ carts بتتشال من المقام والبسط"
+"different denominators",
+"weighted by volume"
 ]
 },
 {
 "label": "(d)",
-"text": "The dashboard shows the average of the two channels' rates (3.25%). Explain the gap and state the figure to show.",
+"text": "State which number belongs in the KPI card.",
 "marks": 2,
-"answer": "3.25% مقابل 2.625%؛ والصح 2.625%.",
+"answer": "2% (sessions → orders) لو الغرض قياس الأداء الكلي.",
 "steps": [
-"(2.0 + 4.5) ÷ 2 = 3.25%، وده بيدي B وزن 50% مع إنها 25% من الـ sessions",
-"الصح 2.625%",
-"الفارق 0.625 pp (24%)، وهو كفاية يغيّر أي قرار ميزانية"
+"KPI يطابق السؤال",
+"stage rates للتفصيل"
 ]
 }
 ],
@@ -6262,53 +6235,47 @@ const QUIZ_DATA = [
 {
 "id": "q3-086",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L9",
-"q": "Weekly revenue: week 1 - 70,000 EGP over 7 days; week 2 - 84,000 over 7 days; week 3 - 60,000 over 7 days; week 4 - 56,000 over 8 days. A card reports the average daily revenue as the average of the four weekly totals.",
+"q": "Weekly revenue: week 1 - 70,000 EGP over 7 days; week 2 - 84,000 over 7 days; week 3 - 60,000 over 5 trading days.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the total revenue and the true average daily revenue.",
+"text": "Compute the daily rate for each week.",
 "marks": 3,
-"answer": "270,000 EGP، و 9,310.34 EGP في اليوم.",
+"answer": "10,000؛ 12,000؛ 12,000 EGP/يوم.",
 "steps": [
-"total = 70,000 + 84,000 + 60,000 + 56,000 = 270,000",
-"days = 7 + 7 + 7 + 8 = 29",
-"270,000 ÷ 29 = 9,310.34"
+"70,000 ÷ 7 = 10,000",
+"84,000 ÷ 7 = 12,000",
+"60,000 ÷ 5 = 12,000"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the value the card shows and state what it measures.",
+"text": "State which week had the highest daily rate.",
 "marks": 2,
-"answer": "67,500، وهو متوسط الـ revenue الأسبوعي مش اليومي.",
+"answer": "week 2 و week 3 متساويين وأعلى من week 1.",
 "steps": [
-"(70,000 + 84,000 + 60,000 + 56,000) ÷ 4 = 270,000 ÷ 4 = 67,500",
-"الوحدة أسبوع، والكارت مكتوب عليه 'daily'",
-"الخطأ = 67,500 ÷ 9,310.34 = 7.25 ضعف"
+"12,000 = 12,000 > 10,000"
 ]
 },
 {
 "label": "(c)",
-"text": "Compute the average per day for each week.",
+"text": "State what dividing week 3 by 7 days would show.",
 "marks": 2,
-"answer": "10,000؛ 12,000؛ 8,571.43؛ 7,000.",
+"answer": "8,571 EGP/يوم؛ رقم أقل من الحقيقة لأن يومين مقفولين.",
 "steps": [
-"70,000 ÷ 7 = 10,000",
-"84,000 ÷ 7 = 12,000",
-"60,000 ÷ 7 = 8,571.43",
-"56,000 ÷ 8 = 7,000"
+"60,000 ÷ 7 = 8,571",
+"days ≠ rows"
 ]
 },
 {
 "label": "(d)",
-"text": "Explain why the eight-day week matters and state the rule.",
+"text": "State the rule for rates.",
 "marks": 2,
-"answer": "لأن قسمة 56,000 على 7 بدل 8 بتطلع 8,000 بدل 7,000؛ والقاعدة: المتوسط اليومي = SUM ÷ عدد الأيام الفعلي.",
+"answer": "المعدل بيتقسم على الزمن الفعلي المنقضي.",
 "steps": [
-"56,000 ÷ 7 = 8,000 (غلط) مقابل 56,000 ÷ 8 = 7,000 (صح)",
-"متوسط بسيط للأسابيع بيدي كل أسبوع وزن 25% رغم اختلاف طولها",
-"الحل: calculated field SUM(revenue) ÷ COUNTD(date)"
+"rate = value ÷ actual elapsed time"
 ]
 }
 ],
@@ -6317,52 +6284,45 @@ const QUIZ_DATA = [
 {
 "id": "q3-087",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L11",
-"q": "Two channels over two years. Last year: Online revenue 600,000 EGP at a 22% gross margin with a 3% commission; Retail 900,000 at 18% with no commission. This year: Online 900,000 at 22% with 3%; Retail 600,000 at 18%.",
+"q": "Two years of EGP figures. Last year: revenue 600,000 and profit 132,000. This year: revenue 800,000 and profit 200,000.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the net margin of each channel after commission.",
+"text": "Compute last year's margin.",
 "marks": 3,
-"answer": "Online 19.0%، Retail 18.0% (في السنتين).",
+"answer": "22.0%.",
 "steps": [
-"commission = 3% من الـ revenue، فالـ net margin = 22 − 3 = 19.0%",
-"Retail: 18 − 0 = 18.0%",
-"الاتنين ثابتين لأن الـ rates ما اتغيرتش"
+"132,000 ÷ 600,000 = 22.0%"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the company net margin in both years.",
+"text": "Compute this year's margin.",
 "marks": 2,
-"answer": "18.40% → 18.60%.",
+"answer": "25.0%.",
 "steps": [
-"last year: net profit = 600,000×19% + 900,000×18% = 114,000 + 162,000 = 276,000",
-"this year: 900,000×19% + 600,000×18% = 171,000 + 108,000 = 279,000",
-"276,000 ÷ 1,500,000 = 18.40%، و 279,000 ÷ 1,500,000 = 18.60%"
+"200,000 ÷ 800,000 = 25.0%"
 ]
 },
 {
 "label": "(c)",
-"text": "Compute the company gross margin in both years and the size of the commission paid.",
+"text": "State the change in percentage points.",
 "marks": 2,
-"answer": "19.6% → 20.4%؛ والـ commission 18,000 → 27,000 EGP.",
+"answer": "+3.0 نقطة مئوية.",
 "steps": [
-"last year: 132,000 + 162,000 = 294,000 → 19.6%، والـ commission 18,000",
-"this year: 198,000 + 108,000 = 306,000 → 20.4%، والـ commission 27,000",
-"الـ commission زادت 9,000 مع زيادة وزن Online"
+"25.0 − 22.0 = 3.0 points"
 ]
 },
 {
 "label": "(d)",
-"text": "Explain why the net margin moved much less than the gross margin.",
+"text": "State whether the average of the two margins is the company margin.",
 "marks": 2,
-"answer": "لأن الـ mix اتقل لصالح Online اللي بتدفع commission؛ الـ gross كسب 0.8 pp والـ commission خدت 0.6 pp.",
+"answer": "لأ؛ لازم SUM(Profit) ÷ SUM(Revenue).",
 "steps": [
-"الـ gross: 19.6% → 20.4% (+0.8 pp)",
-"الـ commission: 1.2% → 1.8% من الـ revenue (+0.6 pp)",
-"الصافي: 18.4% → 18.6% (+0.2 pp) بس"
+"ratio of sums",
+"مش average of ratios"
 ]
 }
 ],
@@ -6371,48 +6331,47 @@ const QUIZ_DATA = [
 {
 "id": "q3-088",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "A service has 20 orders per hour in 20 off-peak hours and 50 per hour in 4 peak hours. On the spring DST day one off-peak hour disappears.",
+"q": "A service handled 400 orders in 20 off-peak hours and 200 orders in 4 peak hours.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute a normal day's total and the DST day's total.",
+"text": "Compute orders per hour for each period.",
 "marks": 3,
-"answer": "يوم عادي = 20×20 + 4×50 = 400 + 200 = 600. يوم الـ DST = 20×19 + 4×50 = 380 + 200 = 580.",
+"answer": "20 في الساعة off-peak؛ 50 في الساعة peak.",
 "steps": [
-"20 ساعة عادية + 4 ذروة.",
-"19 ساعة في يوم الـ DST."
+"400 ÷ 20 = 20",
+"200 ÷ 4 = 50"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the percent drop and say whether it reflects demand.",
+"text": "State which period has the higher rate.",
 "marks": 2,
-"answer": "(580/600 − 1) × 100 = −3.3%. النزول سببه الساعة الناقصة، مش انخفاض الطلب.",
+"answer": "الـ peak.",
 "steps": [
-"−3.33%.",
-"سبب زمني."
+"50 > 20"
 ]
 },
 {
 "label": "(c)",
-"text": "How would you compare the DST day with a normal day fairly?",
+"text": "Compute the average orders per hour over the whole day.",
 "marks": 2,
-"answer": "نقارن الـ hourly rate في الساعات المماثلة، أو نستخدم orders/hour (600/24 = 25 مقابل 580/23 = 25.2). الـ hourly rate بيعزل أثر طول اليوم.",
+"answer": "25 في الساعة.",
 "steps": [
-"قارن المعدل/ساعة.",
-"25 مقابل 25.2."
+"total = 400 + 200 = 600",
+"600 ÷ 24 = 25"
 ]
 },
 {
 "label": "(d)",
-"text": "What label and note go on the chart?",
+"text": "State why averaging the two hourly rates is wrong.",
 "marks": 2,
-"answer": "«Orders per hour (local time)» مع ملاحظة «DST start: 23-hour day». ولو الرسم يومي، نستخدم UTC أو نعلّم اليوم.",
+"answer": "لأن الساعات مختلفة العدد؛ المتوسط البسيط بيدي 35 وهو غلط.",
 "steps": [
-"اذكر الـ timezone.",
-"علّم اليوم القصير."
+"simple average = (20 + 50) ÷ 2 = 35",
+"weighted average = 25"
 ]
 }
 ],
@@ -6421,48 +6380,47 @@ const QUIZ_DATA = [
 {
 "id": "q3-089",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "Three weeks of sales: Week 1 = 5 weekdays at 1,000 and 2 weekend days at 1,000; Week 2 = 5 weekdays at 1,100 and 2 weekend days at 750; Week 3 = 5 weekdays at 1,150 and 2 weekend days at 725.",
+"q": "Week 1 daily sales: Mon-Fri 1,000 EGP each, Sat-Sun 2,000 EGP each.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute each week's total.",
+"text": "Compute the weekday average.",
 "marks": 3,
-"answer": "W1 = 5×1,000 + 2×1,000 = 7,000. W2 = 5×1,100 + 2×750 = 5,500 + 1,500 = 7,000. W3 = 5×1,150 + 2×725 = 5,750 + 1,450 = 7,200.",
+"answer": "1,000 EGP.",
 "steps": [
-"5 أيام أسبوع + 2 ويكند.",
-"7000، 7000، 7200."
+"5 × 1,000 = 5,000",
+"5,000 ÷ 5 = 1,000"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the weekday mean and weekend mean for each week.",
+"text": "Compute the weekend average.",
 "marks": 2,
-"answer": "Weekdays: 1,000، 1,100، 1,150. Weekends: 1,000، 750، 725.",
+"answer": "2,000 EGP.",
 "steps": [
-"اقسم كل شريحة على عدد أيامها.",
-"الاتجاه معاكس."
+"2 × 2,000 = 4,000",
+"4,000 ÷ 2 = 2,000"
 ]
 },
 {
 "label": "(c)",
-"text": "What do the flat totals hide about the trend?",
+"text": "Compute the week total.",
 "marks": 2,
-"answer": "الإجماليات شبه ثابتة (7000، 7000، 7200)، لكن أيام الأسبوع بتزيد (1,000 → 1,150، +15%) والويكند بينخفض (1,000 → 725، −27.5%). الإجمالي بيخفي إن الاتنين بيتحركوا في اتجاهين.",
+"answer": "9,000 EGP.",
 "steps": [
-"الاتجاهان متعاكسان.",
-"الإجمالي بيجمّعهم."
+"5,000 + 4,000 = 9,000"
 ]
 },
 {
 "label": "(d)",
-"text": "Which chart shows this, and what is the conclusion?",
+"text": "State what a single weekly average of 1,286 hides.",
 "marks": 2,
-"answer": "small multiples أو خطين منفصلين: weekday mean وweekend mean. الاستنتاج: الطلب بيتحول من الويكند لأيام الأسبوع، وده مهم للتشغيل (staffing) مش للإجمالي.",
+"answer": "بيخفي الفرق بين أيام الأسبوع والويكند.",
 "steps": [
-"خطين منفصلين.",
-"الخلاصة تشغيلية."
+"9,000 ÷ 7 = 1,286",
+"weekday 1,000 vs weekend 2,000"
 ]
 }
 ],
@@ -6471,48 +6429,47 @@ const QUIZ_DATA = [
 {
 "id": "q3-090",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "A 3-day outage stopped order intake. Daily orders were 1,000 normally. During the outage the recorded values were 0, 0, 0, and on the first day after it the value was 2,500 as queued orders cleared.",
+"q": "A 30-day month had a 3-day outage. Normal days ran 1,000 orders; the outage days recorded nothing.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the 4-day total and compare it with what 4 normal days would produce.",
+"text": "Compute the month's average over 30 days with the zeros included.",
 "marks": 3,
-"answer": "الـ 4 أيام = 0 + 0 + 0 + 2,500 = 2,500. المتوقع في 4 أيام عادية = 4×1,000 = 4,000. الفرق = −1,500.",
+"answer": "900 orders/يوم.",
 "steps": [
-"3 أيام صفر + يوم catch-up.",
-"4000 المتوقع."
+"27 × 1,000 = 27,000",
+"27,000 ÷ 30 = 900"
 ]
 },
 {
 "label": "(b)",
-"text": "Does the catch-up day prove demand was unaffected?",
+"text": "Compute the average over the 27 normal days.",
 "marks": 2,
-"answer": "لأ. الـ 2,500 بتعوض جزء من 3,000 المفقودة (3 أيام × 1000)، وفاضل 1,500 ناقص. الطلبات المتأخرة اتسجلت، لكن الطلبات اللي اتلغت مش هتظهر.",
+"answer": "1,000 orders/يوم.",
 "steps": [
-"2500 < 3000.",
-"الفقد 1500."
+"27,000 ÷ 27 = 1,000"
 ]
 },
 {
 "label": "(c)",
-"text": "What happens to a 7-day rolling mean that includes the outage?",
+"text": "State which average is defensible for capacity planning.",
 "marks": 2,
-"answer": "الـ 7-day mean في الأسبوع اللي فيه الـ 3 أصفار = (3×0 + 4×1,000)/7 = 571.4 (بدل ~1,000). الأسبوع اللي بعده، مع يوم الـ catch-up = (2,500 + 6×1,000)/7 = 1,214.3. الشكل بيبان انهيار ثم انفجار، وده artefact تشغيلي مش تغير في الطلب.",
+"answer": "1,000؛ الـ 900 بيخلط التوقف بالطلب.",
 "steps": [
-"3 أصفار + 4 أيام عادية = 4,000/7.",
-"2,500 + 6 أيام = 8,500/7."
+"outage ≠ demand drop",
+"document the gap"
 ]
 },
 {
 "label": "(d)",
-"text": "How should this be presented and what must be excluded?",
+"text": "State the rule about zeros and missing records.",
 "marks": 2,
-"answer": "نعلّم الأيام الثلاثة كـ outage (shaded + annotation)، ونستبعدها من حساب الـ mean/rolling، ونعرض الأيام العادية بس. الـ caption يذكر عدد الأيام المتأثرة.",
+"answer": "الغياب مش صفر؛ لازم يتحقق ويتوثق قبل أي تعويض.",
 "steps": [
-"علّم واستبعد.",
-"اذكر الأيام."
+"gap ≠ zero",
+"investigate before filling"
 ]
 }
 ],
@@ -6521,48 +6478,45 @@ const QUIZ_DATA = [
 {
 "id": "q3-091",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "Revenue went from 400k to 500k; orders from 2,000 to 2,200. A designer sets the left axis to 380–520 and the right axis to 1950–2250 so both lines look equally steep.",
+"q": "Revenue 400,000 → 500,000 EGP; orders 2,000 → 2,200.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the percent change of both series and the index at the end.",
+"text": "Compute the percent change in revenue.",
 "marks": 3,
-"answer": "Revenue +25%، index 125. Orders +10%، index 110.",
+"answer": "+25.0%.",
 "steps": [
-"500/400 = 1.25.",
-"2200/2000 = 1.10."
+"(500,000 ÷ 400,000 − 1) × 100 = 25.0%"
 ]
 },
 {
 "label": "(b)",
-"text": "Show numerically why the two slopes look equal on those axes.",
+"text": "Compute the percent change in orders.",
 "marks": 2,
-"answer": "على الـ axis الشمال، حركة 100k من مدى 140k = 71.4% من الارتفاع. على الـ axis اليمين، حركة 200 من مدى 300 = 66.7% من الارتفاع. النسبتين متقاربتين، فالميلين بيبانوا متساويين.",
+"answer": "+10.0%.",
 "steps": [
-"نسبة الحركة من مدى الـ axis.",
-"71% مقابل 67%."
+"(2,200 ÷ 2,000 − 1) × 100 = 10.0%"
 ]
 },
 {
 "label": "(c)",
-"text": "Rebuild the comparison and state the difference it reveals.",
+"text": "Compute the average order value in each year.",
 "marks": 2,
-"answer": "index = 100: Revenue 125 مقابل Orders 110. الفرق 15 نقطة index، يعني الإيراد نما أسرع من الطلبات، يعني الـ AOV ارتفع.",
+"answer": "200 ثم 227.3 EGP.",
 "steps": [
-"index على axis واحد.",
-"125 مقابل 110."
+"400,000 ÷ 2,000 = 200",
+"500,000 ÷ 2,200 = 227.3"
 ]
 },
 {
 "label": "(d)",
-"text": "Compute the AOV change that explains the gap.",
+"text": "State which driver raised revenue.",
 "marks": 2,
-"answer": "AOV قبل = 400k/2,000 = 200 EGP. بعد = 500k/2,200 = 227.3 EGP. التغير = +13.6%.",
+"answer": "قيمة الطلب، مش عدد الطلبات.",
 "steps": [
-"AOV = revenue / orders.",
-"200 → 227.3."
+"revenue +25% مع orders +10%"
 ]
 }
 ],
@@ -6571,48 +6525,44 @@ const QUIZ_DATA = [
 {
 "id": "q3-092",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "Three product lines moved from 800→880, 200→260 and 1,000→1,050 (units). The team averages the three growth rates and reports the company growth.",
+"q": "Three product lines (units): A 800 → 880, B 200 → 260, C 1,000 → 1,050.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute each line's growth rate and the simple average.",
+"text": "Compute line A's percent change.",
 "marks": 3,
-"answer": "A +10%، B +30%، C +5%. المتوسط البسيط = (10 + 30 + 5)/3 = 15%.",
+"answer": "+10.0%.",
 "steps": [
-"rate لكل خط.",
-"المتوسط = مجموع الثلاثة ÷ 3."
+"(880 ÷ 800 − 1) × 100 = 10.0%"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the company growth from the totals.",
+"text": "Compute line B's percent change.",
 "marks": 2,
-"answer": "الإجمالي قبل = 2,000، بعد = 2,190. growth = (2,190/2,000 − 1) × 100 = +9.5%.",
+"answer": "+30.0%.",
 "steps": [
-"اجمع قبل وبعد.",
-"2000 → 2190."
+"(260 ÷ 200 − 1) × 100 = 30.0%"
 ]
 },
 {
 "label": "(c)",
-"text": "Explain the gap and which number is correct for the company.",
+"text": "Compute line C's percent change.",
 "marks": 2,
-"answer": "الفرق 5.5 نقطة. المتوسط البسيط بيدي B (أصغر خط) وزن 1/3 زي C (أكبر خط). الصح هو +9.5% لأنه مبني على الأوزان الحقيقية.",
+"answer": "+5.0%.",
 "steps": [
-"الأحجام مختلفة.",
-"الـ weighted هو الصح."
+"(1,050 ÷ 1,000 − 1) × 100 = 5.0%"
 ]
 },
 {
 "label": "(d)",
-"text": "What would you report for each line and for the company?",
+"text": "State which line grew fastest.",
 "marks": 2,
-"answer": "لكل خط rate + حجمه: A +10% (800→880)، B +30% (200→260)، C +5% (1,000→1,050)؛ والشركة +9.5%.",
+"answer": "B.",
 "steps": [
-"اذكر الحجم مع النسبة.",
-"فرّق بين line والشركة."
+"30% > 10% > 5%"
 ]
 }
 ],
@@ -6621,48 +6571,45 @@ const QUIZ_DATA = [
 {
 "id": "q3-093",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "A week has 7 days, each normally 800 EGP. Tuesday has no record. The other six days total 4,800. Last week's total was 5,600.",
+"q": "A week normally sells 800 EGP a day. Tuesday has no record; the other six days sum to 4,800 EGP.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute this week's total and mean under zero-fill, drop, and interpolate.",
+"text": "Compute the average over the six recorded days.",
 "marks": 3,
-"answer": "zero-fill: 4,800/7 = 685.7/day. drop: 4,800/6 = 800/day. interpolate: 5,600/7 = 800/day.",
+"answer": "800 EGP.",
 "steps": [
-"zero-fill بيقسم على 7.",
-"drop بيقسم على 6، interpolate بيفترض 800."
+"4,800 ÷ 6 = 800"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the week-over-week change under each policy.",
+"text": "Compute the average if Tuesday is filled with zero.",
 "marks": 2,
-"answer": "zero-fill: (4,800/5,600 − 1) × 100 = −14.3%. drop: (4,800/5,600 − 1) × 100 = −14.3% (نفس الإجمالي). interpolate: 0%.",
+"answer": "685.7 EGP.",
 "steps": [
-"الإجمالي نفسه في zero-fill وdrop.",
-"الفرق في المعدل اليومي."
+"4,800 ÷ 7 = 685.7"
 ]
 },
 {
 "label": "(c)",
-"text": "Which policy is defensible, and what does each one assume?",
+"text": "State the size of the distortion.",
 "marks": 2,
-"answer": "drop (أو mean per observed day) أصدق: بيفترض إن اليوم مش موجود. zero-fill بيفترض إن البيع كان صفر، غير صحيح. interpolate بيفترض إن اليوم كان 800، تخمين معقول لو السلسلة مستقرة، لكنه مش قياس.",
+"answer": "حوالي 14% أقل من الحقيقة.",
 "steps": [
-"drop = الأصدق.",
-"interpolate = تخمين معلن."
+"(800 − 685.7) ÷ 800 = 14.3%"
 ]
 },
 {
 "label": "(d)",
-"text": "What must be disclosed with whichever policy you choose?",
+"text": "State the correct handling.",
 "marks": 2,
-"answer": "عدد الأيام المفقودة وسببها، والسياسة المستخدمة (excluded / interpolated)، وإن المقارنة على نفس الأساس. ومن غير كده، القارئ هيقارن أرقام مش متساوية.",
+"answer": "نتحقق من سبب الغياب، ولو اليوم اتقفل نعلنها؛ مينفعش نعبيه بصفر.",
 "steps": [
-"اذكر السياسة.",
-"اذكر عدد الأيام."
+"gap ≠ zero",
+"document the decision"
 ]
 }
 ],
@@ -6671,48 +6618,45 @@ const QUIZ_DATA = [
 {
 "id": "q3-094",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "A retail chain had 10 stores in 2024 with total sales of 1,000k EGP, and 12 stores in 2025 with 1,200k. The two new stores contributed 120k in 2025.",
+"q": "2024: 10 stores, total sales 1,000k EGP. 2025: 12 stores, total 1,320k EGP.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the total growth and the like-for-like growth.",
+"text": "Compute sales per store in each year.",
 "marks": 3,
-"answer": "total: (1,200/1,000 − 1) × 100 = +20%. like-for-like: (1,080/1,000 − 1) × 100 = +8%.",
+"answer": "100k ثم 110k EGP.",
 "steps": [
-"الإجمالي بيشمل المتاجر الجديدة.",
-"like-for-like بيستبعدها."
+"1,000 ÷ 10 = 100",
+"1,320 ÷ 12 = 110"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the average sales per store in each year.",
+"text": "Compute the percent change in total sales.",
 "marks": 2,
-"answer": "2024 = 1,000/10 = 100k/store. 2025 = 1,200/12 = 100k/store. نفس المعدل، النمو كله من المتاجر الجديدة.",
+"answer": "+32.0%.",
 "steps": [
-"اقسم على عدد المتاجر.",
-"100k في الاتنين."
+"(1,320 ÷ 1,000 − 1) × 100 = 32.0%"
 ]
 },
 {
 "label": "(c)",
-"text": "Which headline is honest for 'how is the business doing'?",
+"text": "Compute the percent change per store.",
 "marks": 2,
-"answer": "الاتنين لازم يتقالوا: «الإجمالي +20%، لكن like-for-like +8%؛ النمو الأساسي من متاجر جديدة مش من تحسن المتاجر القائمة».",
+"answer": "+10.0%.",
 "steps": [
-"الإجمالي للنمو.",
-"like-for-like للأداء."
+"(110 ÷ 100 − 1) × 100 = 10.0%"
 ]
 },
 {
 "label": "(d)",
-"text": "What must be stated about the new stores?",
+"text": "State which comparison is fair for like-for-like performance.",
 "marks": 2,
-"answer": "عدد المتاجر الجديدة (2)، مساهمتها (120k)، وتاريخ افتتاحها. من غير كده، الرقم 1,200 بيوحي بتحسن غير موجود.",
+"answer": "التغير لكل متجر (10%)، لأن عدد المتاجر زاد.",
 "steps": [
-"اذكر العدد والمساهمة.",
-"اذكر تاريخ الافتتاح."
+"like-for-like vs total"
 ]
 }
 ],
@@ -6721,48 +6665,45 @@ const QUIZ_DATA = [
 {
 "id": "q3-095",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L10",
-"q": "A dashboard averages order value by region after joining 250 rows to a map layer. 232 rows match. The unmatched 18 rows carry 96,000 EGP of the 1,150,000 EGP total.",
+"q": "A 250-row revenue table is joined to a country layer that lists 30 countries twice. Every duplicated row carries 1,000 EGP.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the match rate and the unmatched share of revenue.",
+"text": "Compute the row count after the join.",
 "marks": 3,
-"answer": "الـ match rate = 232 ÷ 250 = 92.8%. نصيب الـ unmatched = 96,000 ÷ 1,150,000 = 8.3%.",
+"answer": "280 صف.",
 "steps": [
-"النسبة = المطابق ÷ الإجمالي.",
-"نصيب الإيراد = قيم غير المطابق ÷ الإجمالي."
+"250 + 30 = 280"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the average order value on the matched rows versus the full table.",
+"text": "Compute the inflated total if all rows are summed.",
 "marks": 2,
-"answer": "على المطابق: (1,150,000 − 96,000) ÷ 232 = 4,543 EGP. على الكل: 1,150,000 ÷ 250 = 4,600 EGP. الفرق = 57 EGP (1.3%).",
+"answer": "280,000 EGP.",
 "steps": [
-"المتوسط = الإجمالي ÷ العدد.",
-"الفرق بيقيس تحيّز الـ join."
+"280 × 1,000 = 280,000"
 ]
 },
 {
 "label": "(c)",
-"text": "Why is the bias not random?",
+"text": "Compute the correct total.",
 "marks": 2,
-"answer": "الصفوف اللي فشلت في الـ join غالبًا بتخص مناطق أو أسماء معينة (مش عشوائية)، فالمناطق دي بتقل قيمتها أو تختفي تمامًا. النتيجة إن الخريطة بتتحيّز ناحية المناطق اللي أسماؤها مطابقة، مش ناحية الحقيقة.",
+"answer": "250,000 EGP.",
 "steps": [
-"فشل الـ join بيتبع نمط.",
-"التحيز بيأثر على القرار الإقليمي."
+"250 × 1,000 = 250,000"
 ]
 },
 {
 "label": "(d)",
-"text": "What would you report alongside the map?",
+"text": "State the fix.",
 "marks": 2,
-"answer": "عدد الصفوف غير المطابقة وقيمتها، والفرق بين المتوسطين، وإن المناطق دي معروضة كـ no-data. ويفضل إصلاح الـ join بمفتاح ثابت بدل ما نعرض خريطة ناقصة.",
+"answer": "تنضيف مفتاح الربط (ISO code) قبل الـ join.",
 "steps": [
-"الإفصاح عن أثر الـ join.",
-"إصلاح المفتاح أفضل من التعويض."
+"unique join key",
+"ISO3 / stable ID"
 ]
 }
 ],
@@ -6771,48 +6712,46 @@ const QUIZ_DATA = [
 {
 "id": "q3-096",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L10",
-"q": "A bubble map places 60 regional bubbles of radius 22 pixels on a 700 × 450 pixel panel.",
+"q": "A proportional-symbol map encodes two values, 4M and 16M EGP.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the total bubble area as a share of the panel.",
+"text": "Compute the radius ratio when area is proportional to the value.",
 "marks": 3,
-"answer": "مساحة الدائرة = π × 22² = 1,521 px². الإجمالي = 60 × 1,521 = 91,232 px². مساحة الـ panel = 700 × 450 = 315,000 px². النسبة = 29.0%.",
+"answer": "2×.",
 "steps": [
-"مساحة الدائرة = πr².",
-"النسبة = الإجمالي ÷ مساحة اللوحة."
+"area ratio = 16 ÷ 4 = 4",
+"radius ratio = √4 = 2"
 ]
 },
 {
 "label": "(b)",
-"text": "What does that share imply about overlaps?",
+"text": "Compute the radius ratio when radius is proportional to the value.",
 "marks": 2,
-"answer": "النسبة 29.0% قريبة من حد التراص العملي للدوائر (حوالي 45% مع الفراغات)، فمعظم الدواير هتتراكب أو هتتلامس، والمناطق الكثيفة هتبقى غير مقروءة.",
+"answer": "4×.",
 "steps": [
-"الـ packing limit بيمنع التراص الكامل.",
-"التراكب بيخفي القيم الصغيرة."
+"16 ÷ 4 = 4"
 ]
 },
 {
 "label": "(c)",
-"text": "How many bubbles would fit comfortably at radius 22?",
+"text": "State which encoding is defensible.",
 "marks": 2,
-"answer": "عند 35% تغطية: 0.35 × 315,000 ÷ 1,521 = 73 دائرة. عند 45%: 93. فالعدد الحالي (60) أعلى من المدى المريح.",
+"answer": "الـ area؛ لأن القيمة تتشفّر في المساحة.",
 "steps": [
-"التغطية المريحة بين 30% و45%.",
-"العدد الممكن = التغطية × المساحة ÷ مساحة الدائرة."
+"area ∝ value",
+"radius ∝ √value"
 ]
 },
 {
 "label": "(d)",
-"text": "What is the best response for 60 regions?",
+"text": "State what the radius-scaled version does to the reader.",
 "marks": 2,
-"answer": "نقلل نصف القطر (ونعيد حساب k بحيث تفضل الـ areas متناسبة مع القيم)، أو نجمّع المناطق الصغيرة، أو نستخدم hexbin/choropleth للكثافة، أو نفلتر لأكبر 20 منطقة مع ذكر الفلترة.",
+"answer": "بيضخّم الفرق أربع مرات بدل مرتين.",
 "steps": [
-"تصغير الـ radius بيقلل التغطية بمربع النسبة.",
-"التجميع بديل عن الزحمة."
+"radius scaling overstates"
 ]
 }
 ],
@@ -6821,48 +6760,45 @@ const QUIZ_DATA = [
 {
 "id": "q3-097",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L10",
-"q": "A three-level treemap (4 regions × 4 countries × 4 categories) is drawn in a 900 × 600 pixel panel and must label every leaf with a 12-character name at 9-pixel type.",
+"q": "A treemap shows four regions with revenue 400k, 300k, 200k and 100k EGP.",
 "parts": [
 {
 "label": "(a)",
-"text": "How many leaves are there and what average area does each get?",
+"text": "Compute the largest region's share.",
 "marks": 3,
-"answer": "عدد الأوراق = 4 × 4 × 4 = 64. مساحة الـ panel = 900 × 600 = 540,000 px². المتوسط = 8,438 px² لكل ورقة، أي ضلع 92 px لو مربع.",
+"answer": "40%.",
 "steps": [
-"العدد = حاصل ضرب الفروع في كل مستوى.",
-"المتوسط = المساحة ÷ العدد."
+"total = 1,000k",
+"400 ÷ 1,000 = 40%"
 ]
 },
 {
 "label": "(b)",
-"text": "Does a 12-character label at 9-pixel type fit?",
+"text": "Compute the smallest region's share.",
 "marks": 2,
-"answer": "12 حرف بخط 9 px بيحتاجوا حوالي 12 × 5.4 = 65 px عرض و9–12 px ارتفاع. متوسط الضلع 92 px، فبعض الأوراق هتكفي والنص الأغلب (اللي أصغر من المتوسط) مش هيكفي.",
+"answer": "10%.",
 "steps": [
-"عرض النص ≈ عدد الحروف × متوسط عرض الحرف.",
-"المتوسط بيخفي الأوراق الصغيرة."
+"100 ÷ 1,000 = 10%"
 ]
 },
 {
 "label": "(c)",
-"text": "What share of the panel would the smallest realistic leaves occupy if the distribution is skewed?",
+"text": "State what rectangle area encodes.",
 "marks": 2,
-"answer": "لو التوزيع skewed زي معظم بيانات الأعمال، نص الأوراق تقريبًا هتاخد أقل من 20% من المساحة، أي أقل من {0.2*900*600/32:,.0f} px² لكل ورقة — مساحة مش كفاية لأي تسمية. لازم نتحقق من التوزيع قبل تصميم الـ labels.",
+"answer": "القيمة الكمية (الإيراد).",
 "steps": [
-"التوزيع الملتوي بيضغط نصف الأوراق.",
-"التسميات محتاجة حد أدنى للمساحة."
+"area = magnitude"
 ]
 },
 {
 "label": "(d)",
-"text": "What design decision does this force?",
+"text": "State what nesting encodes.",
 "marks": 2,
-"answer": "نحدد العمق عند مستويين مع drill-down للمستوى الثالث، أو نجمّع الأوراق الصغيرة في «other»، أو نستبدل التسميات بـ hover، أو نستخدم treemap بمستويين + جدول للتفاصيل. التسمية الكاملة لكل ورقة في العمق التالت مش قابلة للتحقيق.",
+"answer": "الهرمية (الأب والابن).",
 "steps": [
-"العمق والتسمية بينهم تعارض.",
-"drill-down أو جدول بيحلوا التعارض."
+"nesting = hierarchy"
 ]
 }
 ],
@@ -6871,48 +6807,45 @@ const QUIZ_DATA = [
 {
 "id": "q3-098",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L7",
-"q": "Three branches are ranked on two metrics. Sales: A 1,100, B 950, C 1,050 (mean 1,000, SD 100). Satisfaction: A 3.2, B 4.4, C 3.4 (mean 3.5, SD 0.6).",
+"q": "Three branches' sales: A 1,100, B 950, C 1,050 EGP, with the variable ranging 900 to 1,150.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the z-score of each branch on each metric.",
+"text": "Min-max normalize branch A.",
 "marks": 3,
-"answer": "Sales: A = (1,100 − 1,000) ÷ 100 = +1.00، B = -0.50، C = +0.50. Satisfaction: A = (3.2 − 3.5) ÷ 0.6 = -0.50، B = (4.4 − 3.5) ÷ 0.6 = +1.50، C = (3.4 − 3.5) ÷ 0.6 = -0.17.",
+"answer": "0.80.",
 "steps": [
-"z = (value − mean) ÷ SD لكل مقياس.",
-"المقاييس المختلفة بتتحول لوحدات موحدة."
+"(1,100 − 900) ÷ (1,150 − 900) = 200 ÷ 250 = 0.80"
 ]
 },
 {
 "label": "(b)",
-"text": "Rank the branches on sales alone and on the sum of the two z-scores.",
+"text": "Min-max normalize branch B.",
 "marks": 2,
-"answer": "بالـ sales لوحدها: A ثم C ثم B. بمجموع الـ z: A = +0.50، B = +1.00، C = +0.33، فالترتيب B ثم A ثم C.",
+"answer": "0.20.",
 "steps": [
-"المجموع البسيط للـ z بيدي ترتيب مركب.",
-"الترتيب بيتغير لما نضيف المقياس التاني."
+"(950 − 900) ÷ 250 = 50 ÷ 250 = 0.20"
 ]
 },
 {
 "label": "(c)",
-"text": "Why does the ranking flip, and what does that say about the raw units?",
+"text": "Min-max normalize branch C.",
 "marks": 2,
-"answer": "لأن الـ sales والـ satisfaction ليهم وحدات ومديات مختلفة؛ جمعهم الخام مستحيل، والـ z هو اللي بيسمح بالجمع. B بيتصدر لأنه مرتفع في الـ satisfaction بـ 1.5 SD رغم انخفاضه في الـ sales.",
+"answer": "0.60.",
 "steps": [
-"الجمع الخام بين وحدات مختلفة غير صالح.",
-"الـ z بيحوّل كل مقياس لوحدات مشتركة."
+"(1,050 − 900) ÷ 250 = 150 ÷ 250 = 0.60"
 ]
 },
 {
 "label": "(d)",
-"text": "What is the risk of adding z-scores without weights?",
+"text": "State why normalization is required before parallel coordinates.",
 "marks": 2,
-"answer": "المجموع البسيط بيدي نفس الوزن لكل مقياس، فقرار الترتيب بيعتمد على اختيار المقاييس مش على أهميتها. لازم نحدد أوزان (مثلًا 70% sales و30% satisfaction) ونختبر حساسية الترتيب للأوزان.",
+"answer": "لأن الوحدات مختلفة، فالمتغير الأكبر مدى بيسيطر على شكل الخط.",
 "steps": [
-"الأوزان قرار إداري مش إحصائي.",
-"الحساسية لازم تختبر."
+"different units",
+"range dominance"
 ]
 }
 ],
@@ -6921,48 +6854,44 @@ const QUIZ_DATA = [
 {
 "id": "q3-099",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L10",
-"q": "Three reports describe the same road-safety figure. Report 1 says 6.4 accidents per 1,000 vehicles. Report 2 says 640 per 100,000 vehicles. Report 3 says 0.64%.",
+"q": "The same road-safety figure appears in three reports: 480 cases; 8.0 per 1,000 vehicles; and 3% of all accidents.",
 "parts": [
 {
 "label": "(a)",
-"text": "Convert the first figure to the other two units.",
+"text": "State which figure answers 'how risky is driving here'.",
 "marks": 3,
-"answer": "6.4 per 1,000 → ×100 = 640 per 100,000. وكنسبة: 6.4 ÷ 1,000 = 0.0064 = 0.64%.",
+"answer": "8.0 لكل 1,000 عربية، لأنها منسوبة لـ denominator.",
 "steps": [
-"per 1,000 → per 100,000 بضرب 100.",
-"النسبة = القيمة ÷ 1,000."
+"rate per exposure"
 ]
 },
 {
 "label": "(b)",
-"text": "Are the three reports consistent?",
+"text": "Compute the number of vehicles behind the 8.0 rate if cases are 480.",
 "marks": 2,
-"answer": "أيوه، التلاتة نفس القيمة بوحدات مختلفة: 6.4 per 1,000 = 640 per 100,000 = 0.64%. مفيش تعارض، لكن القارئ ممكن يفتكر إن 640 أكبر بكتير من 6.4.",
+"answer": "60,000 عربية.",
 "steps": [
-"نفس القيمة بوحدات مختلفة.",
-"الوحدة بتغيّر الانطباع مش القيمة."
+"480 ÷ 8 × 1,000 = 60,000"
 ]
 },
 {
 "label": "(c)",
-"text": "What must each report state so the figures can be compared?",
+"text": "State why the raw count of 480 misleads.",
 "marks": 2,
-"answer": "الـ denominator (عدد المركبات المسجلة)، والفترة (سنة/شهر)، وتعريف الحادث. من غير التلاتة، الأرقام مش قابلة للمقارنة حتى لو الوحدات اتوحدت.",
+"answer": "لأنه بيتأثر بحجم المدينة مش بمستوى الخطر.",
 "steps": [
-"التعريف والفترة والفئة المستهدفة.",
-"الوحدة لوحدها مش كفاية."
+"counts mix size with intensity"
 ]
 },
 {
 "label": "(d)",
-"text": "How would you put all three in one figure without confusing the reader?",
+"text": "State the rule for choropleth values.",
 "marks": 2,
-"answer": "نختار وحدة واحدة (per 100,000 هي الأنسب للمقارنات الدولية)، ونكتب الوحدة في عنوان الـ axis، ونضع footnote بالمعادلات التحويلية، وممنوع نخلط وحدتين في نفس الشكل.",
+"answer": "نستخدم measure منسوبة (rate أو density) لكل منطقة.",
 "steps": [
-"وحدة واحدة لكل figure.",
-"الـ footnote بيمنع اللبس."
+"normalized measure per polygon"
 ]
 }
 ],
@@ -6971,48 +6900,45 @@ const QUIZ_DATA = [
 {
 "id": "q3-100",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L7",
-"q": "A PCA on four standardized variables returns eigenvalues 5.2, 1.8, 1.0 and 0.5. PC1 loadings are 0.61, 0.58, 0.45 and −0.30.",
+"q": "A PCA on four standardized variables returns eigenvalues 5.2, 1.8, 1.0 and 0.5.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the variance share of each component and the cumulative shares.",
-"marks": 4,
-"answer": "الـ total = 8.5. PC1 = 61.2%، PC2 = 21.2%، PC3 = 11.8%، PC4 = 5.9%. التراكمي: 61.2% ثم 82.4% ثم 94.1% ثم 100%.",
+"text": "Compute the total variance.",
+"marks": 3,
+"answer": "8.5.",
 "steps": [
-"النسبة = λ ÷ مجموع λ.",
-"التراكمي = مجموع أول k نسب."
+"5.2 + 1.8 + 1.0 + 0.5 = 8.5"
 ]
 },
 {
 "label": "(b)",
-"text": "How many components are needed for 90% of the variance?",
+"text": "Compute PC1's share of variance.",
 "marks": 2,
-"answer": "مكونين بيوصلوا 82.4% (أقل من 90%)، وتلاتة 94.1%، فلازم 3.",
+"answer": "61.2%.",
 "steps": [
-"قارن التراكمي بالهدف.",
-"العدد = أول k يعدي 90%."
+"5.2 ÷ 8.5 = 61.2%"
 ]
 },
 {
 "label": "(c)",
-"text": "What does PC1 represent given those loadings?",
+"text": "Compute the share of the first two components.",
 "marks": 2,
-"answer": "تلاتة متغيرات بنفس الإشارة وبنفس الحجم تقريبًا (0.61 و0.58 و0.45) ومتغير واحد بالإشارة المعاكسة (−0.30)، فالمحور بيعارض المتغير الرابع مع التلاتة، وهو محور «حجم عام» مع تصحيح بسيط.",
+"answer": "82.4%.",
 "steps": [
-"الإشارات المتشابهة = محور عام.",
-"الإشارة المعاكسة = بُعد مقارنة."
+"(5.2 + 1.8) ÷ 8.5 = 7.0 ÷ 8.5 = 82.4%"
 ]
 },
 {
 "label": "(d)",
-"text": "The eigenvalue 1.0 is exactly on the Kaiser boundary. What do you do?",
-"marks": 1,
-"answer": "نستخدمه كإشارة لا كقرار: نفحص الـ loadings بتاعه (هل ليه معنى؟)، والـ scree plot، وهل إضافته بتحسن التفسير. الحد 1.0 مش سحري.",
+"text": "State the rule for how many components to interpret.",
+"marks": 2,
+"answer": "نقف عند الحد اللي بيشرح نسبة كافية من التباين؛ والباقي noise.",
 "steps": [
-"القاعدة إرشادية.",
-"التفسير هو الحكم."
+"explained variance threshold",
+"variance ≠ importance"
 ]
 }
 ],
@@ -11130,52 +11056,45 @@ const QUIZ_DATA = [
 {
 "id": "q4-081",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L11",
-"q": "Month-end inventory by warehouse (EGP). January: W1 300,000, W2 200,000, W3 100,000. February: 320,000, 180,000, 120,000. March: 340,000, 160,000, 140,000. Quarterly COGS is 1,800,000, of which W1 1,000,000, W2 500,000 and W3 300,000.",
+"q": "Month-end inventory by warehouse (EGP): January W1 300,000, W2 200,000, W3 100,000. February W1 240,000, W2 220,000, W3 140,000.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the month-end totals and the quarter's average inventory.",
+"text": "Compute total inventory in January.",
 "marks": 3,
-"answer": "600,000؛ 620,000؛ 640,000؛ والمتوسط 620,000 EGP.",
+"answer": "600,000 EGP.",
 "steps": [
-"January: 300,000 + 200,000 + 100,000 = 600,000",
-"February: 620,000، و March: 640,000",
-"المتوسط = (600,000 + 620,000 + 640,000) ÷ 3 = 620,000"
+"300,000 + 200,000 + 100,000 = 600,000"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute stock turns and days of inventory for the quarter.",
+"text": "Compute W1's share of January inventory.",
 "marks": 2,
-"answer": "turns 2.90، وdays 125.72 يوم.",
+"answer": "50%.",
 "steps": [
-"1,800,000 ÷ 620,000 = 2.90",
-"365 ÷ 2.903 = 125.72",
-"الرقمين بيقيسوا نفس الحاجة بوحدتين"
+"300,000 ÷ 600,000 = 50%"
 ]
 },
 {
 "label": "(c)",
-"text": "A manager sums the three month-end totals and divides the COGS by them. Compute that figure and the size of the error.",
+"text": "State whether inventory can be summed across months.",
 "marks": 2,
-"answer": "1,860,000 → turns 0.97 بدل 2.90، أي أقل بثلث الرقم الصح تقريبًا (66.7%).",
+"answer": "لأ؛ inventory هو stock في لحظة، مش flow.",
 "steps": [
-"600,000 + 620,000 + 640,000 = 1,860,000",
-"1,800,000 ÷ 1,860,000 = 0.97",
-"0.97 ÷ 2.90 = 0.33، فالرقم خُفّض 67%"
+"stock vs flow",
+"months are snapshots"
 ]
 },
 {
 "label": "(d)",
-"text": "Compute W1's turns on its own average inventory and state what a filter to W1 changes.",
+"text": "State the correct comparison between the two months.",
 "marks": 2,
-"answer": "متوسط W1 = 320,000، فالـ turns = 3.13؛ والفلترة بتحسب النسبة على COGS وinventory الـ warehouse بس.",
+"answer": "مقارنة كل warehouse بنفسه بين الشهرين.",
 "steps": [
-"W1: (300,000 + 320,000 + 340,000) ÷ 3 = 320,000",
-"1,000,000 ÷ 320,000 = 3.13",
-"المقارنة بين W1 (3.13) والشركة (2.90) عادلة لأن كل ratio محسوب من مجموعه"
+"compare like with like"
 ]
 }
 ],
@@ -11184,52 +11103,47 @@ const QUIZ_DATA = [
 {
 "id": "q4-082",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L11",
-"q": "Two products. P1: price 50 EGP, unit cost 35, 8,000 units. P2: price 120, unit cost 100, 3,000 units.",
+"q": "Two products. P1: price 50 EGP, unit cost 35, 8,000 units. P2: price 120 EGP, unit cost 95, 3,000 units.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute each product's margin and the company margin.",
+"text": "Compute the unit margin for each product.",
 "marks": 3,
-"answer": "P1 30.0%، P2 16.67%، والشركة 23.68%.",
+"answer": "15 EGP و 25 EGP.",
 "steps": [
-"P1: 15 ÷ 50 = 30.0%، والـ profit 120,000 على revenue 400,000",
-"P2: 20 ÷ 120 = 16.67%، والـ profit 60,000 على revenue 360,000",
-"الشركة: 180,000 ÷ 760,000 = 0.23684 = 23.68%"
+"50 − 35 = 15",
+"120 − 95 = 25"
 ]
 },
 {
 "label": "(b)",
-"text": "P1's price drops 10% with the same cost and the same units. Compute the new margins.",
+"text": "Compute total profit for each product.",
 "marks": 2,
-"answer": "P1 22.22%، والشركة 19.44%.",
+"answer": "120,000 و 75,000 EGP.",
 "steps": [
-"السعر 45، والـ profit/unit 10 → 10 ÷ 45 = 22.22%",
-"profit = 80,000 + 60,000 = 140,000، revenue = 360,000 + 360,000 = 720,000",
-"140,000 ÷ 720,000 = 19.44%"
+"15 × 8,000 = 120,000",
+"25 × 3,000 = 75,000"
 ]
 },
 {
 "label": "(c)",
-"text": "Compute the units of P1 needed to keep the company profit at 180,000 EGP.",
+"text": "State which product earns more profit.",
 "marks": 2,
-"answer": "12,000 unit، أي +50%.",
+"answer": "P1.",
 "steps": [
-"المطلوب من P1 = 180,000 − 60,000 = 120,000",
-"120,000 ÷ 10 = 12,000 unit",
-"الزيادة = 4,000 ÷ 8,000 = 50%"
+"120,000 > 75,000"
 ]
 },
 {
 "label": "(d)",
-"text": "Compute the simple average of the two product margins before and after the cut, and compare with the company figures.",
+"text": "State which product has the higher margin percentage.",
 "marks": 2,
-"answer": "قبل 23.33% (مقابل 23.68%)، وبعد 19.44% (مقابل 19.44%).",
+"answer": "P2.",
 "steps": [
-"قبل: (30.0 + 16.67) ÷ 2 = 23.33%، والشركة 23.68% → فرق 0.35 pp",
-"بعد: (22.22 + 16.67) ÷ 2 = 19.44%، والشركة 19.44% → تطابق",
-"التطابق صدفة، لأن أوزان المنتجين اتحركت مع تغير الـ margins"
+"15 ÷ 50 = 30%",
+"25 ÷ 120 = 20.8%"
 ]
 }
 ],
@@ -11238,52 +11152,45 @@ const QUIZ_DATA = [
 {
 "id": "q4-083",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L11",
-"q": "An orders table has 8,000 orders and 640,000 EGP revenue; 2,000 orders used a coupon, and those orders brought 200,000 EGP. The coupon table has 2,600 rows. A joined pivot sums revenue to 688,000.",
+"q": "An orders table has 8,000 orders and 640,000 EGP revenue; 2,000 orders used a coupon and carried 220,000 EGP. The coupon table has 2,600 rows.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the correct redemption rate and the one the join produces.",
+"text": "Compute the overall average order value.",
 "marks": 3,
-"answer": "الصح 25.0%، والـ join بيدي 32.5%.",
+"answer": "80 EGP.",
 "steps": [
-"2,000 ÷ 8,000 = 25.0%",
-"COUNT(*) على الـ coupon rows = 2,600 → 2,600 ÷ 8,000 = 32.5%",
-"الفرق 7.5 pp جاي من 600 order استخدمت أكتر من coupon"
+"640,000 ÷ 8,000 = 80"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the AOV of coupon orders and of non-coupon orders.",
+"text": "Compute the average order value of coupon orders.",
 "marks": 2,
-"answer": "100.00 و 73.33 EGP.",
+"answer": "110 EGP.",
 "steps": [
-"coupon: 200,000 ÷ 2,000 = 100.00",
-"non-coupon: 440,000 ÷ 6,000 = 73.33",
-"الإجمالي: 640,000 ÷ 8,000 = 80.00"
+"220,000 ÷ 2,000 = 110"
 ]
 },
 {
 "label": "(c)",
-"text": "Explain why the joined table inflates revenue but leaves the AOV unchanged.",
+"text": "State why 2,600 coupon rows is not 2,600 coupon orders.",
 "marks": 2,
-"answer": "لأن الـ join بيضاعف البسط والمقام بنفس النسبة، فالنسبة بتفضل زي ما هي.",
+"answer": "لأن الجدول ممكن يكون فيه صف لكل استخدام أو تكرار.",
 "steps": [
-"revenue 688,000 = 640,000 + 600 × 80",
-"rows 8,600 = 8,000 + 600",
-"688,000 ÷ 8,600 = 80.00، فالنسبة ما اتغيرتش لكن الأرقام المطلقة اتضخمت"
+"row grain ≠ order grain"
 ]
 },
 {
 "label": "(d)",
-"text": "State which figures to report and why the AOV surviving does not make the join safe.",
+"text": "State the fix before joining.",
 "marks": 2,
-"answer": "اعرض 25.0% و 80.00 و 640,000؛ والـ join مش آمن لأنه بيضخم أي مقياس تراكمي.",
+"answer": "نحدد الـ grain ونعمل distinct على order id.",
 "steps": [
-"النسبة نجت، لكن revenue و order count اتضخموا 7.5%",
-"أي KPI تراكمي (revenue، profit، units) هيتضخم بنفس النسبة",
-"الصح: 25.0% redemption، AOV 80.00، revenue 640,000"
+"declare grain",
+"deduplicate key"
 ]
 }
 ],
@@ -11292,53 +11199,48 @@ const QUIZ_DATA = [
 {
 "id": "q4-084",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L9",
-"q": "Quarterly revenue 400,000, 450,000, 500,000 and 550,000 EGP, with margins 18%, 16%, 22% and 17%. Q3 includes a one-off gain of 30,000 EGP.",
+"q": "Quarterly revenue and margins: Q1 400,000 EGP at 18%, Q2 450,000 at 20%, Q3 500,000 at 24%, Q4 550,000 at 26%.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the profit of each quarter from revenue and margin.",
+"text": "Compute the profit of each quarter.",
 "marks": 3,
-"answer": "72,000؛ 72,000؛ 110,000؛ 93,500.",
+"answer": "72,000؛ 90,000؛ 120,000؛ 143,000 EGP.",
 "steps": [
-"Q1: 400,000 × 18% = 72,000",
-"Q2: 450,000 × 16% = 72,000",
-"Q3: 500,000 × 22% = 110,000",
-"Q4: 550,000 × 17% = 93,500"
+"400,000 × 0.18 = 72,000",
+"450,000 × 0.20 = 90,000",
+"500,000 × 0.24 = 120,000",
+"550,000 × 0.26 = 143,000"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the company margin with and without the one-off.",
+"text": "Compute the full-year margin.",
 "marks": 2,
-"answer": "18.29% و 16.71%.",
+"answer": "22.35%.",
 "steps": [
-"total profit = 347,500، revenue = 1,900,000 → 18.29%",
-"بدون الـ one-off: 347,500 − 30,000 = 317,500",
-"317,500 ÷ 1,900,000 = 16.71%"
+"profit = 72,000 + 90,000 + 120,000 + 143,000 = 425,000",
+"425,000 ÷ 1,900,000 = 22.35%"
 ]
 },
 {
 "label": "(c)",
-"text": "Compute the simple average of the four quarterly margins and the gap to the reported company margin.",
+"text": "State why the average of the four margins is not the year margin.",
 "marks": 2,
-"answer": "18.25%، والفرق 0.04 pp.",
+"answer": "لأن الأرباع مختلفة الحجم؛ ratio of sums مش average of ratios.",
 "steps": [
-"(18 + 16 + 22 + 17) ÷ 4 = 73 ÷ 4 = 18.25%",
-"الفرق = 18.29 − 18.25 = 0.04 pp",
-"الفرق صغير لأن الـ revenue متقارب بين الأرباع"
+"weights differ"
 ]
 },
 {
 "label": "(d)",
-"text": "A reader toggles Q3 off the trend chart. State the card's value and what the visible trend now suggests.",
+"text": "State which number goes on the KPI card.",
 "marks": 2,
-"answer": "الكارت بيفضل 18.29%، والخط الظاهر بيبان هابط (18 → 16 → 17) بدون القفزة.",
+"answer": "22.35% للسنة.",
 "steps": [
-"toggle بيخفي نقطة Q3 من الرسم",
-"الـ rows لسه في الحساب، فالكارت 18.29%",
-"الرسم يوحي بتراجع مستمر، والرقم يوحي بمتوسط ثابت — وده تناقض بصري"
+"company level = SUM/SUM"
 ]
 }
 ],
@@ -11347,53 +11249,49 @@ const QUIZ_DATA = [
 {
 "id": "q4-085",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L11",
-"q": "Three plants, capacity and output in units. Plant 1: capacity 10,000, output 8,000. Plant 2: 5,000 and 3,000. Plant 3: 15,000 and 12,000.",
+"q": "Three plants: capacity 10,000 and output 8,000; capacity 5,000 and output 3,500; capacity 20,000 and output 15,000.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute utilization per plant and for the company.",
+"text": "Compute each plant's utilisation.",
 "marks": 3,
-"answer": "80.0%، 60.0%، 80.0%، والشركة 76.67%.",
+"answer": "80%؛ 70%؛ 75%.",
 "steps": [
-"8,000 ÷ 10,000 = 80.0%",
-"3,000 ÷ 5,000 = 60.0%",
-"12,000 ÷ 15,000 = 80.0%",
-"الشركة: 23,000 ÷ 30,000 = 0.76667 = 76.67%"
+"8,000 ÷ 10,000 = 80%",
+"3,500 ÷ 5,000 = 70%",
+"15,000 ÷ 20,000 = 75%"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the simple average of the three utilization rates and the gap.",
+"text": "Compute total utilisation.",
 "marks": 2,
-"answer": "73.33%، والفرق 3.34 pp.",
+"answer": "75.7%.",
 "steps": [
-"(80.0 + 60.0 + 80.0) ÷ 3 = 220.0 ÷ 3 = 73.33%",
-"الفرق = 76.67 − 73.33 = 3.34 pp",
-"Plant 2 الصغيرة (5,000) خدت وزن 33.3%"
+"total output = 26,500",
+"total capacity = 35,000",
+"26,500 ÷ 35,000 = 75.7%"
 ]
 },
 {
 "label": "(c)",
-"text": "Plant 2's capacity rises by 5,000 units with no change in output. Compute the new company utilization.",
+"text": "State which plant is the most utilised.",
 "marks": 2,
-"answer": "23,000 ÷ 35,000 = 65.71%.",
+"answer": "Plant 1 (80%).",
 "steps": [
-"capacity = 30,000 + 5,000 = 35,000",
-"output زي ما هو 23,000",
-"23,000 ÷ 35,000 = 0.65714 = 65.71%"
+"80% > 75% > 70%"
 ]
 },
 {
 "label": "(d)",
-"text": "Explain the size of the fall and state what the average-of-rates card would show instead.",
+"text": "State why averaging the three percentages gives a different number.",
 "marks": 2,
-"answer": "الرقم نزل 10.96 pp لأن المقام كبر 16.7% بدون output؛ والـ average كان هيدّي 63.33% (80، 30، 80).",
+"answer": "لأن الطاقات مختلفة؛ المتوسط البسيط 75% مشغول بالوزن الغلط.",
 "steps": [
-"التغير: 76.67% → 65.71% = −10.96 pp",
-"capacity زادت 5,000 ÷ 30,000 = 16.7% والإنتاج ثابت",
-"Plant 2 بعد التوسع: 3,000 ÷ 10,000 = 30.0%، فالـ average = (80 + 30 + 80) ÷ 3 = 63.33%"
+"simple average = 75%",
+"weighted = 75.7%"
 ]
 }
 ],
@@ -11402,52 +11300,44 @@ const QUIZ_DATA = [
 {
 "id": "q4-086",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L11",
-"q": "A retailer reports 5,000 orders, 12,000 order lines, 1,000,000 EGP revenue and 150,000 profit. Web: 3,000 orders, 700,000 revenue, 84,000 profit. Store: 2,000 orders, 300,000 revenue, 66,000 profit. A dashboard built on the joined table shows revenue 2,400,000, a margin card of 17.0% (average of the two channel margins), and a Web-only view showing 12.0%.",
+"q": "A retailer reports 5,000 orders, 12,000 order lines, 1,000,000 EGP revenue recorded at order level, and 1,600 returns.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the true company margin and the margin of each channel.",
+"text": "Compute the average order value.",
 "marks": 3,
-"answer": "Web 12.0%، Store 22.0%، والشركة 15.0%.",
+"answer": "200 EGP.",
 "steps": [
-"84,000 ÷ 700,000 = 12.0%",
-"66,000 ÷ 300,000 = 22.0%",
-"150,000 ÷ 1,000,000 = 15.0%"
+"1,000,000 ÷ 5,000 = 200"
 ]
 },
 {
 "label": "(b)",
-"text": "Reproduce the joined revenue and state the repetition factor.",
+"text": "Compute revenue per order line.",
 "marks": 2,
-"answer": "2,400,000، والمعامل 2.4 (12,000 ÷ 5,000).",
+"answer": "83.33 EGP.",
 "steps": [
-"12,000 ÷ 5,000 = 2.4 صف لكل order",
-"1,000,000 × 2.4 = 2,400,000",
-"الزيادة 1,400,000 (140%)"
+"1,000,000 ÷ 12,000 = 83.33"
 ]
 },
 {
 "label": "(c)",
-"text": "Compute the size of the average-of-margins error.",
+"text": "State what happens if order revenue is summed after joining the lines.",
 "marks": 2,
-"answer": "(12.0 + 22.0) ÷ 2 = 17.0% مقابل 15.0%، أي 2.0 pp.",
+"answer": "double counting؛ الرقم يطلع 2.4 مليون بدل 1 مليون.",
 "steps": [
-"(12.0 + 22.0) ÷ 2 = 17.0%",
-"الصح 15.0%",
-"الخطأ 2.0 pp لأن Web هي 70% من الـ revenue بـ margin 12%"
+"1,000,000 × 2.4 = 2,400,000"
 ]
 },
 {
 "label": "(d)",
-"text": "State the three errors in the dashboard and the three figures it should show.",
+"text": "State the fix.",
 "marks": 2,
-"answer": "الأخطاء: revenue من الـ join (2,400,000)، متوسط الـ margins (17.0%)، وفلترة بتحوّل الكارت لرقم قناة (12.0%)؛ والصح 1,000,000 و 15.0% و 12.0% كرقم Web فقط.",
+"answer": "نجمع من جدول الـ orders مش من الـ lines.",
 "steps": [
-"خطأ 1: grain الـ join → 2,400,000 بدل 1,000,000",
-"خطأ 2: average of margins → 17.0% بدل 15.0%",
-"خطأ 3: filter على قناة بيغيّر معنى الكارت، فلازم يتسمى 'Web margin 12.0%'"
+"aggregate at the declared grain"
 ]
 }
 ],
@@ -11456,48 +11346,44 @@ const QUIZ_DATA = [
 {
 "id": "q4-087",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "A cumulative counter read 500, 900, 1,400 at the end of months 1–3. After a system migration it read 200 and 450 at the end of months 4–5.",
+"q": "A cumulative counter read 500, 900 and 1,400 at the end of months 1, 2 and 3.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the naive month-to-month differences.",
+"text": "Compute month 2's increment.",
 "marks": 3,
-"answer": "500، 400، 500، ثم 200 − 1400 = −1,200، ثم 450 − 200 = +250. الفرق الرابع مستحيل (سالب بـ 1200).",
+"answer": "400.",
 "steps": [
-"اطرح كل شهر من اللي قبله.",
-"−1200 = علامة reset."
+"900 − 500 = 400"
 ]
 },
 {
 "label": "(b)",
-"text": "Explain what the −1200 means and what the true month-4 addition is.",
+"text": "Compute month 3's increment.",
 "marks": 2,
-"answer": "الـ −1,200 مش خسارة، ده counter reset (العداد اتصفر في الـ migration). إضافة month 4 الحقيقية = 200 + (اللي كان قبل التصفير)، ومش معروفة من البيانات لوحدها.",
+"answer": "500.",
 "steps": [
-"reset مش خسارة.",
-"الإضافة مش معروفة."
+"1,400 − 900 = 500"
 ]
 },
 {
 "label": "(c)",
-"text": "How would you reconstruct a usable series?",
+"text": "State why the counter cannot be read as monthly sales.",
 "marks": 2,
-"answer": "نستخدم بيانات الـ source قبل الـ migration، أو نضيف offset = 1400 لكل القيم بعد التصفير (فتبقى 1600 و1850)، أو نبدأ سلسلة جديدة من month 4 ونعلن الانقطاع.",
+"answer": "لأنه cumulative؛ القيمة هي الإجمالي التراكمي مش الشهر.",
 "steps": [
-"offset أو سلسلة جديدة.",
-"الأفضل مصدر تاني."
+"cumulative vs monthly"
 ]
 },
 {
 "label": "(d)",
-"text": "What check detects this automatically?",
+"text": "State the fix.",
 "marks": 2,
-"answer": "فحص إن أي cumulative series لازم تكون monotone (غير متناقصة) لو الكمية تراكمية موجبة؛ أي انخفاض = reset أو خطأ، ولازم يتراجع قبل الرسم.",
+"answer": "نشتغل بالـ increments (diff) أو نستخدم البيانات الشهرية الأصلية.",
 "steps": [
-"monotonicity check.",
-"diff سالب = flag."
+"take differences"
 ]
 }
 ],
@@ -11506,48 +11392,46 @@ const QUIZ_DATA = [
 {
 "id": "q4-088",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "One week had 7 trading days and sales of 6,300. The next week the store closed on Friday, so it traded 6 days and sold 6,000. The manager says 'sales fell'.",
+"q": "Week 1: 7 trading days, sales 6,300 EGP. Week 2: 5 trading days (2 closed), sales 5,000 EGP.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the mean per trading day for both weeks.",
+"text": "Compute the daily rate for each week.",
 "marks": 3,
-"answer": "W1 = 6,300/7 = 900/day. W2 = 6,000/6 = 1,000/day.",
+"answer": "900 و 1,000 EGP/يوم.",
 "steps": [
-"اقسم على عدد أيام التداول.",
-"900 مقابل 1000."
+"6,300 ÷ 7 = 900",
+"5,000 ÷ 5 = 1,000"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the percent change in totals and in daily means.",
+"text": "State which week performed better per day.",
 "marks": 2,
-"answer": "totals: (6,000/6,300 − 1) × 100 = −4.8%. daily means: (1,000/900 − 1) × 100 = +11.1%.",
+"answer": "week 2.",
 "steps": [
-"الإجمالي نزل.",
-"المعدل طلع."
+"1,000 > 900"
 ]
 },
 {
 "label": "(c)",
-"text": "What is the correct conclusion, and how would you annualise the rate?",
+"text": "State what comparing the totals alone would show.",
 "marks": 2,
-"answer": "الأداء اليومي اتحسن بـ +11.1%. للـ annualisation: 1,000 × 6 أيام × 52 أسبوع = 312,000 EGP/سنة، مقابل 900 × 7 × 52 = 327,600، الإجمالي السنوي أقل بسبب يوم الإغلاق.",
+"answer": "week 1 أعلى، وده انطباع مضلل.",
 "steps": [
-"المعدل اليومي هو الصح.",
-"الإغلاق بيقلل الإجمالي السنوي."
+"6,300 > 5,000 بالإجمالي",
+"per-day العكس"
 ]
 },
 {
 "label": "(d)",
-"text": "What label keeps the two weeks comparable?",
+"text": "State the rule.",
 "marks": 2,
-"answer": "«Mean sales per trading day» + ملاحظة «Friday closed» على الأسبوع التاني، وعدم مقارنة الإجماليات مباشرة.",
+"answer": "قارن المعدل اليومي لما عدد الأيام مختلف.",
 "steps": [
-"اذكر عدد أيام التداول.",
-"علّم الإغلاق."
+"rate ÷ actual days"
 ]
 }
 ],
@@ -11556,48 +11440,44 @@ const QUIZ_DATA = [
 {
 "id": "q4-089",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "Monthly revenue was reported in EGP for January–March (600,000, 660,000, 720,000) and in thousands of EGP for April–May (780, 810). An analyst indexes January = 100 without converting.",
+"q": "Monthly revenue: January 600,000 EGP, February 660,000, March 720,000.",
 "parts": [
 {
 "label": "(a)",
-"text": "Convert all values to the same unit.",
+"text": "Index February to 100 at January.",
 "marks": 3,
-"answer": "بالألف: 600، 660، 720، 780، 810. (أو بالجنيه: 600000، 660000، 720000، 780000، 810000.)",
+"answer": "110.",
 "steps": [
-"حوّل للوحدة المشتركة.",
-"600k = 600 ألف."
+"660,000 ÷ 600,000 × 100 = 110"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the index with January = 100 on the corrected values.",
+"text": "Index March to 100 at January.",
 "marks": 2,
-"answer": "100، 110، 120، 130، 135.",
+"answer": "120.",
 "steps": [
-"اقسم على 600 واضرب 100.",
-"100 → 135."
+"720,000 ÷ 600,000 × 100 = 120"
 ]
 },
 {
 "label": "(c)",
-"text": "What would the uncorrected index show in April, and how large is the error?",
+"text": "State the percent growth from January to March.",
 "marks": 2,
-"answer": "بدون تصحيح، April = (780/600000) × 100 = 0.1، رقم قريب من الصفر بدل 130. الخطأ 129.9 نقطة index.",
+"answer": "+20%.",
 "steps": [
-"الرقم هينهار.",
-"الخطأ ضخم."
+"(720,000 ÷ 600,000 − 1) × 100 = 20%"
 ]
 },
 {
 "label": "(d)",
-"text": "What validation would have caught it before publishing?",
+"text": "State what the index scale makes easier.",
 "marks": 2,
-"answer": "فحص إن كل القيم في نفس الوحدة (metadata)، وفحص month-over-month change: أي قفزة أكبر من 50% أو أصغر من −50% لازم تتراجع.",
+"answer": "مقارنة النمو بين سلاسل مستوياتها مختلفة.",
 "steps": [
-"راجع الـ metadata.",
-"افحص الـ MoM outliers."
+"index removes level differences"
 ]
 }
 ],
@@ -11606,48 +11486,46 @@ const QUIZ_DATA = [
 {
 "id": "q4-090",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "A user base grows 10% per month, starting from 1,000 users.",
+"q": "A user base starts at 1,000 users and grows 10% each month.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the user base after 6 and 12 months.",
+"text": "Compute the base after month 1.",
 "marks": 3,
-"answer": "6 شهور = 1000 × 1.10^6 = 1,772.0. 12 شهر = 1000 × 1.10^12 = 3,138.0.",
+"answer": "1,100 users.",
 "steps": [
-"اضرب في 1.10 كل شهر.",
-"1.1^6 = 1.772."
+"1,000 × 1.10 = 1,100"
 ]
 },
 {
 "label": "(b)",
-"text": "Estimate the doubling time and say when the base passes 4000.",
+"text": "Compute the base after month 2.",
 "marks": 2,
-"answer": "doubling ≈ ln2 / ln1.10 = 7.3 شهر. الـ 4000 (4 أضعاف) ≈ ضعف الـ doubling = 14.5 شهر، يعني حوالي شهر 15.",
+"answer": "1,210 users.",
 "steps": [
-"t = ln2 / ln(1+r).",
-"7.3 شهر للضعف."
+"1,100 × 1.10 = 1,210"
 ]
 },
 {
 "label": "(c)",
-"text": "Why is a linear axis misleading for this series?",
+"text": "State the total growth over the two months.",
 "marks": 2,
-"answer": "على axis خطي، الزيادة المطلقة في النصف الأول 772 وفي النصف التاني 1,366 (ضعف)، فالنصف التاني بيطغى على الـ chart رغم إن معدل النمو ثابت 77.2% في النصين. الـ log scale بيحوّل النمو الثابت لخط مستقيم.",
+"answer": "+210 users (+21%).",
 "steps": [
-"الزيادة 772 ثم 1,366.",
-"المعدل 77.2% في النصين."
+"1,210 − 1,000 = 210",
+"210 ÷ 1,000 = 21%"
 ]
 },
 {
 "label": "(d)",
-"text": "What must be labelled if a log scale is used?",
+"text": "State why adding 10% of the original twice is wrong.",
 "marks": 2,
-"answer": "«Log scale (base 10)» على الـ axis، وقيم الـ ticks (1000، 10000) مقروءة، وملاحظة إن الميل الثابت = معدل نمو ثابت مش نمو خطي.",
+"answer": "لأن النمو بيتحسب على الأساس الجديد كل شهر.",
 "steps": [
-"اذكر نوع الـ scale.",
-"فسّر الميل."
+"compounding",
+"10% + 10% = 21% مش 20%"
 ]
 }
 ],
@@ -11656,48 +11534,45 @@ const QUIZ_DATA = [
 {
 "id": "q4-091",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "February had 28 days with 4 Fridays and total sales of 32,000. March had 31 days with 5 Fridays and total sales of 36,000. Friday averages 2,000 EGP; every other day averages 1,000.",
+"q": "February: 28 days, 4 Fridays, total sales 32,000 EGP. March: 31 days, 5 Fridays, total 36,000 EGP.",
 "parts": [
 {
 "label": "(a)",
-"text": "Verify the two totals from the weekday rates.",
+"text": "Compute February's daily average.",
 "marks": 3,
-"answer": "Feb = 4×2,000 + 24×1,000 = 8,000 + 24,000 = 32,000 ✓. Mar = 5×2,000 + 26×1,000 = 10,000 + 26,000 = 36,000 ✓.",
+"answer": "1,142.9 EGP.",
 "steps": [
-"4 جمع + 24 يوم في فبراير.",
-"5 جمع + 26 يوم في مارس."
+"32,000 ÷ 28 = 1,142.9"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the per-day means and the month-over-month change.",
+"text": "Compute March's daily average.",
 "marks": 2,
-"answer": "Feb = 1,142.9/day، Mar = 1,161.3/day. التغير = (1,161.3/1,142.9 − 1) × 100 = +1.6%.",
+"answer": "1,161.3 EGP.",
 "steps": [
-"1142.9 مقابل 1161.3.",
-"+1.6%."
+"36,000 ÷ 31 = 1,161.3"
 ]
 },
 {
 "label": "(c)",
-"text": "How much of the total increase comes from the extra Friday?",
+"text": "State which month is stronger per day.",
 "marks": 2,
-"answer": "الإجمالي زاد 4,000. الجمعة الإضافية وحدها = 2,000، أي 50% من الزيادة. الباقي 2,000 جاي من يومين عاديين إضافيين (2 × 1,000).",
+"answer": "March، بفرق بسيط.",
 "steps": [
-"الزيادة 4000.",
-"الجمعة 2000."
+"1,161.3 > 1,142.9"
 ]
 },
 {
 "label": "(d)",
-"text": "What comparison isolates performance?",
+"text": "State why the number of Fridays matters.",
 "marks": 2,
-"answer": "مقارنة بنفس التركيبة: مارس بـ 4 جمع = 4×2000 + 27×1000 = 35,000 على 31 يوم = 1,129.0/day، مقابل 1,142.9 في فبراير، فرق صغير. الأداء اليومي تقريبًا ثابت.",
+"answer": "لأن الجمعة ممكن تكون أقوى يوم؛ فاختلاف عددها يفسر جزء من الفرق.",
 "steps": [
-"طبّق نفس التركيبة.",
-"الفرق بسيط."
+"calendar composition",
+"weekday mix"
 ]
 }
 ],
@@ -11706,48 +11581,44 @@ const QUIZ_DATA = [
 {
 "id": "q4-092",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "A dashboard line runs from March to September with values 240k → 300k, a gap in June, and a y-axis from 230k. The title reads 'Revenue soaring'. The analyst reports 'growth of 25%'.",
+"q": "A revenue line runs from March to September with no record for June.",
 "parts": [
 {
 "label": "(a)",
-"text": "Verify the reported growth and compute it on a zero baseline statement.",
+"text": "State what the missing June means.",
 "marks": 3,
-"answer": "(300/240 − 1) × 100 = +25%، الرقم صح. لكن على 7 شهور: 60k زيادة، أي 8.6k/month.",
+"answer": "غياب تسجيل، مش صفر؛ محتاج تحقق.",
 "steps": [
-"300/240 = 1.25.",
-"+25% صح."
+"gap ≠ zero"
 ]
 },
 {
 "label": "(b)",
-"text": "Name the three faults in the chart.",
+"text": "State what zero-filling June would show.",
 "marks": 2,
-"answer": "(1) y-axis من 230k بيضخم الميل؛ (2) gap في يونيو متوصل بخط مستقيم؛ (3) عنوان انفعالي ('soaring') بدل رقم.",
+"answer": "هبوط حاد لصفر ثم رجوع، وهو مش حقيقي.",
 "steps": [
-"truncated axis.",
-"gap + title."
+"invents a drop"
 ]
 },
 {
 "label": "(c)",
-"text": "State the fixes and their effect.",
+"text": "State the correct handling.",
 "marks": 2,
-"answer": "axis من 0 (أو إعلان الـ truncation) → الميل يبان 25% مش انفجار؛ الفجوة تبان كـ gap + annotation؛ العنوان يبقى «الإيراد ارتفع 25% من 240k لـ 300k (مارس–سبتمبر)».",
+"answer": "نسيب الفراغ ظاهر أو نعلن التعويض مع سبب موثق.",
 "steps": [
-"كل fix بيصحح قراءة.",
-"العنوان برقم."
+"investigate, document"
 ]
 },
 {
 "label": "(d)",
-"text": "What is the honest headline?",
+"text": "State the rule for line charts and gaps.",
 "marks": 2,
-"answer": "«الإيراد ارتفع من 240k لـ 300k (+25%) بين مارس وسبتمبر، بمعدل 8.6k شهريًا؛ بيانات يونيو غير متاحة».",
+"answer": "الخط معناه مسار مرتب؛ الفراغ بيتعامل معاملة بيانات ناقصة.",
 "steps": [
-"اذكر الرقم والفترة.",
-"اذكر الفجوة."
+"line implies ordered path"
 ]
 }
 ],
@@ -11756,48 +11627,45 @@ const QUIZ_DATA = [
 {
 "id": "q4-093",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L8",
-"q": "A 30-day month's extract reports 34,500 EGP. It contains 2 duplicated rows of 900 each, 1 missing day, and one day with a 3,000 spike caused by a bulk B2B order. The steady retail rate is 1,100 per day. The previous month's corrected total was 33,000 on 30 days.",
+"q": "A 30-day extract reports 34,500 EGP and contains two duplicated rows of 900 EGP each.",
 "parts": [
 {
 "label": "(a)",
-"text": "Correct the total step by step and give the final figure.",
+"text": "Compute the corrected total.",
 "marks": 3,
-"answer": "نبدأ بـ 34,500. نشيل التكرار: −1,800 → 32,700. نضيف اليوم الناقص بمعدل retail: +1,100 → 33,800. النتيجة النهائية 33,800، والمعدل اليومي 1,126.7.",
+"answer": "32,700 EGP.",
 "steps": [
-"34500 − 1800 = 32700.",
-"+1100 = 33800."
+"34,500 − (2 × 900) = 32,700"
 ]
 },
 {
 "label": "(b)",
-"text": "Compute the month-over-month change before and after correction.",
-"marks": 3,
-"answer": "قبل: (34,500/33,000 − 1) × 100 = +4.5%. بعد: (33,800/33,000 − 1) × 100 = +2.4%.",
+"text": "Compute the corrected daily average.",
+"marks": 2,
+"answer": "1,090 EGP.",
 "steps": [
-"نفس الشهر السابق.",
-"+4.5% مقابل +2.4%."
+"32,700 ÷ 30 = 1,090"
 ]
 },
 {
 "label": "(c)",
-"text": "Should the bulk order stay in the total? State both numbers.",
+"text": "State how much the duplicates inflate the average.",
 "marks": 2,
-"answer": "يتفضل في الإجمالي (لأنه إيراد حقيقي) لكن يتعلّم كـ B2B: retail فقط = 33,800 − 3,000 = 30,800 بمعدل 1,026.7/day، أي −6.7% عن الشهر السابق. الإجمالي +2.4%، والـ retail −6.7%.",
+"answer": "حوالي 60 EGP في اليوم (5.5%).",
 "steps": [
-"الإجمالي بيشمل B2B.",
-"الـ retail منفصل."
+"34,500 ÷ 30 = 1,150",
+"1,150 − 1,090 = 60"
 ]
 },
 {
 "label": "(d)",
-"text": "Write the headline and the three notes that must accompany it.",
-"marks": 1,
-"answer": "«إجمالي 33,800 EGP (+2.4%)؛ retail 30,800 (−6.7%)». الملاحظات: التكرار اتشال (1,800)، يوم ناقص اتقدّر بـ 1,100، والـ B2B (3,000) متعَلّم منفصل.",
+"text": "State the rule.",
+"marks": 2,
+"answer": "نفحص التكرار قبل أي مجموع أو متوسط.",
 "steps": [
-"اذكر الرقمين.",
-"اذكر التصحيحات."
+"deduplicate before aggregating"
 ]
 }
 ],
@@ -11806,48 +11674,46 @@ const QUIZ_DATA = [
 {
 "id": "q4-094",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L10",
-"q": "A shipping-flow map has three corridors with 2,500, 625 and 100 containers per week. The designer must choose how line width maps to volume.",
+"q": "A flow map has three corridors carrying 2,500, 625 and 100 containers per week.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the relative widths under linear, square-root and area-proportional scaling (largest = 100).",
+"text": "Compute the ratio of the largest corridor to the smallest.",
 "marks": 3,
-"answer": "Linear: 100 و25.0 و4.0. Square-root: 100 و50.0 و20.0. الـ area-proportional (width × length ثابت) بيدّي نفس نسبة الـ sqrt لو الطول متساوي.",
+"answer": "25×.",
 "steps": [
-"الـ linear = value ÷ max × 100.",
-"الـ sqrt = √value ÷ √max × 100."
+"2,500 ÷ 100 = 25"
 ]
 },
 {
 "label": "(b)",
-"text": "Which scaling keeps the smallest corridor visible?",
+"text": "State what line width should be proportional to.",
 "marks": 2,
-"answer": "الـ sqrt: أصغر corridor بياخد 20.0 من العرض بدل 4.0 في الـ linear، فالنسبة 10 ضعف أوضح. الـ linear بيحوّل الـ 100 لخط شعرة.",
+"answer": "القيمة (أو جذرها لو الفرق كبير)، مش المساحة.",
 "steps": [
-"الـ sqrt بيضغط المدى.",
-"الخطوط الرقيقة بتختفي."
+"width ∝ value or √value"
 ]
 },
 {
 "label": "(c)",
-"text": "What is the cost of the sqrt scaling?",
+"text": "State what happens when the widest line is 25 times the thinnest.",
 "marks": 2,
-"answer": "بيقلل الإحساس بالفرق الحقيقي: الـ 2,500 بتبان 5 أضعاف الـ 100 وليس 25. ده مقبول لو الهدف ترتيب وتمييز، لكنه مش دقيق لو الهدف تقدير النسبة.",
+"answer": "الخط الكبير بيغطي الخريطة والخط الصغير بيختفي.",
 "steps": [
-"الـ sqrt بيوازن الوضوح والدقة.",
-"النسبة الحقيقية مش مقروءة."
+"over-plotting",
+"unreadable thin line"
 ]
 },
 {
 "label": "(d)",
-"text": "What do you state in the legend?",
+"text": "State the fix.",
 "marks": 2,
-"answer": "الوحدة (containers/week) وقيم مرجعية بخطوط فعلية، وذكر إن الـ width مش linear في الـ value. الـ legend المرجعية أهم من الرقم الوحيد.",
+"answer": "نستخدم scale جذري أو classes مع legend واضح.",
 "steps": [
-"الـ legend المرجعية بتبين الـ scale.",
-"الإفصاح عن الـ scaling غير الخطي."
+"sqrt scale",
+"classed widths"
 ]
 }
 ],
@@ -11856,48 +11722,44 @@ const QUIZ_DATA = [
 {
 "id": "q4-095",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L10",
-"q": "A development agency maps GDP per capita by country on a Mercator base map and a reviewer proposes switching to an equal-area projection. At 55° latitude the area exaggeration of Mercator is a factor of about 3.",
+"q": "A development agency maps GDP per capita by country on a Mercator base map.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the area factor at 55° and what it means for a mid-latitude country.",
+"text": "State which property matters most for this map.",
 "marks": 3,
-"answer": "sec²(55°) = 1 ÷ cos²(55°) = 3.04. بلد عند 55° بيترسم بمساحة 3.0 ضعف مساحته الحقيقية، فهو بياخد 3.0 ضعف الوزن البصري لبلد بنفس المساحة عند خط الاستواء.",
+"answer": "المساحة (equal-area) عشان مقارنة المعدلات تبقى عادلة.",
 "steps": [
-"معامل المساحة في Mercator = sec²(φ).",
-"التشويه بيكبر مع خط العرض."
+"per-capita comparisons need area"
 ]
 },
 {
 "label": "(b)",
-"text": "Does the switch change the colour values?",
+"text": "State which projection family suits it.",
 "marks": 2,
-"answer": "لأ. اللون بيتبع القيمة المرفقة بكل بلد، والـ projection بتغيّر الشكل والمساحة بس. الفرق بيبقى في الانتباه والوزن البصري مش في الـ encoding.",
+"answer": "equal-area.",
 "steps": [
-"الـ color مستقل عن الهندسة.",
-"التشويه بيأثر على الإدراك."
+"equal-area projection"
 ]
 },
 {
 "label": "(c)",
-"text": "Which projection fits this map, and why?",
+"text": "State what Mercator exaggerates.",
 "marks": 2,
-"answer": "equal-area (زي Equal Earth أو Mollweide) لأن المقارنة بين البلدان في قيمة per capita بتتأثر بالمساحة البصرية، والـ equal-area بيدي كل بلد وزن بصري متناسب مع مساحته الحقيقية بدل ما يضخّم الشمال.",
+"answer": "مساحة المناطق البعيدة عن خط الاستواء.",
 "steps": [
-"الـ equal-area بيحافظ على نسب المساحات.",
-"المقارنة العادلة محتاجة وزن بصري عادل."
+"Mercator inflates high latitudes"
 ]
 },
 {
 "label": "(d)",
-"text": "When would Mercator still be the right choice?",
+"text": "State the rule for choosing a projection.",
 "marks": 2,
-"answer": "لما السؤال ملاحي (اتجاهات ومسارات) أو لما الجمهور متعوّد على شكل الخريطة دي للتعرف السريع، بشرط إن التشويه يتقال في الـ caption. للتوزيعات الكمية، equal-area أنسب.",
+"answer": "الاختيار حسب المهمة: مساحة، اتجاه، مسافة، أو شكل.",
 "steps": [
-"الـ projection تابع للـ task.",
-"الإفصاح عن التشويه شرط."
+"no projection preserves all"
 ]
 }
 ],
@@ -11906,48 +11768,45 @@ const QUIZ_DATA = [
 {
 "id": "q4-096",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L7",
-"q": "Two regions' sales are shown in separate panels with free y-axes. Region X goes 210 → 231; region Y goes 840 → 861.",
+"q": "Two regions are shown in separate panels with free y-axes. Region X goes 62 → 70; region Y goes 40 → 48.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the percent change in each region.",
-"marks": 4,
-"answer": "X = (231 − 210) ÷ 210 = +10.0%. Y = (861 − 840) ÷ 840 = +2.5%. الفرق المطلق 21 في الاتنين، لكن النسبة مختلفة 4 أضعاف.",
+"text": "Compute the change for each region.",
+"marks": 3,
+"answer": "+8 لكل واحدة.",
 "steps": [
-"النسبة = التغيير ÷ القيمة الأولية.",
-"الفرق المطلق مش هو النسبة."
+"70 − 62 = 8",
+"48 − 40 = 8"
 ]
 },
 {
 "label": "(b)",
-"text": "With free axes, which panel looks like the stronger growth?",
+"text": "State which panel looks steeper and why.",
 "marks": 2,
-"answer": "اللوحتين هيبانوا بنفس الميل تقريبًا لأن كل لوحة بتعرض تغيير 21 وحدة على مداها الخاص. الـ reader مش هيشوف إن X نما 10% وY نما 2.5%.",
+"answer": "X غالبًا، لأن محوره أضيق مدى.",
 "steps": [
-"الـ free axis بيمسح فرق النسبة.",
-"الميل البصري مش مقياس للنمو."
+"free axes exaggerate"
 ]
 },
 {
 "label": "(c)",
-"text": "What scale would make the comparison honest?",
+"text": "State what a shared scale would show.",
 "marks": 2,
-"answer": "إما مقياس مشترك (0–900) عشان الحجم يبان، أو نرسم index = 100 عند البداية فالاتنين يبقوا على 110 و102.5، أو نستخدم نسبة التغيير نفسها كـ bar.",
+"answer": "نفس الميل تقريبًا للاتنين.",
 "steps": [
-"المقياس المشترك بيقارن الحجم.",
-"الـ index بيقارن النمو."
+"shared scale = fair comparison"
 ]
 },
 {
 "label": "(d)",
-"text": "Which view answers «which region is bigger» and which answers «which is growing faster»?",
-"marks": 1,
-"answer": "«أكبر» بيتجاوب بمقياس مشترك أو bar بالقيم المطلقة (Y أكبر 4 أضعاف). «أسرع نمو» بيتجاوب بالـ index أو بنسبة التغيير (X أسرع 4 أضعاف).",
+"text": "State the rule for small multiples.",
+"marks": 2,
+"answer": "مقياس مشترك إلا لو فيه سبب قوي ومعلن.",
 "steps": [
-"سؤالين مختلفين، view مختلف.",
-"الحجم والنمو مش نفس المقياس."
+"common scales unless strong reason"
 ]
 }
 ],
@@ -11956,48 +11815,44 @@ const QUIZ_DATA = [
 {
 "id": "q4-097",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L7",
-"q": "A clustered heatmap compares three zones on three metrics: Zone1 (4, 5, 30), Zone2 (40, 42, 44), Zone3 (12, 14, 60).",
+"q": "A clustered heatmap shows three metrics for three zones. Zone1: 4, 5, 30. Zone2: 12, 14, 20. Zone3: 40, 44, 6.",
 "parts": [
 {
 "label": "(a)",
-"text": "Standardize each row and state the z of the third metric.",
+"text": "State what colour encodes in this heatmap.",
 "marks": 3,
-"answer": "Zone1: mean 13.0، SD 12.03، فـ z للمتغير التالت = +1.41. Zone2: mean 42.0، SD 1.63، z = +1.22. Zone3: mean 28.7، SD 22.17، z = +1.41.",
+"answer": "قيمة كل خلية (المقياس في التقاطع).",
 "steps": [
-"z لكل خلية = (value − row mean) ÷ row SD.",
-"كل صف بيتوحد لوحده."
+"colour = cell value"
 ]
 },
 {
 "label": "(b)",
-"text": "Which zones will the clustering put together, and why?",
+"text": "State which zone holds the highest single value.",
 "marks": 2,
-"answer": "Zone1 وZone3 هيتجمعوا لأن نمطهم متشابه: أول متغيرين منخفضين والتالت مرتفع جدًا. Zone2 مختلف: متوازن ومرتفع في الكل. الـ clustering بيقارن الأشكال بعد التوحيد مش المستويات.",
+"answer": "Zone3 (44).",
 "steps": [
-"الـ clustering بيشوف الشكل.",
-"المستوى بيتلغي بالتوحيد."
+"44 هو أكبر رقم"
 ]
 },
 {
 "label": "(c)",
-"text": "What does the raw-value version of the heatmap say differently?",
+"text": "State whether raw values are comparable across the three columns.",
 "marks": 2,
-"answer": "بالقيم الخام، Zone2 هو الأعلى في كل المتغيرات (40 و42 و44 ضد 4 و5 و30)، فالـ heatmap هتلوّن صف Zone2 كله غامق وتقول «Zone2 أقوى». التوحيد بيخفي المستوى ويبرز النمط.",
+"answer": "لأ؛ المقاييس بوحدات مختلفة فلازم normalization.",
 "steps": [
-"الخام بيقارن المستويات.",
-"التوحيد بيقارن الأشكال."
+"different units"
 ]
 },
 {
 "label": "(d)",
-"text": "Which version belongs in an operations report?",
+"text": "State the fix before reading the pattern.",
 "marks": 2,
-"answer": "الخام (أو الاثنين معًا): مدير التشغيل بيسأل «مين أعلى» مش «مين شبه مين». التوحيد أنسب للاستكشاف، والمستوى لازم يفضل ظاهر في أي قرار.",
+"answer": "نعمل normalization (min-max أو z-score) للأعمدة.",
 "steps": [
-"السؤال بيحدد الـ scaling.",
-"المستوى معلومة إدارية."
+"standardize columns"
 ]
 }
 ],
@@ -12006,48 +11861,46 @@ const QUIZ_DATA = [
 {
 "id": "q4-098",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L10",
-"q": "A population dot map uses one dot per 250 residents. Three districts hold 3,400, 8,900 and 620 residents.",
+"q": "A population dot map uses one dot per 250 residents. Districts hold 3,400, 1,700 and 900 residents.",
 "parts": [
 {
 "label": "(a)",
-"text": "How many dots does each district get, before and after rounding?",
+"text": "Compute the number of dots for each district.",
 "marks": 3,
-"answer": "3,400 ÷ 250 = 13.6 → 14. 8,900 ÷ 250 = 35.6 → 36. 620 ÷ 250 = 2.48 → 2. الأخطاء: 2.9% و1.12% و19%.",
+"answer": "13.6؛ 6.8؛ 3.6 نقطة.",
 "steps": [
-"عدد النقط = population ÷ قيمة النقطة.",
-"الـ rounding بيخلي العدد صحيح."
+"3,400 ÷ 250 = 13.6",
+"1,700 ÷ 250 = 6.8",
+"900 ÷ 250 = 3.6"
 ]
 },
 {
 "label": "(b)",
-"text": "Which district suffers the largest relative rounding error?",
+"text": "State what one dot means.",
 "marks": 2,
-"answer": "District الصغير (620): 19% خطأ، مقابل 2.9% للكبير. الـ rounding بيأثر على الوحدات الصغيرة أكتر.",
+"answer": "250 ساكن موزعين جوه المنطقة.",
 "steps": [
-"الخطأ النسبي = |المقرب − الحقيقي| ÷ الحقيقي.",
-"الوحدات الصغيرة بتتأثر أكتر."
+"fixed count per dot"
 ]
 },
 {
 "label": "(c)",
-"text": "What happens if the dot value is raised to 1,000 residents?",
+"text": "State whether dot positions are exact addresses.",
 "marks": 2,
-"answer": "620 ÷ 1,000 = 0.62 → 1 نقطة (خطأ 61%)، و3,400 → 3 (خطأ 12%)، و8,900 → 9. القيمة الكبيرة بتمسح المناطق الصغيرة تقريبًا.",
+"answer": "لأ؛ النقط بتتوزع عشوائيًا جوه الـ polygon.",
 "steps": [
-"قيمة النقطة تحدد الحد الأدنى للمنطقة اللي تظهر.",
-"الخطأ بيكبر مع قيمة النقطة."
+"random placement"
 ]
 },
 {
 "label": "(d)",
-"text": "How do you choose the dot value for a national map?",
+"text": "State what the map shows.",
 "marks": 2,
-"answer": "نختار القيمة بحيث أصغر وحدة مهمة تاخد 3–5 نقط على الأقل، ونكتب القيمة في الـ legend، ونتحقق إن مجموع النقط × القيمة يساوي تقريبًا إجمالي السكان.",
+"answer": "كثافة السكان جوه المساحة، مش الأماكن الدقيقة.",
 "steps": [
-"القيمة تتناسب مع أصغر وحدة.",
-"التحقق من المجموع بيكشف الخطأ التراكمي."
+"density, not locations"
 ]
 }
 ],
@@ -12056,48 +11909,44 @@ const QUIZ_DATA = [
 {
 "id": "q4-099",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L10",
-"q": "A treemap shows six product lines: 5,000, 4,800, 3,100, 1,200, 600 and 300 (units). The product manager asks whether line A really outsells line B.",
+"q": "A treemap shows six product lines: 5,000, 4,800, 3,100, 1,200, 600 and 300 million EGP.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the ratio between the two largest lines and their shares.",
+"text": "Compute the total revenue.",
 "marks": 3,
-"answer": "الـ total = 15,000. A ÷ B = 5,000 ÷ 4,800 = 1.042، أي فرق 4.2%. الـ shares: 33.3% و32.0%.",
+"answer": "15,000 مليون.",
 "steps": [
-"النسبة = القيمة ÷ القيمة.",
-"الفرق النسبي بسيط جدًا."
+"5,000 + 4,800 + 3,100 + 1,200 + 600 + 300 = 15,000"
 ]
 },
 {
 "label": "(b)",
-"text": "Can a reader see a 4% area difference in a treemap?",
+"text": "Compute the largest line's share.",
 "marks": 2,
-"answer": "الفرق في الـ area 4.2%، وهو أقل من قدرة التقدير البصري للمساحات (خصوصًا لو شكل المستطيلين مختلف). فالـ treemap مش هيوصّل الفرق ده، والـ reader ممكن يشوفهم متساويين أو يقلب الترتيب.",
+"answer": "33.3%.",
 "steps": [
-"الفروق الصغيرة في الـ area غير مقروءة.",
-"شكل المستطيل بيأثر على التقدير."
+"5,000 ÷ 15,000 = 33.3%"
 ]
 },
 {
 "label": "(c)",
-"text": "What view would settle the question?",
+"text": "Compute the smallest line's share.",
 "marks": 2,
-"answer": "bar chart مرتب بقيم صريحة (أو dot plot) — الـ length والـ position أدق بكتير من الـ area، والأرقام تتكتب. كده الفرق 200 وحدة يبان ويتقاس.",
+"answer": "2.0%.",
 "steps": [
-"الـ length أدق من الـ area.",
-"الأرقام بتحسم المقارنة."
+"300 ÷ 15,000 = 2.0%"
 ]
 },
 {
 "label": "(d)",
-"text": "When is the treemap still the right choice for this data?",
+"text": "State whether a label fits on the smallest rectangle.",
 "marks": 2,
-"answer": "لما السؤال عن التركيب (مين بيمثل قد إيه من الإجمالي) مش عن ترتيب دقيق، ولما الأجزاء unequal بشكل واضح. هنا الأجزاء متقاربة في القمة، فالـ treemap بيخسر قيمته.",
+"answer": "لأ؛ 2% من المساحة مش كفاية للابل مقروء.",
 "steps": [
-"الـ treemap للتركيب الواضح.",
-"المقارنات الدقيقة محتاجة view تاني."
+"area too small for text"
 ]
 }
 ],
@@ -12106,48 +11955,46 @@ const QUIZ_DATA = [
 {
 "id": "q4-100",
 "type": "problem",
-"difficulty": "very_hard",
+"difficulty": "medium",
 "lecture": "L6",
-"q": "A dashboard panel shows average response time for five teams as 3D bars on an axis from 2.4 to 2.9 seconds. Two of the bars (2.6 and 2.65) sit at different depths. The legend says «minutes» and the title says «Response Time by Team».",
+"q": "A dashboard shows five teams' average response time as 3D bars on an axis that starts at 3.0 minutes; the values run from 3.1 to 3.6 minutes.",
 "parts": [
 {
 "label": "(a)",
-"text": "Compute the apparent ratio between the 2.6 and 2.65 bars on this axis, and the true ratio.",
+"text": "State why 3D bars mislead here.",
 "marks": 3,
-"answer": "الأطوال من 2.4: 0.20 و0.25، فالـ ratio الظاهر = 1.25. الـ ratio الحقيقي = 2.65 ÷ 2.60 = 1.0192. التضخيم = 1.2 ضعف.",
+"answer": "الـ 3D بيضيف perspective ومساحات وهمية فوق إن المحور نفسه مقطوع.",
 "steps": [
-"الطول = القيمة − بداية الـ axis.",
-"النسبة الحقيقية = القيمتين على بعض."
+"3D adds perspective and depth cues",
+"no shared baseline read"
 ]
 },
 {
 "label": "(b)",
-"text": "What does the 3D depth add to the two bars?",
+"text": "Compute the ratio of the largest value to the smallest.",
 "marks": 2,
-"answer": "العمق بيغيّر الارتفاع الظاهر حسب موضع العمود، فلو الاتنين على عمقين مختلفين ممكن فرق 2% يبان أكبر أو أصغر من غير أي علاقة بالقيمة. الـ 3D بيضيف تشويه فوق تشويه الـ axis.",
+"answer": "1.16×.",
 "steps": [
-"الـ perspective بتغيّر الحجم الظاهر.",
-"التشويه بيتجمع."
+"3.6 ÷ 3.1 = 1.16"
 ]
 },
 {
 "label": "(c)",
-"text": "List the defects in priority order with the fix for each.",
+"text": "State what a truncated axis does to the visible difference.",
 "marks": 2,
-"answer": "1) الـ axis المقطوع (2.4–2.9) → نبدأ من 0 أو نستخدم dot plot. 2) الـ 3D → bars 2D. 3) الوحدة غلط في الـ legend (minutes بدل seconds) → تصحيح فوري. 4) العنوان وصفي → takeaway. الترتيب حسب الأثر على القراءة.",
+"answer": "بيضخّمها؛ الفرق البصري بيبان أكبر من 16%.",
 "steps": [
-"الأولوية للتشويه التحليلي.",
-"الوحدة الغلط خطرها فوري."
+"truncation inflates apparent difference"
 ]
 },
 {
 "label": "(d)",
-"text": "Which defect could change a decision on its own, and why?",
+"text": "State the fix.",
 "marks": 2,
-"answer": "الوحدة الغلط: لو القارئ فاهم إن الأرقام دقايق بدل ثواني، الفرق بين 2.6 و2.65 هيبقى 3 ثواني مش 0.05 ثانية، والقرار (هل ده مقبول؟) بيتقلب تمامًا. التشويه البصري بيميل، لكن الوحدة الغلط بتغيّر المعنى نفسه.",
+"answer": "أعمدة 2D بمحور من الصفر، أو نقط/بارات أفقية لو الفروق صغيرة.",
 "steps": [
-"الوحدة جزء من المعنى.",
-"خطأ الوحدة مش خطأ عرض."
+"zero baseline",
+"2D marks"
 ]
 }
 ],
@@ -14578,9 +14425,10 @@ var STORAGE_OK = (function(){
 /* ---------------- state ---------------- */
 /* bump DATA_V and list the section whose items changed when a data swap lands,
    so saved answers never re-attach to different questions */
-var DATA_V = 3;
+var DATA_V = 4;
 var CHANGED_IN = { 2: 2 };
 /* ids whose stem changed in the 60/40 rebalance: only these lose a saved answer */
+var CHANGED_IDS2 = ["q3-081", "q3-082", "q3-083", "q3-084", "q3-085", "q3-086", "q3-087", "q3-088", "q3-089", "q3-090", "q3-091", "q3-092", "q3-093", "q3-094", "q3-095", "q3-096", "q3-097", "q3-098", "q3-099", "q3-100", "q4-081", "q4-082", "q4-083", "q4-084", "q4-085", "q4-086", "q4-087", "q4-088", "q4-089", "q4-090", "q4-091", "q4-092", "q4-093", "q4-094", "q4-095", "q4-096", "q4-097", "q4-098", "q4-099", "q4-100"];
 var CHANGED_IDS = ["s1-008", "s1-017", "s1-027", "s1-028", "s1-037", "s1-045", "s1-046", "s1-053", "s1-054", "s1-062", "s1-063", "s1-064", "s1-072", "s1-073", "s1-074", "s1-082", "s1-083", "s1-091", "s1-092", "s1-100", "s2-013", "s2-014", "s2-028", "s2-029", "s2-030", "s2-034", "s2-046", "s2-047", "s2-048", "s2-052", "s2-064", "s2-065", "s2-068", "s2-079", "s2-080", "s2-081", "s2-085", "s2-095", "s2-096", "s2-097"];
 var MIGRATED = false;
 function loadState(){
@@ -14603,6 +14451,16 @@ function loadState(){
         });
         delete p.pos[1];
         delete p.pos[2];
+        MIGRATED = true;
+      }
+      if (pv < 4) {
+        CHANGED_IDS2.forEach(function(id){
+          delete p.answers[id];
+          delete p.order[id];
+          delete p.order['m:' + id];
+        });
+        delete p.pos[3];
+        delete p.pos[4];
         MIGRATED = true;
       }
       return {
